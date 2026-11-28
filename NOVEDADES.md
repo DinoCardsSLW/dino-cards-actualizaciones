@@ -1,5 +1,15 @@
 # Novedades de Dino Cards
 
+## 1.61.0 · 2026-11-28
+
+**Escáner de código de barras en cualquier pantalla**
+
+- En Venta ya no hace falta tener el cursor en el buscador: escaneas y el producto entra al carrito.
+- Si escaneas otra vez el mismo producto, se suma en su mismo renglón, que se ilumina un momento.
+- Suena un bip cuando lee bien y dos bips graves si no encuentra el producto o ya no hay existencias.
+- En Entradas y en Conteo, el código va directo a su buscador.
+- En cualquier otra pantalla se abre la ficha rápida del producto con su precio y existencias, y el botón "Agregar a la venta".
+
 ## 1.60.0 · 2026-11-27
 
 **Subastas: pagar varias juntas**

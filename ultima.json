@@ -1,7 +1,7 @@
 {
-  "version": "1.60.0",
-  "fecha": "2026-11-27T06:06:17+00:00",
-  "notas": "**Subastas: pagar varias juntas**\n\n- En Subastas → Por pagar, las subastas del mismo ganador se agrupan con su total y el botón \"Cobrar todas\": un solo cobro, una sola venta y un solo ticket. Puedes quitar las que no se lleve.\n- En Mi cuenta, el cliente con 2 o más subastas por pagar puede pagarlas todas juntas: por transferencia (un solo pago, con su número de tarjeta como concepto) o en línea con Mercado Pago, si lo tienes encendido.\n- Cada subasta conserva su propia fecha límite.\n- En la página de Subastas, el acceso rápido dice \"De ayer\" en lugar de \"Del Ayer\".",
-  "instalador": "versiones/Instalar-DinoCards-1.60.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.60.0.exe.sig"
+  "version": "1.61.0",
+  "fecha": "2026-11-28T19:30:36+00:00",
+  "notas": "**Escáner de código de barras en cualquier pantalla**\n\n- En Venta ya no hace falta tener el cursor en el buscador: escaneas y el producto entra al carrito.\n- Si escaneas otra vez el mismo producto, se suma en su mismo renglón, que se ilumina un momento.\n- Suena un bip cuando lee bien y dos bips graves si no encuentra el producto o ya no hay existencias.\n- En Entradas y en Conteo, el código va directo a su buscador.\n- En cualquier otra pantalla se abre la ficha rápida del producto con su precio y existencias, y el botón \"Agregar a la venta\".",
+  "instalador": "versiones/Instalar-DinoCards-1.61.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.61.0.exe.sig"
 }
