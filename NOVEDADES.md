@@ -1,5 +1,15 @@
 # Novedades de Dino Cards
 
+## 1.62.0 · 2026-11-28
+
+Subastas con los datos de cada carta
+
+- En la página de Subastas cada tarjeta muestra la rareza (resaltada), el idioma y la condición.
+- Al abrir una subasta se ve una ficha con rareza, idioma, condición, acabado, set y número.
+- En Mi cuenta, las subastas del cliente muestran rareza e idioma bajo el nombre.
+- En el punto de venta, la lista de subastas, el detalle y el cobro muestran set, número, rareza, idioma y condición.
+- Las subastas nuevas guardan la rareza del producto; las anteriores la toman del inventario si la tiene.
+
 ## 1.61.1 · 2026-11-28
 
 **Foto en la ficha del producto escaneado**
