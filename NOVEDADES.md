@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 1.61.1 · 2026-11-28
+
+**Foto en la ficha del producto escaneado**
+
+- La ficha rápida que sale al escanear fuera de Venta ahora muestra la foto del producto. Al darle clic, se ve en grande.
+
 ## 1.61.0 · 2026-11-28
 
 **Escáner de código de barras en cualquier pantalla**
