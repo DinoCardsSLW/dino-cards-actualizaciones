@@ -1,5 +1,16 @@
 # Novedades de Dino Cards
 
+## 1.63.0 · 2026-11-28
+
+Apartados: aparta producto y liquida después
+
+- En Venta, junto a Cobrar, está el botón Apartar: eliges al cliente, el anticipo que quieras (puede ser $0) y la fecha para liquidar (15 días por defecto).
+- Las piezas se descuentan del inventario desde ese momento y ya no se venden en la tienda ni en la página.
+- Nueva sección Pedidos → Apartados: lo abonado, lo que falta y la fecha límite, con Abonar, Recordar por WhatsApp y Entregar.
+- Si no liquida a tiempo, al día siguiente de la fecha límite el apartado se cancela solo, las piezas regresan al inventario y lo abonado se queda. Se puede reactivar con un plazo nuevo.
+- El plazo por defecto se cambia en Ajustes → Tienda.
+- El cliente ve sus apartados en Mi cuenta y puede abonar en línea.
+
 ## 1.62.0 · 2026-11-28
 
 Subastas con los datos de cada carta

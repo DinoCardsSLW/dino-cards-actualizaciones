@@ -1,7 +1,7 @@
 {
-  "version": "1.62.0",
-  "fecha": "2026-11-28T21:42:43+00:00",
-  "notas": "Subastas con los datos de cada carta\n\n- En la página de Subastas cada tarjeta muestra la rareza (resaltada), el idioma y la condición.\n- Al abrir una subasta se ve una ficha con rareza, idioma, condición, acabado, set y número.\n- En Mi cuenta, las subastas del cliente muestran rareza e idioma bajo el nombre.\n- En el punto de venta, la lista de subastas, el detalle y el cobro muestran set, número, rareza, idioma y condición.\n- Las subastas nuevas guardan la rareza del producto; las anteriores la toman del inventario si la tiene.",
-  "instalador": "versiones/Instalar-DinoCards-1.62.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.62.0.exe.sig"
+  "version": "1.63.0",
+  "fecha": "2026-11-29T02:04:07+00:00",
+  "notas": "Apartados: aparta producto y liquida después\n\n- En Venta, junto a Cobrar, está el botón Apartar: eliges al cliente, el anticipo que quieras (puede ser $0) y la fecha para liquidar (15 días por defecto).\n- Las piezas se descuentan del inventario desde ese momento y ya no se venden en la tienda ni en la página.\n- Nueva sección Pedidos → Apartados: lo abonado, lo que falta y la fecha límite, con Abonar, Recordar por WhatsApp y Entregar.\n- Si no liquida a tiempo, al día siguiente de la fecha límite el apartado se cancela solo, las piezas regresan al inventario y lo abonado se queda. Se puede reactivar con un plazo nuevo.\n- El plazo por defecto se cambia en Ajustes → Tienda.\n- El cliente ve sus apartados en Mi cuenta y puede abonar en línea.",
+  "instalador": "versiones/Instalar-DinoCards-1.63.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.63.0.exe.sig"
 }
