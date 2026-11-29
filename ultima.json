@@ -1,7 +1,7 @@
 {
-  "version": "1.64.0",
-  "fecha": "2026-11-29T02:33:14+00:00",
-  "notas": "Sellado: cada producto abre su página\n\n- En la página, al tocar un producto de Sellado se abre su página propia (como las preventas), en lugar de la ventana rápida.\n- El corazón de favoritos sigue funcionando sin salir del catálogo, y \"Atrás\" regresa al catálogo.\n- Las ligas viejas del catálogo que alguien haya compartido llevan a la página del producto.",
-  "instalador": "versiones/Instalar-DinoCards-1.64.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.64.0.exe.sig"
+  "version": "1.64.1",
+  "fecha": "2026-11-29T02:49:53+00:00",
+  "notas": "Comprobante de apartado con sus artículos\n\n- El comprobante de un apartado (y de un pedido a la medida) muestra cada artículo con su foto, su nombre, los datos de la carta (set, número, idioma, condición, acabado) y su precio.\n- La ventana dice \"Comprobante de apartado\" y, ya liquidado, \"¡Apartado liquidado! Ya puedes pasar por él a la tienda\".\n- El comprobante de preventa muestra la foto de la preventa.\n- La versión en texto también lista cada artículo con sus datos.",
+  "instalador": "versiones/Instalar-DinoCards-1.64.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.64.1.exe.sig"
 }

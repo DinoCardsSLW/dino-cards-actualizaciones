@@ -1,5 +1,14 @@
 # Novedades de Dino Cards
 
+## 1.64.1 · 2026-11-28
+
+Comprobante de apartado con sus artículos
+
+- El comprobante de un apartado (y de un pedido a la medida) muestra cada artículo con su foto, su nombre, los datos de la carta (set, número, idioma, condición, acabado) y su precio.
+- La ventana dice "Comprobante de apartado" y, ya liquidado, "¡Apartado liquidado! Ya puedes pasar por él a la tienda".
+- El comprobante de preventa muestra la foto de la preventa.
+- La versión en texto también lista cada artículo con sus datos.
+
 ## 1.64.0 · 2026-11-28
 
 Sellado: cada producto abre su página
