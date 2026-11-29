@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.64.0 · 2026-11-28
+
+Sellado: cada producto abre su página
+
+- En la página, al tocar un producto de Sellado se abre su página propia (como las preventas), en lugar de la ventana rápida.
+- El corazón de favoritos sigue funcionando sin salir del catálogo, y "Atrás" regresa al catálogo.
+- Las ligas viejas del catálogo que alguien haya compartido llevan a la página del producto.
+
 ## 1.63.0 · 2026-11-28
 
 Apartados: aparta producto y liquida después
