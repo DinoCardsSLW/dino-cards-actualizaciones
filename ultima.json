@@ -1,7 +1,7 @@
 {
-  "version": "1.64.1",
-  "fecha": "2026-11-29T02:49:53+00:00",
-  "notas": "Comprobante de apartado con sus artículos\n\n- El comprobante de un apartado (y de un pedido a la medida) muestra cada artículo con su foto, su nombre, los datos de la carta (set, número, idioma, condición, acabado) y su precio.\n- La ventana dice \"Comprobante de apartado\" y, ya liquidado, \"¡Apartado liquidado! Ya puedes pasar por él a la tienda\".\n- El comprobante de preventa muestra la foto de la preventa.\n- La versión en texto también lista cada artículo con sus datos.",
-  "instalador": "versiones/Instalar-DinoCards-1.64.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.64.1.exe.sig"
+  "version": "1.65.0",
+  "fecha": "2026-11-30T01:40:42+00:00",
+  "notas": "Cupones de descuento\n\n- Nueva sección Pedidos → Cupones: crea códigos de porcentaje, monto fijo o envío gratis, para todo, solo sellado, solo cartas sueltas o un juego.\n- Opciones: compra mínima, fechas, máximo de usos, uno por cliente, solo primera compra y si vale en la página, en la tienda o en las dos.\n- En la página, el cliente escribe el código en el carrito y ve el descuento al momento; si no aplica, le dice por qué.\n- En Venta, el botón del boleto (junto a \"+ Descuento\") aplica un cupón.\n- Las compras con cupón no ganan Dino Puntos, y el cupón no se combina con otros descuentos.\n- La lista muestra cuántas veces se usó cada cupón y cuánto vendieron las compras que lo usaron.\n- El cupón aparece en la página del pedido, en los correos y en la venta.",
+  "instalador": "versiones/Instalar-DinoCards-1.65.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.65.0.exe.sig"
 }

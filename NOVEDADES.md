@@ -1,5 +1,17 @@
 # Novedades de Dino Cards
 
+## 1.65.0 · 2026-11-29
+
+Cupones de descuento
+
+- Nueva sección Pedidos → Cupones: crea códigos de porcentaje, monto fijo o envío gratis, para todo, solo sellado, solo cartas sueltas o un juego.
+- Opciones: compra mínima, fechas, máximo de usos, uno por cliente, solo primera compra y si vale en la página, en la tienda o en las dos.
+- En la página, el cliente escribe el código en el carrito y ve el descuento al momento; si no aplica, le dice por qué.
+- En Venta, el botón del boleto (junto a "+ Descuento") aplica un cupón.
+- Las compras con cupón no ganan Dino Puntos, y el cupón no se combina con otros descuentos.
+- La lista muestra cuántas veces se usó cada cupón y cuánto vendieron las compras que lo usaron.
+- El cupón aparece en la página del pedido, en los correos y en la venta.
+
 ## 1.64.1 · 2026-11-28
 
 Comprobante de apartado con sus artículos
