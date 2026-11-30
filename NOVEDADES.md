@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 1.69.3 · 2026-11-29
+
+Manual de usuario:
+- Capturas nuevas de Pedidos de la página (con el menú nuevo), del Inicio de la tienda, de Mi cuenta y de la página de Subastas (filtros por juego, tandas, bandera del idioma y rareza).
+- El ejemplo de subastas ahora explica el cobro actual: en tienda o por transferencia, y varias del mismo ganador con Cobrar todas.
+
 ## 1.69.2 · 2026-11-29
 
 - La portada del manual ahora muestra la fecha y la versión actuales del programa (antes decía versión 1.35). Desde ahora se actualizan solas en cada versión.

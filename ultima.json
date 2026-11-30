@@ -1,7 +1,7 @@
 {
-  "version": "1.69.2",
-  "fecha": "2026-11-30T04:41:38+00:00",
-  "notas": "- La portada del manual ahora muestra la fecha y la versión actuales del programa (antes decía versión 1.35). Desde ahora se actualizan solas en cada versión.",
-  "instalador": "versiones/Instalar-DinoCards-1.69.2.exe",
-  "firma": "versiones/Instalar-DinoCards-1.69.2.exe.sig"
+  "version": "1.69.3",
+  "fecha": "2026-11-30T04:44:55+00:00",
+  "notas": "Manual de usuario:\n- Capturas nuevas de Pedidos de la página (con el menú nuevo), del Inicio de la tienda, de Mi cuenta y de la página de Subastas (filtros por juego, tandas, bandera del idioma y rareza).\n- El ejemplo de subastas ahora explica el cobro actual: en tienda o por transferencia, y varias del mismo ganador con Cobrar todas.",
+  "instalador": "versiones/Instalar-DinoCards-1.69.3.exe",
+  "firma": "versiones/Instalar-DinoCards-1.69.3.exe.sig"
 }
