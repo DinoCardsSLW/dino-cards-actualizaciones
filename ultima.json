@@ -1,7 +1,7 @@
 {
-  "version": "1.70.0",
-  "fecha": "2026-11-30T04:55:16+00:00",
-  "notas": "**Ayuda con F1 y Acerca de**\n- Presiona **F1** en cualquier pantalla (o el botón **?** abajo del menú) y se abre la ayuda de esa pantalla: para qué sirve, los pasos más comunes y sus atajos de teclado. **Ver en el manual** abre el manual justo en esa sección. F1 otra vez o Esc la cierra.\n- **Acerca de Dino Cards** (desde la ayuda o tocando el número de versión abajo del menú): versión del programa y del servidor, si trabajas en el servidor o en esta PC, tu usuario, **Buscar actualizaciones**, **Abrir el manual** y **Soporte** por WhatsApp.\n- El manual ahora viene dentro del programa y del servidor, así que se abre desde cualquier computadora o celular conectado.",
-  "instalador": "versiones/Instalar-DinoCards-1.70.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.70.0.exe.sig"
+  "version": "1.71.0",
+  "fecha": "2026-11-30T05:12:44+00:00",
+  "notas": "**Tu dinosaurio y nombres nuevos para los niveles**\n- Cada usuario puede elegir un **dinosaurio** en lugar de su inicial: T-Rex, Triceratops, Estegosaurio, Braquiosaurio, Velociraptor, Anquilosaurio, Pterodáctilo, Parasaurolofo, Espinosaurio, Paquicefalosaurio, Plesiosaurio o Bebé dino. Se elige tocando tu ícono abajo del menú; el administrador también lo cambia en Ajustes → Usuarios y permisos → Editar. Sale en la pantalla de entrada, abajo del menú y en la lista de usuarios.\n- Los niveles ahora se llaman **Administrador**, **Coordinador** y **Equipo de tienda** (antes Dueño, Encargado y Vendedor). Los permisos de cada uno no cambian.\n- En el corte, los turnos y los reportes, la columna \"Vendedor\" ahora dice \"Atendió\".\n- Manual actualizado con los nombres nuevos y capturas al día.",
+  "instalador": "versiones/Instalar-DinoCards-1.71.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.71.0.exe.sig"
 }

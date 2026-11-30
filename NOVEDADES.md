@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.71.0 · 2026-11-29
+
+**Tu dinosaurio y nombres nuevos para los niveles**
+- Cada usuario puede elegir un **dinosaurio** en lugar de su inicial: T-Rex, Triceratops, Estegosaurio, Braquiosaurio, Velociraptor, Anquilosaurio, Pterodáctilo, Parasaurolofo, Espinosaurio, Paquicefalosaurio, Plesiosaurio o Bebé dino. Se elige tocando tu ícono abajo del menú; el administrador también lo cambia en Ajustes → Usuarios y permisos → Editar. Sale en la pantalla de entrada, abajo del menú y en la lista de usuarios.
+- Los niveles ahora se llaman **Administrador**, **Coordinador** y **Equipo de tienda** (antes Dueño, Encargado y Vendedor). Los permisos de cada uno no cambian.
+- En el corte, los turnos y los reportes, la columna "Vendedor" ahora dice "Atendió".
+- Manual actualizado con los nombres nuevos y capturas al día.
+
 ## 1.70.0 · 2026-11-29
 
 **Ayuda con F1 y Acerca de**
