@@ -1,7 +1,7 @@
 {
-  "version": "1.68.1",
-  "fecha": "2026-11-30T03:58:03+00:00",
-  "notas": "Corrección del asistente de ayuda\n\n- La × del asistente \"¿Te ayudamos?\" ya lo cierra (en computadora y celular). Al volver a abrirlo conserva la conversación.",
-  "instalador": "versiones/Instalar-DinoCards-1.68.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.68.1.exe.sig"
+  "version": "1.69.0",
+  "fecha": "2026-11-30T04:24:16+00:00",
+  "notas": "Menú lateral más ordenado\n\n- Nuevo grupo \"Tienda en línea\" (con ícono de globo): Pedidos de la página, Subastas, Piles de clientes, Cupones y Visitas a la página. El número de pedidos por atender ahora está aquí.\n- \"Pedidos\" queda con lo del mostrador: Ventas y pedidos, Apartados, Preventas y Envíos.\n- Inventario tiene subtítulos: Día a día (Productos, Remisiones, Compras a clientes, Conteo físico, Promocionales) y Análisis (Qué pedir, Inversión y resurtido, Descuentos sugeridos, Revisión).\n- Ajustes tiene subtítulos: General, Clientes, En línea y Sistema.\n- Los permisos y la opción \"Menú completo (como antes)\" no cambian.",
+  "instalador": "versiones/Instalar-DinoCards-1.69.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.69.0.exe.sig"
 }

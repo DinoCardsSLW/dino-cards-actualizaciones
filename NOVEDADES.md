@@ -1,5 +1,15 @@
 # Novedades de Dino Cards
 
+## 1.69.0 · 2026-11-29
+
+Menú lateral más ordenado
+
+- Nuevo grupo "Tienda en línea" (con ícono de globo): Pedidos de la página, Subastas, Piles de clientes, Cupones y Visitas a la página. El número de pedidos por atender ahora está aquí.
+- "Pedidos" queda con lo del mostrador: Ventas y pedidos, Apartados, Preventas y Envíos.
+- Inventario tiene subtítulos: Día a día (Productos, Remisiones, Compras a clientes, Conteo físico, Promocionales) y Análisis (Qué pedir, Inversión y resurtido, Descuentos sugeridos, Revisión).
+- Ajustes tiene subtítulos: General, Clientes, En línea y Sistema.
+- Los permisos y la opción "Menú completo (como antes)" no cambian.
+
 ## 1.68.1 · 2026-11-29
 
 Corrección del asistente de ayuda
