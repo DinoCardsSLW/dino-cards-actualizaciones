@@ -1,5 +1,15 @@
 # Novedades de Dino Cards
 
+## 1.66.0 · 2026-11-29
+
+App en el celular y avisos de subastas
+
+- La página se puede instalar como app en Android y iPhone, con el ícono de Dino Cards; abre directo en Subastas.
+- En Subastas y Mi cuenta aparece la invitación a instalarla (en iPhone explica cómo: Compartir → Agregar a inicio).
+- Los clientes pueden activar avisos en su celular desde Mi cuenta: cuando los superan en una puja, 10 minutos antes del cierre, cuando ganan y cuando su pago está por vencer.
+- También pueden activar avisos de nuevas tandas y nuevas preventas (apagados al inicio).
+- Al tocar un aviso se abre la subasta o Mi cuenta.
+
 ## 1.65.0 · 2026-11-29
 
 Cupones de descuento

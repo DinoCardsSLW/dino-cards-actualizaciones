@@ -1,7 +1,7 @@
 {
-  "version": "1.65.0",
-  "fecha": "2026-11-30T01:40:42+00:00",
-  "notas": "Cupones de descuento\n\n- Nueva sección Pedidos → Cupones: crea códigos de porcentaje, monto fijo o envío gratis, para todo, solo sellado, solo cartas sueltas o un juego.\n- Opciones: compra mínima, fechas, máximo de usos, uno por cliente, solo primera compra y si vale en la página, en la tienda o en las dos.\n- En la página, el cliente escribe el código en el carrito y ve el descuento al momento; si no aplica, le dice por qué.\n- En Venta, el botón del boleto (junto a \"+ Descuento\") aplica un cupón.\n- Las compras con cupón no ganan Dino Puntos, y el cupón no se combina con otros descuentos.\n- La lista muestra cuántas veces se usó cada cupón y cuánto vendieron las compras que lo usaron.\n- El cupón aparece en la página del pedido, en los correos y en la venta.",
-  "instalador": "versiones/Instalar-DinoCards-1.65.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.65.0.exe.sig"
+  "version": "1.66.0",
+  "fecha": "2026-11-30T03:23:25+00:00",
+  "notas": "App en el celular y avisos de subastas\n\n- La página se puede instalar como app en Android y iPhone, con el ícono de Dino Cards; abre directo en Subastas.\n- En Subastas y Mi cuenta aparece la invitación a instalarla (en iPhone explica cómo: Compartir → Agregar a inicio).\n- Los clientes pueden activar avisos en su celular desde Mi cuenta: cuando los superan en una puja, 10 minutos antes del cierre, cuando ganan y cuando su pago está por vencer.\n- También pueden activar avisos de nuevas tandas y nuevas preventas (apagados al inicio).\n- Al tocar un aviso se abre la subasta o Mi cuenta.",
+  "instalador": "versiones/Instalar-DinoCards-1.66.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.66.0.exe.sig"
 }
