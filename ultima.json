@@ -1,7 +1,7 @@
 {
-  "version": "1.72.0",
-  "fecha": "2026-11-30T23:38:06+00:00",
-  "notas": "**Ingresos a Excel**\n- En **Ajustes → Respaldos e importar → Ingresos a Excel** (programa de Windows) puedes activar que lo cobrado cada día llegue solo a un Excel: **Ingresos Dino Cards.xlsx**, en la misma carpeta que tu Excel de contabilidad. Tu Excel no se modifica; desde él jalas los números con una fórmula.\n- Hoja **Diario**: efectivo, tarjeta BBVA, Mercado Pago, transferencia, total cobrado, comisión de Mercado Pago, crédito en tienda usado, tickets, compras y retiros en efectivo, contado y diferencia del corte. Hoja **Mensual**: los mismos totales por mes.\n- Se actualiza solo al guardar cada corte, al abrir el programa y cada 30 minutos si hubo cambios.",
-  "instalador": "versiones/Instalar-DinoCards-1.72.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.72.0.exe.sig"
+  "version": "1.72.1",
+  "fecha": "2026-11-30T23:57:17+00:00",
+  "notas": "**Comisión de la terminal BBVA**\n- Ahora se resta la comisión de la terminal BBVA (3% con IVA incluido; se cambia en Ajustes → Tienda).\n- En **Corte de caja**, debajo de Terminal BBVA, ves la comisión y cuánto te llega.\n- También se resta en **Reportes** (ganancia después de comisiones), en la **utilidad neta** de Gastos y en el **Excel de ingresos** (columna nueva \"Comisión BBVA\").",
+  "instalador": "versiones/Instalar-DinoCards-1.72.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.72.1.exe.sig"
 }

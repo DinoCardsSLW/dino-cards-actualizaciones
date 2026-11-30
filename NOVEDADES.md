@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 1.72.1 · 2026-11-30
+
+**Comisión de la terminal BBVA**
+- Ahora se resta la comisión de la terminal BBVA (3% con IVA incluido; se cambia en Ajustes → Tienda).
+- En **Corte de caja**, debajo de Terminal BBVA, ves la comisión y cuánto te llega.
+- También se resta en **Reportes** (ganancia después de comisiones), en la **utilidad neta** de Gastos y en el **Excel de ingresos** (columna nueva "Comisión BBVA").
+
 ## 1.72.0 · 2026-11-30
 
 **Ingresos a Excel**
