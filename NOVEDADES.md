@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.71.2 · 2026-11-30
+
+- **Subastas: registrar un pago que no se capturó.** Si una subasta quedó como "Nadie pagó" pero el cliente sí pagó, ábrela en Subastas → Terminadas y presiona **Registrar pago**. Eliges quién pagó (sale primero la puja más alta), la forma de pago y el día que pagó. La venta queda en ese día, la pieza vuelve a salir del inventario y el cliente se desbloquea para subastas. Queda en la bitácora.
+
 ## 1.71.1 · 2026-11-30
 
 - Un pedido por transferencia que ya **venció** ya no deja subir comprobantes en la página (antes sí dejaba). Ahora le dice al cliente que mande su comprobante por **WhatsApp**, con el mensaje ya escrito, para que lo revises tú.
