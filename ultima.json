@@ -1,7 +1,7 @@
 {
-  "version": "1.69.0",
-  "fecha": "2026-11-30T04:24:16+00:00",
-  "notas": "Menú lateral más ordenado\n\n- Nuevo grupo \"Tienda en línea\" (con ícono de globo): Pedidos de la página, Subastas, Piles de clientes, Cupones y Visitas a la página. El número de pedidos por atender ahora está aquí.\n- \"Pedidos\" queda con lo del mostrador: Ventas y pedidos, Apartados, Preventas y Envíos.\n- Inventario tiene subtítulos: Día a día (Productos, Remisiones, Compras a clientes, Conteo físico, Promocionales) y Análisis (Qué pedir, Inversión y resurtido, Descuentos sugeridos, Revisión).\n- Ajustes tiene subtítulos: General, Clientes, En línea y Sistema.\n- Los permisos y la opción \"Menú completo (como antes)\" no cambian.",
-  "instalador": "versiones/Instalar-DinoCards-1.69.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.69.0.exe.sig"
+  "version": "1.69.1",
+  "fecha": "2026-11-30T04:36:39+00:00",
+  "notas": "Manual de usuario actualizado:\n- Capturas nuevas de la pantalla de Venta (con los botones Apartar y Cupón), de Cupones y del asistente \"¿Te ayudamos?\" de la página.\n- Ejemplos paso a paso: cómo apartar una carta con anticipo y cómo crear un cupón de temporada.\n- Nuevas preguntas frecuentes: avisos que no llegan al celular, cupón que no aplica, apartado vencido, subasta que cerró más tarde, búsqueda de pedidos en el asistente y secciones del menú que cambiaron de lugar.\n- Glosario ordenado alfabéticamente con términos nuevos (App de Dino Cards, Asistente, Avisos al celular, Cierre suave).",
+  "instalador": "versiones/Instalar-DinoCards-1.69.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.69.1.exe.sig"
 }

@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.69.1 · 2026-11-29
+
+Manual de usuario actualizado:
+- Capturas nuevas de la pantalla de Venta (con los botones Apartar y Cupón), de Cupones y del asistente "¿Te ayudamos?" de la página.
+- Ejemplos paso a paso: cómo apartar una carta con anticipo y cómo crear un cupón de temporada.
+- Nuevas preguntas frecuentes: avisos que no llegan al celular, cupón que no aplica, apartado vencido, subasta que cerró más tarde, búsqueda de pedidos en el asistente y secciones del menú que cambiaron de lugar.
+- Glosario ordenado alfabéticamente con términos nuevos (App de Dino Cards, Asistente, Avisos al celular, Cierre suave).
+
 ## 1.69.0 · 2026-11-29
 
 Menú lateral más ordenado
