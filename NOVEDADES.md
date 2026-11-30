@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 1.69.4 · 2026-11-29
+
+Manual de usuario más fácil de navegar:
+- Índice al principio con todas las secciones y subsecciones, su número de página y liga: tócala para saltar ahí.
+- Cada sección empieza en página nueva.
+- Marcadores en el PDF para moverte desde el panel lateral del lector.
+
 ## 1.69.3 · 2026-11-29
 
 Manual de usuario:
