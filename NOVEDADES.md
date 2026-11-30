@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.69.2 · 2026-11-29
+
+- La portada del manual ahora muestra la fecha y la versión actuales del programa (antes decía versión 1.35). Desde ahora se actualizan solas en cada versión.
+
 ## 1.69.1 · 2026-11-29
 
 Manual de usuario actualizado:

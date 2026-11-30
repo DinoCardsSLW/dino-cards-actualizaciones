@@ -1,7 +1,7 @@
 {
-  "version": "1.69.1",
-  "fecha": "2026-11-30T04:36:39+00:00",
-  "notas": "Manual de usuario actualizado:\n- Capturas nuevas de la pantalla de Venta (con los botones Apartar y Cupón), de Cupones y del asistente \"¿Te ayudamos?\" de la página.\n- Ejemplos paso a paso: cómo apartar una carta con anticipo y cómo crear un cupón de temporada.\n- Nuevas preguntas frecuentes: avisos que no llegan al celular, cupón que no aplica, apartado vencido, subasta que cerró más tarde, búsqueda de pedidos en el asistente y secciones del menú que cambiaron de lugar.\n- Glosario ordenado alfabéticamente con términos nuevos (App de Dino Cards, Asistente, Avisos al celular, Cierre suave).",
-  "instalador": "versiones/Instalar-DinoCards-1.69.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.69.1.exe.sig"
+  "version": "1.69.2",
+  "fecha": "2026-11-30T04:41:38+00:00",
+  "notas": "- La portada del manual ahora muestra la fecha y la versión actuales del programa (antes decía versión 1.35). Desde ahora se actualizan solas en cada versión.",
+  "instalador": "versiones/Instalar-DinoCards-1.69.2.exe",
+  "firma": "versiones/Instalar-DinoCards-1.69.2.exe.sig"
 }
