@@ -1,7 +1,7 @@
 {
-  "version": "1.67.0",
-  "fecha": "2026-11-30T03:30:21+00:00",
-  "notas": "Subastas protegidas contra el \"sniping\"\n\n- Si alguien puja en los últimos 2 minutos, el cierre de esa subasta se recorre a 2 minutos después de esa puja, las veces que haga falta.\n- Tope: una subasta no se extiende más de 30 minutos después de su hora original.\n- Solo se extiende la subasta que recibió la puja; en la página se marca como \"Extendida\" y sigue en su misma tanda.\n- En el punto de venta se ve cuántas veces se extendió y su hora original.\n- Los Términos y condiciones y la página de Subastas explican la regla.",
-  "instalador": "versiones/Instalar-DinoCards-1.67.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.67.0.exe.sig"
+  "version": "1.68.0",
+  "fecha": "2026-11-30T03:47:09+00:00",
+  "notas": "Asistente de ayuda en la página\n\n- Nuevo botón \"¿Te ayudamos?\" en todas las páginas de la tienda en línea.\n- ¿Dónde está mi pedido?: con el número de pedido y el WhatsApp, el cliente ve el estado, la paquetería y la guía.\n- Busco una carta o producto: busca en el inventario; si está agotado, ofrece \"Avísame cuando llegue\".\n- Respuestas rápidas de horario y ubicación, envíos, formas de pago, preventas y subastas.\n- Hablar con alguien: abre WhatsApp con el mensaje ya escrito.\n- En Pedidos → Visitas a la página ves qué temas se consultan más.",
+  "instalador": "versiones/Instalar-DinoCards-1.68.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.68.0.exe.sig"
 }

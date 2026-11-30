@@ -1,5 +1,16 @@
 # Novedades de Dino Cards
 
+## 1.68.0 · 2026-11-29
+
+Asistente de ayuda en la página
+
+- Nuevo botón "¿Te ayudamos?" en todas las páginas de la tienda en línea.
+- ¿Dónde está mi pedido?: con el número de pedido y el WhatsApp, el cliente ve el estado, la paquetería y la guía.
+- Busco una carta o producto: busca en el inventario; si está agotado, ofrece "Avísame cuando llegue".
+- Respuestas rápidas de horario y ubicación, envíos, formas de pago, preventas y subastas.
+- Hablar con alguien: abre WhatsApp con el mensaje ya escrito.
+- En Pedidos → Visitas a la página ves qué temas se consultan más.
+
 ## 1.67.0 · 2026-11-29
 
 Subastas protegidas contra el "sniping"
