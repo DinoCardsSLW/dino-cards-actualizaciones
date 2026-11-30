@@ -1,7 +1,7 @@
 {
-  "version": "1.66.0",
-  "fecha": "2026-11-30T03:23:25+00:00",
-  "notas": "App en el celular y avisos de subastas\n\n- La página se puede instalar como app en Android y iPhone, con el ícono de Dino Cards; abre directo en Subastas.\n- En Subastas y Mi cuenta aparece la invitación a instalarla (en iPhone explica cómo: Compartir → Agregar a inicio).\n- Los clientes pueden activar avisos en su celular desde Mi cuenta: cuando los superan en una puja, 10 minutos antes del cierre, cuando ganan y cuando su pago está por vencer.\n- También pueden activar avisos de nuevas tandas y nuevas preventas (apagados al inicio).\n- Al tocar un aviso se abre la subasta o Mi cuenta.",
-  "instalador": "versiones/Instalar-DinoCards-1.66.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.66.0.exe.sig"
+  "version": "1.67.0",
+  "fecha": "2026-11-30T03:30:21+00:00",
+  "notas": "Subastas protegidas contra el \"sniping\"\n\n- Si alguien puja en los últimos 2 minutos, el cierre de esa subasta se recorre a 2 minutos después de esa puja, las veces que haga falta.\n- Tope: una subasta no se extiende más de 30 minutos después de su hora original.\n- Solo se extiende la subasta que recibió la puja; en la página se marca como \"Extendida\" y sigue en su misma tanda.\n- En el punto de venta se ve cuántas veces se extendió y su hora original.\n- Los Términos y condiciones y la página de Subastas explican la regla.",
+  "instalador": "versiones/Instalar-DinoCards-1.67.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.67.0.exe.sig"
 }

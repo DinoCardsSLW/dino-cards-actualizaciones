@@ -1,5 +1,15 @@
 # Novedades de Dino Cards
 
+## 1.67.0 · 2026-11-29
+
+Subastas protegidas contra el "sniping"
+
+- Si alguien puja en los últimos 2 minutos, el cierre de esa subasta se recorre a 2 minutos después de esa puja, las veces que haga falta.
+- Tope: una subasta no se extiende más de 30 minutos después de su hora original.
+- Solo se extiende la subasta que recibió la puja; en la página se marca como "Extendida" y sigue en su misma tanda.
+- En el punto de venta se ve cuántas veces se extendió y su hora original.
+- Los Términos y condiciones y la página de Subastas explican la regla.
+
 ## 1.66.0 · 2026-11-29
 
 App en el celular y avisos de subastas
