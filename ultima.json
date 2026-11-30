@@ -1,7 +1,7 @@
 {
-  "version": "1.68.0",
-  "fecha": "2026-11-30T03:47:09+00:00",
-  "notas": "Asistente de ayuda en la página\n\n- Nuevo botón \"¿Te ayudamos?\" en todas las páginas de la tienda en línea.\n- ¿Dónde está mi pedido?: con el número de pedido y el WhatsApp, el cliente ve el estado, la paquetería y la guía.\n- Busco una carta o producto: busca en el inventario; si está agotado, ofrece \"Avísame cuando llegue\".\n- Respuestas rápidas de horario y ubicación, envíos, formas de pago, preventas y subastas.\n- Hablar con alguien: abre WhatsApp con el mensaje ya escrito.\n- En Pedidos → Visitas a la página ves qué temas se consultan más.",
-  "instalador": "versiones/Instalar-DinoCards-1.68.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.68.0.exe.sig"
+  "version": "1.68.1",
+  "fecha": "2026-11-30T03:58:03+00:00",
+  "notas": "Corrección del asistente de ayuda\n\n- La × del asistente \"¿Te ayudamos?\" ya lo cierra (en computadora y celular). Al volver a abrirlo conserva la conversación.",
+  "instalador": "versiones/Instalar-DinoCards-1.68.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.68.1.exe.sig"
 }

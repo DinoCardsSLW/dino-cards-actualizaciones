@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 1.68.1 · 2026-11-29
+
+Corrección del asistente de ayuda
+
+- La × del asistente "¿Te ayudamos?" ya lo cierra (en computadora y celular). Al volver a abrirlo conserva la conversación.
+
 ## 1.68.0 · 2026-11-29
 
 Asistente de ayuda en la página
