@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 1.70.0 · 2026-11-29
+
+**Ayuda con F1 y Acerca de**
+- Presiona **F1** en cualquier pantalla (o el botón **?** abajo del menú) y se abre la ayuda de esa pantalla: para qué sirve, los pasos más comunes y sus atajos de teclado. **Ver en el manual** abre el manual justo en esa sección. F1 otra vez o Esc la cierra.
+- **Acerca de Dino Cards** (desde la ayuda o tocando el número de versión abajo del menú): versión del programa y del servidor, si trabajas en el servidor o en esta PC, tu usuario, **Buscar actualizaciones**, **Abrir el manual** y **Soporte** por WhatsApp.
+- El manual ahora viene dentro del programa y del servidor, así que se abre desde cualquier computadora o celular conectado.
+
 ## 1.69.4 · 2026-11-29
 
 Manual de usuario más fácil de navegar:
