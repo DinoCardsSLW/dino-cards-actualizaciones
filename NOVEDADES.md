@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 1.72.0 · 2026-11-30
+
+**Ingresos a Excel**
+- En **Ajustes → Respaldos e importar → Ingresos a Excel** (programa de Windows) puedes activar que lo cobrado cada día llegue solo a un Excel: **Ingresos Dino Cards.xlsx**, en la misma carpeta que tu Excel de contabilidad. Tu Excel no se modifica; desde él jalas los números con una fórmula.
+- Hoja **Diario**: efectivo, tarjeta BBVA, Mercado Pago, transferencia, total cobrado, comisión de Mercado Pago, crédito en tienda usado, tickets, compras y retiros en efectivo, contado y diferencia del corte. Hoja **Mensual**: los mismos totales por mes.
+- Se actualiza solo al guardar cada corte, al abrir el programa y cada 30 minutos si hubo cambios.
+
 ## 1.71.2 · 2026-11-30
 
 - **Subastas: registrar un pago que no se capturó.** Si una subasta quedó como "Nadie pagó" pero el cliente sí pagó, ábrela en Subastas → Terminadas y presiona **Registrar pago**. Eliges quién pagó (sale primero la puja más alta), la forma de pago y el día que pagó. La venta queda en ese día, la pieza vuelve a salir del inventario y el cliente se desbloquea para subastas. Queda en la bitácora.
