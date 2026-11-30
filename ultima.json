@@ -1,7 +1,7 @@
 {
-  "version": "1.71.0",
-  "fecha": "2026-11-30T05:12:44+00:00",
-  "notas": "**Tu dinosaurio y nombres nuevos para los niveles**\n- Cada usuario puede elegir un **dinosaurio** en lugar de su inicial: T-Rex, Triceratops, Estegosaurio, Braquiosaurio, Velociraptor, Anquilosaurio, Pterodáctilo, Parasaurolofo, Espinosaurio, Paquicefalosaurio, Plesiosaurio o Bebé dino. Se elige tocando tu ícono abajo del menú; el administrador también lo cambia en Ajustes → Usuarios y permisos → Editar. Sale en la pantalla de entrada, abajo del menú y en la lista de usuarios.\n- Los niveles ahora se llaman **Administrador**, **Coordinador** y **Equipo de tienda** (antes Dueño, Encargado y Vendedor). Los permisos de cada uno no cambian.\n- En el corte, los turnos y los reportes, la columna \"Vendedor\" ahora dice \"Atendió\".\n- Manual actualizado con los nombres nuevos y capturas al día.",
-  "instalador": "versiones/Instalar-DinoCards-1.71.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.71.0.exe.sig"
+  "version": "1.71.1",
+  "fecha": "2026-11-30T06:19:22+00:00",
+  "notas": "- Un pedido por transferencia que ya **venció** ya no deja subir comprobantes en la página (antes sí dejaba). Ahora le dice al cliente que mande su comprobante por **WhatsApp**, con el mensaje ya escrito, para que lo revises tú.\n- El aviso \"No encontramos tu transferencia\" se lee bien en modo oscuro.",
+  "instalador": "versiones/Instalar-DinoCards-1.71.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.71.1.exe.sig"
 }

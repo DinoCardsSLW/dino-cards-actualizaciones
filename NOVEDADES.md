@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 1.71.1 · 2026-11-30
+
+- Un pedido por transferencia que ya **venció** ya no deja subir comprobantes en la página (antes sí dejaba). Ahora le dice al cliente que mande su comprobante por **WhatsApp**, con el mensaje ya escrito, para que lo revises tú.
+- El aviso "No encontramos tu transferencia" se lee bien en modo oscuro.
+
 ## 1.71.0 · 2026-11-29
 
 **Tu dinosaurio y nombres nuevos para los niveles**
