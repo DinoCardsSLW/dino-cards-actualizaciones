@@ -1,7 +1,7 @@
 {
-  "version": "1.73.0",
-  "fecha": "2026-12-01T01:03:18+00:00",
-  "notas": "**Preventas por expansión**\n- Nuevo botón **+ Preventa por expansión** en Pedidos → Preventas: creas todos los productos de una expansión (Booster Box, ETB, Booster Bundle, sobres…) en una sola ventana. Fechas, anticipo, imagen y publicación se capturan una vez; cada producto lleva su precio, costo, cupo, máximo por cliente, anticipo propio opcional y su **propia foto** (sin foto usa la de la expansión).\n- **Copiar de otra expansión** trae los productos y precios de una expansión anterior.\n- En la lista salen agrupadas por expansión, con **Editar grupo** (cambia fechas y anticipo a todas y agrega productos), **Cerrar todas** y **Marcar todas recibidas**.\n- En la página, la expansión se ve como un bloque con todos sus productos y tiene su propia página para compartir: /tienda/preventas/nombre-de-la-expansion.",
-  "instalador": "versiones/Instalar-DinoCards-1.73.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.73.0.exe.sig"
+  "version": "1.73.1",
+  "fecha": "2026-12-01T01:13:42+00:00",
+  "notas": "- Una preventa cuya **fecha límite de pago ya pasó** deja de ofrecerse para apartar en la página (sale como \"Apartado cerrado\") y en la lista del punto de venta aparece como \"Periodo terminado\". Antes, si no tenía fecha de fin, se podía seguir apartando aunque ya no se pudiera pagar en línea.",
+  "instalador": "versiones/Instalar-DinoCards-1.73.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.73.1.exe.sig"
 }

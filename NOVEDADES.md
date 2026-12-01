@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.73.1 · 2026-11-30
+
+- Una preventa cuya **fecha límite de pago ya pasó** deja de ofrecerse para apartar en la página (sale como "Apartado cerrado") y en la lista del punto de venta aparece como "Periodo terminado". Antes, si no tenía fecha de fin, se podía seguir apartando aunque ya no se pudiera pagar en línea.
+
 ## 1.73.0 · 2026-11-30
 
 **Preventas por expansión**
