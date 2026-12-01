@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.73.0 · 2026-11-30
+
+**Preventas por expansión**
+- Nuevo botón **+ Preventa por expansión** en Pedidos → Preventas: creas todos los productos de una expansión (Booster Box, ETB, Booster Bundle, sobres…) en una sola ventana. Fechas, anticipo, imagen y publicación se capturan una vez; cada producto lleva su precio, costo, cupo, máximo por cliente, anticipo propio opcional y su **propia foto** (sin foto usa la de la expansión).
+- **Copiar de otra expansión** trae los productos y precios de una expansión anterior.
+- En la lista salen agrupadas por expansión, con **Editar grupo** (cambia fechas y anticipo a todas y agrega productos), **Cerrar todas** y **Marcar todas recibidas**.
+- En la página, la expansión se ve como un bloque con todos sus productos y tiene su propia página para compartir: /tienda/preventas/nombre-de-la-expansion.
+
 ## 1.72.1 · 2026-11-30
 
 **Comisión de la terminal BBVA**

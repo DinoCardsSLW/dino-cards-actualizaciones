@@ -1,7 +1,7 @@
 {
-  "version": "1.72.1",
-  "fecha": "2026-11-30T23:57:17+00:00",
-  "notas": "**Comisión de la terminal BBVA**\n- Ahora se resta la comisión de la terminal BBVA (3% con IVA incluido; se cambia en Ajustes → Tienda).\n- En **Corte de caja**, debajo de Terminal BBVA, ves la comisión y cuánto te llega.\n- También se resta en **Reportes** (ganancia después de comisiones), en la **utilidad neta** de Gastos y en el **Excel de ingresos** (columna nueva \"Comisión BBVA\").",
-  "instalador": "versiones/Instalar-DinoCards-1.72.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.72.1.exe.sig"
+  "version": "1.73.0",
+  "fecha": "2026-12-01T01:03:18+00:00",
+  "notas": "**Preventas por expansión**\n- Nuevo botón **+ Preventa por expansión** en Pedidos → Preventas: creas todos los productos de una expansión (Booster Box, ETB, Booster Bundle, sobres…) en una sola ventana. Fechas, anticipo, imagen y publicación se capturan una vez; cada producto lleva su precio, costo, cupo, máximo por cliente, anticipo propio opcional y su **propia foto** (sin foto usa la de la expansión).\n- **Copiar de otra expansión** trae los productos y precios de una expansión anterior.\n- En la lista salen agrupadas por expansión, con **Editar grupo** (cambia fechas y anticipo a todas y agrega productos), **Cerrar todas** y **Marcar todas recibidas**.\n- En la página, la expansión se ve como un bloque con todos sus productos y tiene su propia página para compartir: /tienda/preventas/nombre-de-la-expansion.",
+  "instalador": "versiones/Instalar-DinoCards-1.73.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.73.0.exe.sig"
 }
