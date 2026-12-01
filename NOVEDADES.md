@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.75.0 · 2026-11-30
+
+- Preventas con nuevo diseño: cada preventa es una tarjeta con su foto, precio, apartadas, una barra con lo cobrado y sus fechas (cierra → pagar antes del → llega). Ya no hay barra para moverse de lado y los botones no se cortan.
+- Filtros arriba: En curso, Activas, Por recibir, Recibidas, Finalizadas y Todas, más un buscador por nombre, juego o expansión.
+- Avisos: "Cierra mañana" para las que están por cerrar, y en rojo si la fecha de llegada ya pasó y no la has marcado como recibida.
+- Nuevo botón ⋯ en cada preventa: Editar, Cerrar, Marcar recibida, Finalizar y **Eliminar preventa**.
+- Ya se pueden eliminar preventas (también desde Editar). Solo si no tienen pedidos sin entregar; los entregados o cancelados se quedan en el historial.
+
 ## 1.74.0 · 2026-11-30
 
 - Subastas por transferencia: el ganador ya puede **subir su comprobante en Mi cuenta** (una subasta o varias pagadas juntas). Te llega a Tienda en línea → Transferencias por confirmar, con aviso en la computadora.
