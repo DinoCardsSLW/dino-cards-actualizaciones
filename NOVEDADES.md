@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 1.75.1 · 2026-11-30
+
+- Los grupos de preventas (por expansión) ahora se abren y cierran: salen cerrados con su resumen y las fotos de sus productos en chiquito; dale clic al nombre para ver sus productos.
+- La app recuerda qué grupos dejaste abiertos, y al buscar se abren solos.
+
 ## 1.75.0 · 2026-11-30
 
 - Preventas con nuevo diseño: cada preventa es una tarjeta con su foto, precio, apartadas, una barra con lo cobrado y sus fechas (cierra → pagar antes del → llega). Ya no hay barra para moverse de lado y los botones no se cortan.

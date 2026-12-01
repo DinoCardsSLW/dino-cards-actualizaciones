@@ -1,7 +1,7 @@
 {
-  "version": "1.75.0",
-  "fecha": "2026-12-01T05:01:13+00:00",
-  "notas": "- Preventas con nuevo diseño: cada preventa es una tarjeta con su foto, precio, apartadas, una barra con lo cobrado y sus fechas (cierra → pagar antes del → llega). Ya no hay barra para moverse de lado y los botones no se cortan.\n- Filtros arriba: En curso, Activas, Por recibir, Recibidas, Finalizadas y Todas, más un buscador por nombre, juego o expansión.\n- Avisos: \"Cierra mañana\" para las que están por cerrar, y en rojo si la fecha de llegada ya pasó y no la has marcado como recibida.\n- Nuevo botón ⋯ en cada preventa: Editar, Cerrar, Marcar recibida, Finalizar y **Eliminar preventa**.\n- Ya se pueden eliminar preventas (también desde Editar). Solo si no tienen pedidos sin entregar; los entregados o cancelados se quedan en el historial.",
-  "instalador": "versiones/Instalar-DinoCards-1.75.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.75.0.exe.sig"
+  "version": "1.75.1",
+  "fecha": "2026-12-01T05:20:01+00:00",
+  "notas": "- Los grupos de preventas (por expansión) ahora se abren y cierran: salen cerrados con su resumen y las fotos de sus productos en chiquito; dale clic al nombre para ver sus productos.\n- La app recuerda qué grupos dejaste abiertos, y al buscar se abren solos.",
+  "instalador": "versiones/Instalar-DinoCards-1.75.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.75.1.exe.sig"
 }
