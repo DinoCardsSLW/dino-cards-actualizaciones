@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.74.0 · 2026-11-30
+
+- Subastas por transferencia: el ganador ya puede **subir su comprobante en Mi cuenta** (una subasta o varias pagadas juntas). Te llega a Tienda en línea → Transferencias por confirmar, con aviso en la computadora.
+- Al presionar **Confirmar pago**, la subasta se registra sola como venta con pago Transferencia (varias juntas, en una sola venta).
+- Con **No llegó**, al cliente le llega un correo con el motivo y tiene al menos 6 horas más para volver a subirlo.
+- Mientras el comprobante está por revisar, el plazo de pago de la subasta no vence. En Subastas → Por pagar sale la etiqueta "Transferencia por confirmar".
+- Corregido: el comprobante de los anticipos y abonos de preventa por transferencia no se podía subir desde Mi cuenta.
+
 ## 1.73.1 · 2026-11-30
 
 - Una preventa cuya **fecha límite de pago ya pasó** deja de ofrecerse para apartar en la página (sale como "Apartado cerrado") y en la lista del punto de venta aparece como "Periodo terminado". Antes, si no tenía fecha de fin, se podía seguir apartando aunque ya no se pudiera pagar en línea.

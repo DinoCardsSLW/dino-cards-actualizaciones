@@ -1,7 +1,7 @@
 {
-  "version": "1.73.1",
-  "fecha": "2026-12-01T01:13:42+00:00",
-  "notas": "- Una preventa cuya **fecha límite de pago ya pasó** deja de ofrecerse para apartar en la página (sale como \"Apartado cerrado\") y en la lista del punto de venta aparece como \"Periodo terminado\". Antes, si no tenía fecha de fin, se podía seguir apartando aunque ya no se pudiera pagar en línea.",
-  "instalador": "versiones/Instalar-DinoCards-1.73.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.73.1.exe.sig"
+  "version": "1.74.0",
+  "fecha": "2026-12-01T01:32:33+00:00",
+  "notas": "- Subastas por transferencia: el ganador ya puede **subir su comprobante en Mi cuenta** (una subasta o varias pagadas juntas). Te llega a Tienda en línea → Transferencias por confirmar, con aviso en la computadora.\n- Al presionar **Confirmar pago**, la subasta se registra sola como venta con pago Transferencia (varias juntas, en una sola venta).\n- Con **No llegó**, al cliente le llega un correo con el motivo y tiene al menos 6 horas más para volver a subirlo.\n- Mientras el comprobante está por revisar, el plazo de pago de la subasta no vence. En Subastas → Por pagar sale la etiqueta \"Transferencia por confirmar\".\n- Corregido: el comprobante de los anticipos y abonos de preventa por transferencia no se podía subir desde Mi cuenta.",
+  "instalador": "versiones/Instalar-DinoCards-1.74.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.74.0.exe.sig"
 }
