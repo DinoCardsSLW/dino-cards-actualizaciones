@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 1.75.2 · 2026-12-02
+
+- Página de subastas: las tarjetas ya no cambian de lugar solas. Las que cierran a la misma hora ahora van siempre en el mismo orden (por nombre), y una puja de último minuto no manda la tarjeta al final.
+- La lista ya no se vuelve a pintar cada 8 segundos si nada cambió, así que las fotos dejan de parpadear. Las pujas nuevas se siguen viendo al momento.
+
 ## 1.75.1 · 2026-11-30
 
 - Los grupos de preventas (por expansión) ahora se abren y cierran: salen cerrados con su resumen y las fotos de sus productos en chiquito; dale clic al nombre para ver sus productos.
