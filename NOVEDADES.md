@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 1.75.3 · 2026-12-03
+
+- Excel de contabilidad: el programa ahora usa solo la versión más nueva de tu archivo de gastos. Si en la misma carpeta haces "… V2.xlsx", "… V3.xlsx", etc., o le cambias el nombre, la encuentra y la conecta sin que hagas nada.
+- "Buscar en Google Drive" ya encuentra tu archivo de gastos aunque no se llame V1, y pone primero el más nuevo.
+- Los ajustes de pagos con tarjeta muestran bien la hoja de donde vienen (por ejemplo "Pedidos O14").
+
 ## 1.75.2 · 2026-12-02
 
 - Página de subastas: las tarjetas ya no cambian de lugar solas. Las que cierran a la misma hora ahora van siempre en el mismo orden (por nombre), y una puja de último minuto no manda la tarjeta al final.

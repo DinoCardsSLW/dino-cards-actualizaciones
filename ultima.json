@@ -1,7 +1,7 @@
 {
-  "version": "1.75.2",
-  "fecha": "2026-12-03T01:59:49+00:00",
-  "notas": "- Página de subastas: las tarjetas ya no cambian de lugar solas. Las que cierran a la misma hora ahora van siempre en el mismo orden (por nombre), y una puja de último minuto no manda la tarjeta al final.\n- La lista ya no se vuelve a pintar cada 8 segundos si nada cambió, así que las fotos dejan de parpadear. Las pujas nuevas se siguen viendo al momento.",
-  "instalador": "versiones/Instalar-DinoCards-1.75.2.exe",
-  "firma": "versiones/Instalar-DinoCards-1.75.2.exe.sig"
+  "version": "1.75.3",
+  "fecha": "2026-12-04T01:00:29+00:00",
+  "notas": "- Excel de contabilidad: el programa ahora usa solo la versión más nueva de tu archivo de gastos. Si en la misma carpeta haces \"… V2.xlsx\", \"… V3.xlsx\", etc., o le cambias el nombre, la encuentra y la conecta sin que hagas nada.\n- \"Buscar en Google Drive\" ya encuentra tu archivo de gastos aunque no se llame V1, y pone primero el más nuevo.\n- Los ajustes de pagos con tarjeta muestran bien la hoja de donde vienen (por ejemplo \"Pedidos O14\").",
+  "instalador": "versiones/Instalar-DinoCards-1.75.3.exe",
+  "firma": "versiones/Instalar-DinoCards-1.75.3.exe.sig"
 }
