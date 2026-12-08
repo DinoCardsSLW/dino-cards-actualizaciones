@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 1.76.0 · 2026-12-08
+
+- Punto de venta en el celular: barra abajo con Inicio, Venta, Pedidos, Caja y Más (abre el menú completo). La página ya no se hace chiquita: todo cabe a lo ancho.
+- Venta en el celular: productos en dos columnas y botón verde "Ver venta" que te lleva al carrito para cobrar.
+- En el celular, las ventanas (cobrar, detalle de pedido, formularios) se abren desde abajo con los botones siempre a la mano, y las pestañas se deslizan de lado.
+- Las entregas de preventa ya no muestran "Cancelar pedido" en el detalle (igual que en Caja), para que no se descuadre el pedido del cliente.
+
 ## 1.75.3 · 2026-12-03
 
 - Excel de contabilidad: el programa ahora usa solo la versión más nueva de tu archivo de gastos. Si en la misma carpeta haces "… V2.xlsx", "… V3.xlsx", etc., o le cambias el nombre, la encuentra y la conecta sin que hagas nada.
