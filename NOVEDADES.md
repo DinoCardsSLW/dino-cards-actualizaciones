@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 1.77.3 · 2026-12-08
+
+- Remisiones: al agregar una preventa, su producto entra solo a "Productos que vienen" con las piezas apartadas y su costo, y ahí puedes cambiar la cantidad y el costo.
+- Si la preventa todavía no tiene producto en el inventario, aparece como "Producto nuevo" y se da de alta al guardar la remisión.
+- Al recibir, cada preventa se liga al producto de su renglón.
+
 ## 1.77.2 · 2026-12-08
 
 - Remisiones: ahora una remisión puede traer **varias preventas**. Agrégalas una por una o todas las de una expansión de un jalón ("Todas las de …"); con la ✕ quitas una.
