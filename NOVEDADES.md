@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.77.0 · 2026-12-08
+
+- Nuevo **Informes** (antes Reportes), ahora en el menú aparte de Dinero. Abre en "Hoy" y tiene accesos rápidos: Hoy, Ayer, 7 días, Este mes, Mes pasado, 30 y 90 días.
+- Todo se compara contra otro periodo, con % de subida o bajada: un día contra el mismo día de la semana pasada, el mes contra los mismos días del mes pasado, o contra el año pasado.
+- Dos números lado a lado: **Vendido** (lo que se vendió o entregó, incluye preventas entregadas) y **Cobrado** (el dinero que entró, incluye abonos).
+- Gráfica de línea con el periodo anterior punteado (por hora si es un solo día). Toca un día para ver su detalle: formas de pago, horas y lo más vendido.
+- Desglose (brutas, descuentos, devoluciones, netas, ganancia, comisiones, gastos), ventas por canal y avisos útiles, como "vas $X arriba del martes pasado a esta hora".
+
 ## 1.76.0 · 2026-12-08
 
 - Punto de venta en el celular: barra abajo con Inicio, Venta, Pedidos, Caja y Más (abre el menú completo). La página ya no se hace chiquita: todo cabe a lo ancho.

@@ -1,7 +1,7 @@
 {
-  "version": "1.76.0",
-  "fecha": "2026-12-08T23:25:30+00:00",
-  "notas": "- Punto de venta en el celular: barra abajo con Inicio, Venta, Pedidos, Caja y Más (abre el menú completo). La página ya no se hace chiquita: todo cabe a lo ancho.\n- Venta en el celular: productos en dos columnas y botón verde \"Ver venta\" que te lleva al carrito para cobrar.\n- En el celular, las ventanas (cobrar, detalle de pedido, formularios) se abren desde abajo con los botones siempre a la mano, y las pestañas se deslizan de lado.\n- Las entregas de preventa ya no muestran \"Cancelar pedido\" en el detalle (igual que en Caja), para que no se descuadre el pedido del cliente.",
-  "instalador": "versiones/Instalar-DinoCards-1.76.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.76.0.exe.sig"
+  "version": "1.77.0",
+  "fecha": "2026-12-08T23:37:48+00:00",
+  "notas": "- Nuevo **Informes** (antes Reportes), ahora en el menú aparte de Dinero. Abre en \"Hoy\" y tiene accesos rápidos: Hoy, Ayer, 7 días, Este mes, Mes pasado, 30 y 90 días.\n- Todo se compara contra otro periodo, con % de subida o bajada: un día contra el mismo día de la semana pasada, el mes contra los mismos días del mes pasado, o contra el año pasado.\n- Dos números lado a lado: **Vendido** (lo que se vendió o entregó, incluye preventas entregadas) y **Cobrado** (el dinero que entró, incluye abonos).\n- Gráfica de línea con el periodo anterior punteado (por hora si es un solo día). Toca un día para ver su detalle: formas de pago, horas y lo más vendido.\n- Desglose (brutas, descuentos, devoluciones, netas, ganancia, comisiones, gastos), ventas por canal y avisos útiles, como \"vas $X arriba del martes pasado a esta hora\".",
+  "instalador": "versiones/Instalar-DinoCards-1.77.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.77.0.exe.sig"
 }
