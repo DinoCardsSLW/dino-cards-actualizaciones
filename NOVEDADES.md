@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 1.77.2 · 2026-12-08
+
+- Remisiones: ahora una remisión puede traer **varias preventas**. Agrégalas una por una o todas las de una expansión de un jalón ("Todas las de …"); con la ✕ quitas una.
+- Al recibir la remisión te ofrece marcar cada preventa como recibida y la liga a su propio producto.
+
 ## 1.77.1 · 2026-12-08
 
 - Pagos de tarjeta: el aviso del Excel ahora dice cuándo se guardó el archivo por última vez.

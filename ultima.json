@@ -1,7 +1,7 @@
 {
-  "version": "1.77.1",
-  "fecha": "2026-12-08T23:41:33+00:00",
-  "notas": "- Pagos de tarjeta: el aviso del Excel ahora dice cuándo se guardó el archivo por última vez.\n- Si el dinero capturado en tu Excel es de otro mes que el próximo pago (por ejemplo, diciembre cuando ya toca enero), te avisa que guardes el Excel y presiones \"Leer ahora\".",
-  "instalador": "versiones/Instalar-DinoCards-1.77.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.77.1.exe.sig"
+  "version": "1.77.2",
+  "fecha": "2026-12-08T23:45:21+00:00",
+  "notas": "- Remisiones: ahora una remisión puede traer **varias preventas**. Agrégalas una por una o todas las de una expansión de un jalón (\"Todas las de …\"); con la ✕ quitas una.\n- Al recibir la remisión te ofrece marcar cada preventa como recibida y la liga a su propio producto.",
+  "instalador": "versiones/Instalar-DinoCards-1.77.2.exe",
+  "firma": "versiones/Instalar-DinoCards-1.77.2.exe.sig"
 }
