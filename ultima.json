@@ -1,7 +1,7 @@
 {
-  "version": "1.77.0",
-  "fecha": "2026-12-08T23:37:48+00:00",
-  "notas": "- Nuevo **Informes** (antes Reportes), ahora en el menú aparte de Dinero. Abre en \"Hoy\" y tiene accesos rápidos: Hoy, Ayer, 7 días, Este mes, Mes pasado, 30 y 90 días.\n- Todo se compara contra otro periodo, con % de subida o bajada: un día contra el mismo día de la semana pasada, el mes contra los mismos días del mes pasado, o contra el año pasado.\n- Dos números lado a lado: **Vendido** (lo que se vendió o entregó, incluye preventas entregadas) y **Cobrado** (el dinero que entró, incluye abonos).\n- Gráfica de línea con el periodo anterior punteado (por hora si es un solo día). Toca un día para ver su detalle: formas de pago, horas y lo más vendido.\n- Desglose (brutas, descuentos, devoluciones, netas, ganancia, comisiones, gastos), ventas por canal y avisos útiles, como \"vas $X arriba del martes pasado a esta hora\".",
-  "instalador": "versiones/Instalar-DinoCards-1.77.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.77.0.exe.sig"
+  "version": "1.77.1",
+  "fecha": "2026-12-08T23:41:33+00:00",
+  "notas": "- Pagos de tarjeta: el aviso del Excel ahora dice cuándo se guardó el archivo por última vez.\n- Si el dinero capturado en tu Excel es de otro mes que el próximo pago (por ejemplo, diciembre cuando ya toca enero), te avisa que guardes el Excel y presiones \"Leer ahora\".",
+  "instalador": "versiones/Instalar-DinoCards-1.77.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.77.1.exe.sig"
 }

@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 1.77.1 · 2026-12-08
+
+- Pagos de tarjeta: el aviso del Excel ahora dice cuándo se guardó el archivo por última vez.
+- Si el dinero capturado en tu Excel es de otro mes que el próximo pago (por ejemplo, diciembre cuando ya toca enero), te avisa que guardes el Excel y presiones "Leer ahora".
+
 ## 1.77.0 · 2026-12-08
 
 - Nuevo **Informes** (antes Reportes), ahora en el menú aparte de Dinero. Abre en "Hoy" y tiene accesos rápidos: Hoy, Ayer, 7 días, Este mes, Mes pasado, 30 y 90 días.
