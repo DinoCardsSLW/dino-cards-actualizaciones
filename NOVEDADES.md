@@ -1,5 +1,15 @@
 # Novedades de Dino Cards
 
+## 1.78.0 · 2026-12-08
+
+**Reseñas de clientes**
+
+- Nuevo apartado **Tienda en línea → Reseñas**. Al activarlo, el servidor manda un correo pidiendo reseña a los clientes con correo que compraron en tienda (1 día después) y a los pedidos de la página (5 días después). Máximo una solicitud cada 30 días por cliente.
+- El cliente califica de 1 a 5 estrellas y deja un comentario. Si pone 4 o 5, se le invita a dejarla también en Google.
+- Tú decides qué se publica: Publicar, Ocultar, Responder o Eliminar. Opcional: publicar solas las de 4 y 5 estrellas.
+- Las reseñas publicadas aparecen en la nueva página **dinocards.com.mx/tienda/resenas** y en el inicio de la tienda ("Lo que dicen nuestros clientes").
+- Puedes agregar a mano las reseñas que ya tienes en Google con "+ Agregar reseña".
+
 ## 1.77.3 · 2026-12-08
 
 - Remisiones: al agregar una preventa, su producto entra solo a "Productos que vienen" con las piezas apartadas y su costo, y ahí puedes cambiar la cantidad y el costo.
