@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 1.81.1 · 2026-12-08
+
+**Correos a los clientes con el mismo diseño**
+
+- Los avisos de subastas (te superaron, ganaste, te la ofrecemos, revisa tu pago), del pile (por vencer, terminó el plazo), de la lista de deseos ("Ya llegó") y el aviso de ofertas ahora llegan con el diseño de Dino Cards, igual que los de pedidos: encabezado, botón ("Ver la subasta", "Ir a Mi cuenta", "Ver el producto", "Ver las ofertas") y el pie con la dirección.
+- Los montos de esos correos van con comas ($9,800 en lugar de $9800.00).
+
 ## 1.81.0 · 2026-12-08
 
 **Mejoras al punto de venta**
