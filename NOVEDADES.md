@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.82.1 · 2026-12-09
+
+**Ligar cajas con su sobre sin equivocarse**
+
+- En la ficha de una caja, la lista "Sobre suelto de esta caja" muestra primero los sobres del mismo juego, con su idioma y existencias (ya no salen otras cajas).
+- Al poner los sobres por caja, se liga solo el sobre del mismo juego e idioma con el nombre más parecido.
+- Aviso si el sobre ligado es de otro idioma o de otro juego, en la ficha y también al abrir la caja (antes de sumar los sobres).
+
 ## 1.82.0 · 2026-12-08
 
 **Correos de pedidos como ticket**
