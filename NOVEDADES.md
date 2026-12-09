@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.83.0 · 2026-12-09
+
+**Los sobres de cajas abiertas suman a la remisión**
+
+- Al abrir una caja en sobres, la app anota de qué remisión venía la caja. Lo que cobres de esos sobres suma al "Recuperado" de esa remisión en Inversión y resurtido (primero se venden los sobres sueltos que ya tenías, luego los de la caja).
+- En la tabla de la inversión verás, por ejemplo: "1 caja abierta · 10 de 24 sobres vendidos · $1,100 recuperado en sobres".
+- Para cajas que abriste antes de esta versión: en Inversión y resurtido abre la remisión y toca "Fue caja abierta" en el renglón de la caja.
+
 ## 1.82.3 · 2026-12-09
 
 **Inversión y resurtido toma en cuenta lo que sale sin venderse**

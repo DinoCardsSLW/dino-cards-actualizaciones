@@ -1,7 +1,7 @@
 {
-  "version": "1.82.3",
-  "fecha": "2026-12-09T23:29:02+00:00",
-  "notas": "**Inversión y resurtido toma en cuenta lo que sale sin venderse**\n\n- En el seguimiento de cada remisión (Inversión), \"Quedan\" ya no puede ser mayor que las existencias reales. Las cajas que abres en sobres y los ajustes a mano salen en la columna nueva \"Abiertas o ajustadas\" y dejan de contar como pendientes de vender.\n- Cada vez que abres una caja en sobres queda anotado en la Bitácora (qué caja, cuántas y a qué sobre se sumaron).",
-  "instalador": "versiones/Instalar-DinoCards-1.82.3.exe",
-  "firma": "versiones/Instalar-DinoCards-1.82.3.exe.sig"
+  "version": "1.83.0",
+  "fecha": "2026-12-09T23:34:16+00:00",
+  "notas": "**Los sobres de cajas abiertas suman a la remisión**\n\n- Al abrir una caja en sobres, la app anota de qué remisión venía la caja. Lo que cobres de esos sobres suma al \"Recuperado\" de esa remisión en Inversión y resurtido (primero se venden los sobres sueltos que ya tenías, luego los de la caja).\n- En la tabla de la inversión verás, por ejemplo: \"1 caja abierta · 10 de 24 sobres vendidos · $1,100 recuperado en sobres\".\n- Para cajas que abriste antes de esta versión: en Inversión y resurtido abre la remisión y toca \"Fue caja abierta\" en el renglón de la caja.",
+  "instalador": "versiones/Instalar-DinoCards-1.83.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.83.0.exe.sig"
 }
