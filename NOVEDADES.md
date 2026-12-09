@@ -1,5 +1,18 @@
 # Novedades de Dino Cards
 
+## 1.81.0 · 2026-12-08
+
+**Mejoras al punto de venta**
+
+- Tienda en línea: los pedidos por atender van del más viejo al más nuevo y los que llevan 2 días o más sin enviar o entregar salen en rojo ("Hace N días"), con un resumen arriba.
+- Inicio: los avisos van ordenados por urgencia (los urgentes en rojo) y cada uno tiene su botón: Atender, Hacer corte, Empacar, Revisar pagos…
+- Aviso de datos faltantes en Inicio e Inventario: productos sin costo, sin precio o publicados en la página sin foto. "Completar" te lleva a Revisión del inventario (nueva revisión "En la página sin foto").
+- Buscador general: Ctrl + K (o el botón 🔍 abajo del menú) busca productos, clientes, pedidos de la página, preventas, apartados y secciones.
+- Clientes: al tocar un cliente se abre su ficha con crédito, Dino Puntos, nivel, preventas, pedidos de la página y todos los botones (Historial, Tarjeta, WhatsApp, Ajustar crédito y puntos, Venderle, Editar).
+- Pedidos: cada canal (Tienda, Página web, Subasta, TikTok…) con su nombre bien escrito y su color.
+- Venta: fila "Lo más vendido" con lo que más sale en el mes para agregarlo con un toque.
+- Ajustes: buscador de ajustes arriba ("Buscar un ajuste…") y, en pantallas anchas, los recuadros en dos columnas.
+
 ## 1.80.0 · 2026-12-08
 
 **La página se ve mejor en el celular**
