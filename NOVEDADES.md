@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.82.2 · 2026-12-09
+
+- "+ Crear sobre" en la ficha de una caja propone bien el nombre: "… Booster DISPLAY" o "… Booster Box" → "… Booster Pack" (antes quedaba "Booster Booster Pack").
+
 ## 1.82.1 · 2026-12-09
 
 **Ligar cajas con su sobre sin equivocarse**

@@ -1,7 +1,7 @@
 {
-  "version": "1.82.1",
-  "fecha": "2026-12-09T23:06:40+00:00",
-  "notas": "**Ligar cajas con su sobre sin equivocarse**\n\n- En la ficha de una caja, la lista \"Sobre suelto de esta caja\" muestra primero los sobres del mismo juego, con su idioma y existencias (ya no salen otras cajas).\n- Al poner los sobres por caja, se liga solo el sobre del mismo juego e idioma con el nombre más parecido.\n- Aviso si el sobre ligado es de otro idioma o de otro juego, en la ficha y también al abrir la caja (antes de sumar los sobres).",
-  "instalador": "versiones/Instalar-DinoCards-1.82.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.82.1.exe.sig"
+  "version": "1.82.2",
+  "fecha": "2026-12-09T23:14:45+00:00",
+  "notas": "- \"+ Crear sobre\" en la ficha de una caja propone bien el nombre: \"… Booster DISPLAY\" o \"… Booster Box\" → \"… Booster Pack\" (antes quedaba \"Booster Booster Pack\").",
+  "instalador": "versiones/Instalar-DinoCards-1.82.2.exe",
+  "firma": "versiones/Instalar-DinoCards-1.82.2.exe.sig"
 }
