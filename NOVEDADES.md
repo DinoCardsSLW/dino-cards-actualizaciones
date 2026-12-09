@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 1.82.0 · 2026-12-08
+
+**Correos de pedidos como ticket**
+
+- Los correos de apartado, pago recibido, transferencia, envío en camino, devolución y cancelación ahora traen el pedido como un ticket: foto de cada producto, nombre, detalle (set, número, condición e idioma en cartas; juego, tipo e idioma en sellado), cantidad × precio, subtotal, descuentos, envío, total grande, fecha, cómo se entrega (con la dirección si es envío) y cómo se paga.
+
 ## 1.81.2 · 2026-12-08
 
 - Con el cobro en línea encendido, ya ninguna página muestra "Tienda en línea en pruebas · Muy pronto podrás pagar aquí" (seguía saliendo en Reseñas, Favoritos, Preguntas frecuentes, Lanzamientos y Vende tus cartas).

@@ -1,7 +1,7 @@
 {
-  "version": "1.81.2",
-  "fecha": "2026-12-09T05:08:34+00:00",
-  "notas": "- Con el cobro en línea encendido, ya ninguna página muestra \"Tienda en línea en pruebas · Muy pronto podrás pagar aquí\" (seguía saliendo en Reseñas, Favoritos, Preguntas frecuentes, Lanzamientos y Vende tus cartas).",
-  "instalador": "versiones/Instalar-DinoCards-1.81.2.exe",
-  "firma": "versiones/Instalar-DinoCards-1.81.2.exe.sig"
+  "version": "1.82.0",
+  "fecha": "2026-12-09T05:22:16+00:00",
+  "notas": "**Correos de pedidos como ticket**\n\n- Los correos de apartado, pago recibido, transferencia, envío en camino, devolución y cancelación ahora traen el pedido como un ticket: foto de cada producto, nombre, detalle (set, número, condición e idioma en cartas; juego, tipo e idioma en sellado), cantidad × precio, subtotal, descuentos, envío, total grande, fecha, cómo se entrega (con la dirección si es envío) y cómo se paga.",
+  "instalador": "versiones/Instalar-DinoCards-1.82.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.82.0.exe.sig"
 }
