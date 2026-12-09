@@ -1,7 +1,7 @@
 {
-  "version": "1.81.1",
-  "fecha": "2026-12-09T04:34:06+00:00",
-  "notas": "**Correos a los clientes con el mismo diseño**\n\n- Los avisos de subastas (te superaron, ganaste, te la ofrecemos, revisa tu pago), del pile (por vencer, terminó el plazo), de la lista de deseos (\"Ya llegó\") y el aviso de ofertas ahora llegan con el diseño de Dino Cards, igual que los de pedidos: encabezado, botón (\"Ver la subasta\", \"Ir a Mi cuenta\", \"Ver el producto\", \"Ver las ofertas\") y el pie con la dirección.\n- Los montos de esos correos van con comas ($9,800 en lugar de $9800.00).",
-  "instalador": "versiones/Instalar-DinoCards-1.81.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.81.1.exe.sig"
+  "version": "1.81.2",
+  "fecha": "2026-12-09T05:08:34+00:00",
+  "notas": "- Con el cobro en línea encendido, ya ninguna página muestra \"Tienda en línea en pruebas · Muy pronto podrás pagar aquí\" (seguía saliendo en Reseñas, Favoritos, Preguntas frecuentes, Lanzamientos y Vende tus cartas).",
+  "instalador": "versiones/Instalar-DinoCards-1.81.2.exe",
+  "firma": "versiones/Instalar-DinoCards-1.81.2.exe.sig"
 }

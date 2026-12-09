@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.81.2 · 2026-12-08
+
+- Con el cobro en línea encendido, ya ninguna página muestra "Tienda en línea en pruebas · Muy pronto podrás pagar aquí" (seguía saliendo en Reseñas, Favoritos, Preguntas frecuentes, Lanzamientos y Vende tus cartas).
+
 ## 1.81.1 · 2026-12-08
 
 **Correos a los clientes con el mismo diseño**
