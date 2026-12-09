@@ -1,7 +1,7 @@
 {
-  "version": "1.82.2",
-  "fecha": "2026-12-09T23:14:45+00:00",
-  "notas": "- \"+ Crear sobre\" en la ficha de una caja propone bien el nombre: \"… Booster DISPLAY\" o \"… Booster Box\" → \"… Booster Pack\" (antes quedaba \"Booster Booster Pack\").",
-  "instalador": "versiones/Instalar-DinoCards-1.82.2.exe",
-  "firma": "versiones/Instalar-DinoCards-1.82.2.exe.sig"
+  "version": "1.82.3",
+  "fecha": "2026-12-09T23:29:02+00:00",
+  "notas": "**Inversión y resurtido toma en cuenta lo que sale sin venderse**\n\n- En el seguimiento de cada remisión (Inversión), \"Quedan\" ya no puede ser mayor que las existencias reales. Las cajas que abres en sobres y los ajustes a mano salen en la columna nueva \"Abiertas o ajustadas\" y dejan de contar como pendientes de vender.\n- Cada vez que abres una caja en sobres queda anotado en la Bitácora (qué caja, cuántas y a qué sobre se sumaron).",
+  "instalador": "versiones/Instalar-DinoCards-1.82.3.exe",
+  "firma": "versiones/Instalar-DinoCards-1.82.3.exe.sig"
 }

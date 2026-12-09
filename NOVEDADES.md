@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 1.82.3 · 2026-12-09
+
+**Inversión y resurtido toma en cuenta lo que sale sin venderse**
+
+- En el seguimiento de cada remisión (Inversión), "Quedan" ya no puede ser mayor que las existencias reales. Las cajas que abres en sobres y los ajustes a mano salen en la columna nueva "Abiertas o ajustadas" y dejan de contar como pendientes de vender.
+- Cada vez que abres una caja en sobres queda anotado en la Bitácora (qué caja, cuántas y a qué sobre se sumaron).
+
 ## 1.82.2 · 2026-12-09
 
 - "+ Crear sobre" en la ficha de una caja propone bien el nombre: "… Booster DISPLAY" o "… Booster Box" → "… Booster Pack" (antes quedaba "Booster Booster Pack").
