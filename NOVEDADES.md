@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.83.1 · 2026-12-09
+
+- Manual de usuario al día con las novedades de diciembre: ficha del cliente, avisos de Inicio con botón, aviso de datos faltantes y revisión "En la página sin foto", buscador de ajustes, Excel desactualizado en Pagos de tarjeta, pedidos atrasados de la página, correos como ticket, nuevo inicio de la página, botón Ayuda en el celular y el atajo Ctrl + K.
+
 ## 1.83.0 · 2026-12-09
 
 **Los sobres de cajas abiertas suman a la remisión**

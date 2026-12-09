@@ -1,7 +1,7 @@
 {
-  "version": "1.83.0",
-  "fecha": "2026-12-09T23:34:16+00:00",
-  "notas": "**Los sobres de cajas abiertas suman a la remisión**\n\n- Al abrir una caja en sobres, la app anota de qué remisión venía la caja. Lo que cobres de esos sobres suma al \"Recuperado\" de esa remisión en Inversión y resurtido (primero se venden los sobres sueltos que ya tenías, luego los de la caja).\n- En la tabla de la inversión verás, por ejemplo: \"1 caja abierta · 10 de 24 sobres vendidos · $1,100 recuperado en sobres\".\n- Para cajas que abriste antes de esta versión: en Inversión y resurtido abre la remisión y toca \"Fue caja abierta\" en el renglón de la caja.",
-  "instalador": "versiones/Instalar-DinoCards-1.83.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.83.0.exe.sig"
+  "version": "1.83.1",
+  "fecha": "2026-12-09T23:38:40+00:00",
+  "notas": "- Manual de usuario al día con las novedades de diciembre: ficha del cliente, avisos de Inicio con botón, aviso de datos faltantes y revisión \"En la página sin foto\", buscador de ajustes, Excel desactualizado en Pagos de tarjeta, pedidos atrasados de la página, correos como ticket, nuevo inicio de la página, botón Ayuda en el celular y el atajo Ctrl + K.",
+  "instalador": "versiones/Instalar-DinoCards-1.83.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.83.1.exe.sig"
 }
