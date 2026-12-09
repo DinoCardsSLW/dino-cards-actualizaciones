@@ -1,7 +1,7 @@
 {
-  "version": "1.79.0",
-  "fecha": "2026-12-09T02:03:06+00:00",
-  "notas": "**Nuevo acomodo del inicio de la página**\n\n- En celular ya no sale el logo grande: los productos aparecen mucho antes.\n- Arriba, junto a los botones, se ve tu calificación (estrellas y número de reseñas).\n- Después de la bienvenida va el próximo torneo con su botón para inscribirse.\n- Nueva sección de Subastas en el inicio: las que cierran más pronto, con el precio actual.\n- Preventas: el inicio muestra solo las 3 que cierran más pronto, con botón para ver todas.\n- Dino Puntos ya no se repite: queda solo la franja de abajo.\n- En celular, \"Compra por juego\" es más compacto y las barras de arriba son más cortas. Cuando actives el cobro en línea, la barra de \"Tienda en línea en pruebas\" se quita sola.",
-  "instalador": "versiones/Instalar-DinoCards-1.79.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.79.0.exe.sig"
+  "version": "1.80.0",
+  "fecha": "2026-12-09T03:08:36+00:00",
+  "notas": "**La página se ve mejor en el celular**\n\n- En todas las páginas, las barras de arriba son de un renglón y el encabezado se esconde al bajar (vuelve al subir).\n- El botón de ayuda del dinosaurio ahora está en la barra de abajo (\"Ayuda\") y ya no tapa precios ni filtros.\n- Ficha de producto: la foto es más bajita y, al bajar, aparece una barra fija con el precio y \"Agregar al carrito\".\n- Preventas: cada preventa en tarjeta compacta; la página mide menos de la mitad.\n- El menú de arriba se desvanece a la orilla para que se note que se desliza, y muestra la sección en la que estás.\n- Los filtros por juego del catálogo y de preventas van en una sola fila que se desliza.\n- Subastas: los botones de las tandas dicen cuándo cierran (\"Cierran hoy\", \"Cierran jue 10\"), ya no salen dos iguales.\n- Pie de página más compacto; el horario se abre al tocar \"Ver horario\".\n- Con el cobro en línea activado, la barra \"Tienda en línea en pruebas\" ya no aparece en ninguna página.",
+  "instalador": "versiones/Instalar-DinoCards-1.80.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.80.0.exe.sig"
 }

@@ -1,5 +1,19 @@
 # Novedades de Dino Cards
 
+## 1.80.0 · 2026-12-08
+
+**La página se ve mejor en el celular**
+
+- En todas las páginas, las barras de arriba son de un renglón y el encabezado se esconde al bajar (vuelve al subir).
+- El botón de ayuda del dinosaurio ahora está en la barra de abajo ("Ayuda") y ya no tapa precios ni filtros.
+- Ficha de producto: la foto es más bajita y, al bajar, aparece una barra fija con el precio y "Agregar al carrito".
+- Preventas: cada preventa en tarjeta compacta; la página mide menos de la mitad.
+- El menú de arriba se desvanece a la orilla para que se note que se desliza, y muestra la sección en la que estás.
+- Los filtros por juego del catálogo y de preventas van en una sola fila que se desliza.
+- Subastas: los botones de las tandas dicen cuándo cierran ("Cierran hoy", "Cierran jue 10"), ya no salen dos iguales.
+- Pie de página más compacto; el horario se abre al tocar "Ver horario".
+- Con el cobro en línea activado, la barra "Tienda en línea en pruebas" ya no aparece en ninguna página.
+
 ## 1.79.0 · 2026-12-08
 
 **Nuevo acomodo del inicio de la página**
