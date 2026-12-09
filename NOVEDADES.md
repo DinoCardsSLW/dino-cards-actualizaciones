@@ -1,5 +1,17 @@
 # Novedades de Dino Cards
 
+## 1.79.0 · 2026-12-08
+
+**Nuevo acomodo del inicio de la página**
+
+- En celular ya no sale el logo grande: los productos aparecen mucho antes.
+- Arriba, junto a los botones, se ve tu calificación (estrellas y número de reseñas).
+- Después de la bienvenida va el próximo torneo con su botón para inscribirse.
+- Nueva sección de Subastas en el inicio: las que cierran más pronto, con el precio actual.
+- Preventas: el inicio muestra solo las 3 que cierran más pronto, con botón para ver todas.
+- Dino Puntos ya no se repite: queda solo la franja de abajo.
+- En celular, "Compra por juego" es más compacto y las barras de arriba son más cortas. Cuando actives el cobro en línea, la barra de "Tienda en línea en pruebas" se quita sola.
+
 ## 1.78.1 · 2026-12-08
 
 - La página de Reseñas se ve mejor cuando todavía no hay reseñas publicadas: invita a dejar reseña en Google y por WhatsApp.
