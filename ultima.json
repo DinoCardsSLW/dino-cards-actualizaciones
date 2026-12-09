@@ -1,7 +1,7 @@
 {
-  "version": "1.78.0",
-  "fecha": "2026-12-09T00:10:19+00:00",
-  "notas": "**Reseñas de clientes**\n\n- Nuevo apartado **Tienda en línea → Reseñas**. Al activarlo, el servidor manda un correo pidiendo reseña a los clientes con correo que compraron en tienda (1 día después) y a los pedidos de la página (5 días después). Máximo una solicitud cada 30 días por cliente.\n- El cliente califica de 1 a 5 estrellas y deja un comentario. Si pone 4 o 5, se le invita a dejarla también en Google.\n- Tú decides qué se publica: Publicar, Ocultar, Responder o Eliminar. Opcional: publicar solas las de 4 y 5 estrellas.\n- Las reseñas publicadas aparecen en la nueva página **dinocards.com.mx/tienda/resenas** y en el inicio de la tienda (\"Lo que dicen nuestros clientes\").\n- Puedes agregar a mano las reseñas que ya tienes en Google con \"+ Agregar reseña\".",
-  "instalador": "versiones/Instalar-DinoCards-1.78.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.78.0.exe.sig"
+  "version": "1.78.1",
+  "fecha": "2026-12-09T01:37:14+00:00",
+  "notas": "- La página de Reseñas se ve mejor cuando todavía no hay reseñas publicadas: invita a dejar reseña en Google y por WhatsApp.",
+  "instalador": "versiones/Instalar-DinoCards-1.78.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.78.1.exe.sig"
 }

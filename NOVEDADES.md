@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.78.1 · 2026-12-08
+
+- La página de Reseñas se ve mejor cuando todavía no hay reseñas publicadas: invita a dejar reseña en Google y por WhatsApp.
+
 ## 1.78.0 · 2026-12-08
 
 **Reseñas de clientes**
