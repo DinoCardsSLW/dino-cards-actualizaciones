@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 1.83.2 · 2026-12-09
+
+- Manual de usuario con imágenes nuevas: ficha del cliente, Inicio, preventas por expansión, caja ligada a su sobre, inversión con cajas abiertas, Informes, pedidos atrasados, reseñas, correo tipo ticket, el POS en el celular y las búsquedas (Ctrl + K y Ajustes).
+- Ejemplos nuevos en el manual: caja ligada al sobre equivocado, comparar las ventas de hoy contra la semana pasada, activar las reseñas, un pedido de la página atrasado y encontrar rápido a un cliente con Ctrl + K.
+- Página web: en tabletas y laptops chicas el menú de arriba ya no se amontona; queda en un solo renglón debajo del logo.
+- Buscador de Ajustes: ya no repite el nombre del apartado cuando es igual al del resultado.
+
 ## 1.83.1 · 2026-12-09
 
 - Manual de usuario al día con las novedades de diciembre: ficha del cliente, avisos de Inicio con botón, aviso de datos faltantes y revisión "En la página sin foto", buscador de ajustes, Excel desactualizado en Pagos de tarjeta, pedidos atrasados de la página, correos como ticket, nuevo inicio de la página, botón Ayuda en el celular y el atajo Ctrl + K.
