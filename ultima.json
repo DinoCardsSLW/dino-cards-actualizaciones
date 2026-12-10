@@ -1,7 +1,7 @@
 {
-  "version": "1.88.0",
-  "fecha": "2026-12-10T01:08:29+00:00",
-  "notas": "**Actualizar el programa ya no pide el corte de caja**\n\n- Si hay una versión nueva y das clic en la X, el aviso trae el botón \"Actualizar ahora\". No pide el corte: el programa se actualiza, se vuelve a abrir solo y tu turno sigue abierto.\n- Después de actualizar, para cerrar el programa se sigue pidiendo el corte a quien lo deba.\n- El aviso de versión nueva sale más pronto: el programa busca cada 30 minutos.",
-  "instalador": "versiones/Instalar-DinoCards-1.88.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.88.0.exe.sig"
+  "version": "1.89.0",
+  "fecha": "2026-12-10T02:53:56+00:00",
+  "notas": "**Banners animados en la página**\n\n- Nuevo tipo de anuncio: de 1 a 4 productos de tu inventario flotando sobre un fondo con los colores de su juego (Pokémon, One Piece, Yu-Gi-Oh!, Disney Lorcana, Magic y Riftbound). Se acomodan solos en computadora y celular.\n- En Ajustes → Página web → Anuncios y banners: \"Proponer un banner por juego\" arma los de cada juego principal; revísalos y presiona \"Guardar anuncios\". Con \"+ Banner animado\" haces uno nuevo.\n- Cada banner sale en la página de su juego y, si lo marcas, también en el carrusel del Inicio.\n- Los productos agotados se quitan solos del banner; si se agotan todos, el banner se oculta.\n- Edita los anuncios solo desde equipos con esta versión o una más nueva.",
+  "instalador": "versiones/Instalar-DinoCards-1.89.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.89.0.exe.sig"
 }

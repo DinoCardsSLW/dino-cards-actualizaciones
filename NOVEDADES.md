@@ -1,5 +1,15 @@
 # Novedades de Dino Cards
 
+## 1.89.0 · 2026-12-09
+
+**Banners animados en la página**
+
+- Nuevo tipo de anuncio: de 1 a 4 productos de tu inventario flotando sobre un fondo con los colores de su juego (Pokémon, One Piece, Yu-Gi-Oh!, Disney Lorcana, Magic y Riftbound). Se acomodan solos en computadora y celular.
+- En Ajustes → Página web → Anuncios y banners: "Proponer un banner por juego" arma los de cada juego principal; revísalos y presiona "Guardar anuncios". Con "+ Banner animado" haces uno nuevo.
+- Cada banner sale en la página de su juego y, si lo marcas, también en el carrusel del Inicio.
+- Los productos agotados se quitan solos del banner; si se agotan todos, el banner se oculta.
+- Edita los anuncios solo desde equipos con esta versión o una más nueva.
+
 ## 1.88.0 · 2026-12-09
 
 **Actualizar el programa ya no pide el corte de caja**
