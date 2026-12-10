@@ -1,5 +1,14 @@
 # Novedades de Dino Cards
 
+## 1.86.0 · 2026-12-09
+
+**Para cerrar el programa, primero se cierra la sesión**
+
+- A quien tenga el corte obligatorio, la X ya no le cierra el programa con la sesión abierta: sale el aviso "Primero cierra tu sesión".
+- Para cerrar sesión (también con "Cambiar usuario") hay que hacer el corte: con turno, cerrar el turno; sin turno, guardar el corte del día si cobró en la tienda o movió efectivo. Ahora también aplica al coordinador.
+- Ya sin sesión, la X cierra normal. Si no hay conexión con el servidor, también cierra.
+- La opción de cada usuario (Ajustes → Usuarios y permisos → Editar) ahora se llama "Corte de caja obligatorio". Incluye el aviso de las 9:30 p.m.
+
 ## 1.85.0 · 2026-12-09
 
 **El corte de caja se pide solo a las 9:30 p.m.**

@@ -1,7 +1,7 @@
 {
-  "version": "1.85.0",
-  "fecha": "2026-12-10T00:17:40+00:00",
-  "notas": "**El corte de caja se pide solo a las 9:30 p.m.**\n\n- A las 9:30 p.m., a quien tenga la sesión abierta y le falte su corte, la app se lo pide: con turno se abre \"Cerrar turno\"; sin turno sale un aviso con el botón \"Hacer corte\".\n- Si hay una venta en curso o alguien está capturando, espera a que termine. Con \"Seguir vendiendo\" o \"Más tarde\" se puede dejar para el cierre.\n- Es la misma opción de cada usuario (Ajustes → Usuarios y permisos → Editar), que ahora se llama \"Corte de caja a las 9:30 p.m. y al cerrar el programa\".",
-  "instalador": "versiones/Instalar-DinoCards-1.85.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.85.0.exe.sig"
+  "version": "1.86.0",
+  "fecha": "2026-12-10T00:49:32+00:00",
+  "notas": "**Para cerrar el programa, primero se cierra la sesión**\n\n- A quien tenga el corte obligatorio, la X ya no le cierra el programa con la sesión abierta: sale el aviso \"Primero cierra tu sesión\".\n- Para cerrar sesión (también con \"Cambiar usuario\") hay que hacer el corte: con turno, cerrar el turno; sin turno, guardar el corte del día si cobró en la tienda o movió efectivo. Ahora también aplica al coordinador.\n- Ya sin sesión, la X cierra normal. Si no hay conexión con el servidor, también cierra.\n- La opción de cada usuario (Ajustes → Usuarios y permisos → Editar) ahora se llama \"Corte de caja obligatorio\". Incluye el aviso de las 9:30 p.m.",
+  "instalador": "versiones/Instalar-DinoCards-1.86.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.86.0.exe.sig"
 }
