@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.88.0 · 2026-12-09
+
+**Actualizar el programa ya no pide el corte de caja**
+
+- Si hay una versión nueva y das clic en la X, el aviso trae el botón "Actualizar ahora". No pide el corte: el programa se actualiza, se vuelve a abrir solo y tu turno sigue abierto.
+- Después de actualizar, para cerrar el programa se sigue pidiendo el corte a quien lo deba.
+- El aviso de versión nueva sale más pronto: el programa busca cada 30 minutos.
+
 ## 1.87.0 · 2026-12-09
 
 **Productos distintos con el mismo código de barras**

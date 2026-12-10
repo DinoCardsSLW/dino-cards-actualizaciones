@@ -1,7 +1,7 @@
 {
-  "version": "1.87.0",
-  "fecha": "2026-12-10T01:03:37+00:00",
-  "notas": "**Productos distintos con el mismo código de barras**\n\n- Si dos productos traen el mismo código de fábrica, al escanearlo se abre \"¿Cuál es?\" con la foto, el precio y las existencias de cada uno. Toca el que tienes en la mano. Funciona en Venta, Entradas, Conteo y al consultar un precio.\n- Para repetir un código, ponlo en la ficha del segundo producto y presiona Guardar dos veces (la primera te avisa qué producto ya lo tiene).\n- Importante: actualiza todas las computadoras antes de repetir un código; las versiones anteriores no preguntan.",
-  "instalador": "versiones/Instalar-DinoCards-1.87.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.87.0.exe.sig"
+  "version": "1.88.0",
+  "fecha": "2026-12-10T01:08:29+00:00",
+  "notas": "**Actualizar el programa ya no pide el corte de caja**\n\n- Si hay una versión nueva y das clic en la X, el aviso trae el botón \"Actualizar ahora\". No pide el corte: el programa se actualiza, se vuelve a abrir solo y tu turno sigue abierto.\n- Después de actualizar, para cerrar el programa se sigue pidiendo el corte a quien lo deba.\n- El aviso de versión nueva sale más pronto: el programa busca cada 30 minutos.",
+  "instalador": "versiones/Instalar-DinoCards-1.88.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.88.0.exe.sig"
 }
