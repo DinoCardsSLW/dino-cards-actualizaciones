@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.85.0 · 2026-12-09
+
+**El corte de caja se pide solo a las 9:30 p.m.**
+
+- A las 9:30 p.m., a quien tenga la sesión abierta y le falte su corte, la app se lo pide: con turno se abre "Cerrar turno"; sin turno sale un aviso con el botón "Hacer corte".
+- Si hay una venta en curso o alguien está capturando, espera a que termine. Con "Seguir vendiendo" o "Más tarde" se puede dejar para el cierre.
+- Es la misma opción de cada usuario (Ajustes → Usuarios y permisos → Editar), que ahora se llama "Corte de caja a las 9:30 p.m. y al cerrar el programa".
+
 ## 1.84.0 · 2026-12-09
 
 **Corte de caja al cerrar el programa, por usuario**
