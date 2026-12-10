@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.84.0 · 2026-12-09
+
+**Corte de caja al cerrar el programa, por usuario**
+
+- En Ajustes → Usuarios y permisos → Editar, cada usuario tiene la opción "Corte de caja al cerrar el programa". Viene en Sí para todos, menos para los administradores.
+- Con la opción en Sí, si a la persona le falta su corte, la ventana no se cierra y se abre el corte: quien trabaja con turno cierra su turno; quien no, guarda el corte del día (solo si cobró en la tienda o movió efectivo después del último corte). Al terminar, se cierra la ventana otra vez.
+- Si no hay conexión con el servidor, la ventana sí se puede cerrar.
+
 ## 1.83.2 · 2026-12-09
 
 - Manual de usuario con imágenes nuevas: ficha del cliente, Inicio, preventas por expansión, caja ligada a su sobre, inversión con cajas abiertas, Informes, pedidos atrasados, reseñas, correo tipo ticket, el POS en el celular y las búsquedas (Ctrl + K y Ajustes).

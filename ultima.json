@@ -1,7 +1,7 @@
 {
-  "version": "1.83.2",
-  "fecha": "2026-12-09T23:57:52+00:00",
-  "notas": "- Manual de usuario con imágenes nuevas: ficha del cliente, Inicio, preventas por expansión, caja ligada a su sobre, inversión con cajas abiertas, Informes, pedidos atrasados, reseñas, correo tipo ticket, el POS en el celular y las búsquedas (Ctrl + K y Ajustes).\n- Ejemplos nuevos en el manual: caja ligada al sobre equivocado, comparar las ventas de hoy contra la semana pasada, activar las reseñas, un pedido de la página atrasado y encontrar rápido a un cliente con Ctrl + K.\n- Página web: en tabletas y laptops chicas el menú de arriba ya no se amontona; queda en un solo renglón debajo del logo.\n- Buscador de Ajustes: ya no repite el nombre del apartado cuando es igual al del resultado.",
-  "instalador": "versiones/Instalar-DinoCards-1.83.2.exe",
-  "firma": "versiones/Instalar-DinoCards-1.83.2.exe.sig"
+  "version": "1.84.0",
+  "fecha": "2026-12-10T00:11:40+00:00",
+  "notas": "**Corte de caja al cerrar el programa, por usuario**\n\n- En Ajustes → Usuarios y permisos → Editar, cada usuario tiene la opción \"Corte de caja al cerrar el programa\". Viene en Sí para todos, menos para los administradores.\n- Con la opción en Sí, si a la persona le falta su corte, la ventana no se cierra y se abre el corte: quien trabaja con turno cierra su turno; quien no, guarda el corte del día (solo si cobró en la tienda o movió efectivo después del último corte). Al terminar, se cierra la ventana otra vez.\n- Si no hay conexión con el servidor, la ventana sí se puede cerrar.",
+  "instalador": "versiones/Instalar-DinoCards-1.84.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.84.0.exe.sig"
 }
