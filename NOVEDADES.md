@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 1.90.2 · 2026-12-10
+
+**Cancelar pedidos en línea pagados con Mercado Pago**
+
+- Si cancelas desde Ventas la venta de un pedido en línea pagado con Mercado Pago, la app te lleva a "Cancelar y devolver el dinero". Antes solo cancelaba la venta: no devolvía el dinero, el pedido seguía activo y no se avisaba al cliente.
+- El detalle de cada pedido en línea muestra los correos que se le mandaron al cliente, con fecha y hora.
+
 ## 1.90.1 · 2026-12-09
 
 **Banners de la página: más rápidos y sin huecos**

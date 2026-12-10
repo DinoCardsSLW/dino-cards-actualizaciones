@@ -1,7 +1,7 @@
 {
-  "version": "1.90.1",
-  "fecha": "2026-12-10T03:41:36+00:00",
-  "notas": "**Banners de la página: más rápidos y sin huecos**\n\n- El Inicio baja las fotos de cada banner hasta que le toca salir, para que la página abra más rápido en celulares.\n- Los banners animados llenan todo el alto del carrusel, aunque otro anuncio sea más alto.\n- En pantallas medianas, el título ya no roza los productos.",
-  "instalador": "versiones/Instalar-DinoCards-1.90.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.90.1.exe.sig"
+  "version": "1.90.2",
+  "fecha": "2026-12-10T21:55:33+00:00",
+  "notas": "**Cancelar pedidos en línea pagados con Mercado Pago**\n\n- Si cancelas desde Ventas la venta de un pedido en línea pagado con Mercado Pago, la app te lleva a \"Cancelar y devolver el dinero\". Antes solo cancelaba la venta: no devolvía el dinero, el pedido seguía activo y no se avisaba al cliente.\n- El detalle de cada pedido en línea muestra los correos que se le mandaron al cliente, con fecha y hora.",
+  "instalador": "versiones/Instalar-DinoCards-1.90.2.exe",
+  "firma": "versiones/Instalar-DinoCards-1.90.2.exe.sig"
 }
