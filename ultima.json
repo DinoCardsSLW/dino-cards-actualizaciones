@@ -1,7 +1,7 @@
 {
-  "version": "1.90.0",
-  "fecha": "2026-12-10T03:29:43+00:00",
-  "notas": "**Banners de la página**\n\n- Corregido: en Ajustes ya no se borra lo que estás escribiendo cuando entra una venta o cambia otro dato.\n- Los banners animados también aceptan preventas publicadas. Si todo el banner es de preventas, el botón lleva a la preventa o a su expansión. Las cerradas o llenas se quitan solas.\n- Banner automático: la página de cada juego principal siempre tiene su banner con movimiento. Si no has hecho uno (o lo apagaste, venció o se agotó), se arma solo con 3 de sus productos sellados más nuevos.",
-  "instalador": "versiones/Instalar-DinoCards-1.90.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.90.0.exe.sig"
+  "version": "1.90.1",
+  "fecha": "2026-12-10T03:41:36+00:00",
+  "notas": "**Banners de la página: más rápidos y sin huecos**\n\n- El Inicio baja las fotos de cada banner hasta que le toca salir, para que la página abra más rápido en celulares.\n- Los banners animados llenan todo el alto del carrusel, aunque otro anuncio sea más alto.\n- En pantallas medianas, el título ya no roza los productos.",
+  "instalador": "versiones/Instalar-DinoCards-1.90.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.90.1.exe.sig"
 }

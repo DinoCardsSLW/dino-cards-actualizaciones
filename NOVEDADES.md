@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.90.1 · 2026-12-09
+
+**Banners de la página: más rápidos y sin huecos**
+
+- El Inicio baja las fotos de cada banner hasta que le toca salir, para que la página abra más rápido en celulares.
+- Los banners animados llenan todo el alto del carrusel, aunque otro anuncio sea más alto.
+- En pantallas medianas, el título ya no roza los productos.
+
 ## 1.90.0 · 2026-12-09
 
 **Banners de la página**
