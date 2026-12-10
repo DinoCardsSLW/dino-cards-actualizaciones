@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 1.92.0 · 2026-12-10
+
+- Inicio: la primera tarjeta ahora es **Cobrado hoy**: ventas del día más abonos y anticipos de preventas y apartados, con el desglose. Una preventa ya pagada no se vuelve a contar al entregarla.
+- Página web, Mi cuenta: cuando una preventa llega, el cliente ve **¡Ya llegó!** con lo que le falta pagar o la fecha hasta la que se la guardan (14 días).
+- Las preventas canceladas se ven 30 días con el motivo explicado para el cliente.
+- La página del pedido muestra los pasos con fecha (recibido, pagado, preparando o listo para recoger, enviado, entregado) y el botón **Rastrear mi paquete**.
+
 ## 1.91.1 · 2026-12-10
 
 **Pago total en la página de cada preventa**
