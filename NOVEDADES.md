@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.90.0 · 2026-12-09
+
+**Banners de la página**
+
+- Corregido: en Ajustes ya no se borra lo que estás escribiendo cuando entra una venta o cambia otro dato.
+- Los banners animados también aceptan preventas publicadas. Si todo el banner es de preventas, el botón lleva a la preventa o a su expansión. Las cerradas o llenas se quitan solas.
+- Banner automático: la página de cada juego principal siempre tiene su banner con movimiento. Si no has hecho uno (o lo apagaste, venció o se agotó), se arma solo con 3 de sus productos sellados más nuevos.
+
 ## 1.89.0 · 2026-12-09
 
 **Banners animados en la página**

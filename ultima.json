@@ -1,7 +1,7 @@
 {
-  "version": "1.89.0",
-  "fecha": "2026-12-10T02:53:56+00:00",
-  "notas": "**Banners animados en la página**\n\n- Nuevo tipo de anuncio: de 1 a 4 productos de tu inventario flotando sobre un fondo con los colores de su juego (Pokémon, One Piece, Yu-Gi-Oh!, Disney Lorcana, Magic y Riftbound). Se acomodan solos en computadora y celular.\n- En Ajustes → Página web → Anuncios y banners: \"Proponer un banner por juego\" arma los de cada juego principal; revísalos y presiona \"Guardar anuncios\". Con \"+ Banner animado\" haces uno nuevo.\n- Cada banner sale en la página de su juego y, si lo marcas, también en el carrusel del Inicio.\n- Los productos agotados se quitan solos del banner; si se agotan todos, el banner se oculta.\n- Edita los anuncios solo desde equipos con esta versión o una más nueva.",
-  "instalador": "versiones/Instalar-DinoCards-1.89.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.89.0.exe.sig"
+  "version": "1.90.0",
+  "fecha": "2026-12-10T03:29:43+00:00",
+  "notas": "**Banners de la página**\n\n- Corregido: en Ajustes ya no se borra lo que estás escribiendo cuando entra una venta o cambia otro dato.\n- Los banners animados también aceptan preventas publicadas. Si todo el banner es de preventas, el botón lleva a la preventa o a su expansión. Las cerradas o llenas se quitan solas.\n- Banner automático: la página de cada juego principal siempre tiene su banner con movimiento. Si no has hecho uno (o lo apagaste, venció o se agotó), se arma solo con 3 de sus productos sellados más nuevos.",
+  "instalador": "versiones/Instalar-DinoCards-1.90.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.90.0.exe.sig"
 }
