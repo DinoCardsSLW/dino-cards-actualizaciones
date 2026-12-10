@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 1.91.0 · 2026-12-10
+
+**Pagar la preventa completa en la página**
+
+- Al apartar una preventa en la página, el cliente elige entre "Solo el anticipo" o "Pago total", con Mercado Pago o por transferencia. Al pagarse el total, el pedido queda liquidado.
+- En el panel de pagos en línea, esos pagos aparecen como "Pago completo".
+
 ## 1.90.2 · 2026-12-10
 
 **Cancelar pedidos en línea pagados con Mercado Pago**
