@@ -1,7 +1,7 @@
 {
-  "version": "1.86.0",
-  "fecha": "2026-12-10T00:49:32+00:00",
-  "notas": "**Para cerrar el programa, primero se cierra la sesión**\n\n- A quien tenga el corte obligatorio, la X ya no le cierra el programa con la sesión abierta: sale el aviso \"Primero cierra tu sesión\".\n- Para cerrar sesión (también con \"Cambiar usuario\") hay que hacer el corte: con turno, cerrar el turno; sin turno, guardar el corte del día si cobró en la tienda o movió efectivo. Ahora también aplica al coordinador.\n- Ya sin sesión, la X cierra normal. Si no hay conexión con el servidor, también cierra.\n- La opción de cada usuario (Ajustes → Usuarios y permisos → Editar) ahora se llama \"Corte de caja obligatorio\". Incluye el aviso de las 9:30 p.m.",
-  "instalador": "versiones/Instalar-DinoCards-1.86.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.86.0.exe.sig"
+  "version": "1.87.0",
+  "fecha": "2026-12-10T01:03:37+00:00",
+  "notas": "**Productos distintos con el mismo código de barras**\n\n- Si dos productos traen el mismo código de fábrica, al escanearlo se abre \"¿Cuál es?\" con la foto, el precio y las existencias de cada uno. Toca el que tienes en la mano. Funciona en Venta, Entradas, Conteo y al consultar un precio.\n- Para repetir un código, ponlo en la ficha del segundo producto y presiona Guardar dos veces (la primera te avisa qué producto ya lo tiene).\n- Importante: actualiza todas las computadoras antes de repetir un código; las versiones anteriores no preguntan.",
+  "instalador": "versiones/Instalar-DinoCards-1.87.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.87.0.exe.sig"
 }

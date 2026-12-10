@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.87.0 · 2026-12-09
+
+**Productos distintos con el mismo código de barras**
+
+- Si dos productos traen el mismo código de fábrica, al escanearlo se abre "¿Cuál es?" con la foto, el precio y las existencias de cada uno. Toca el que tienes en la mano. Funciona en Venta, Entradas, Conteo y al consultar un precio.
+- Para repetir un código, ponlo en la ficha del segundo producto y presiona Guardar dos veces (la primera te avisa qué producto ya lo tiene).
+- Importante: actualiza todas las computadoras antes de repetir un código; las versiones anteriores no preguntan.
+
 ## 1.86.0 · 2026-12-09
 
 **Para cerrar el programa, primero se cierra la sesión**
