@@ -1,7 +1,7 @@
 {
-  "version": "1.91.0",
-  "fecha": "2026-12-10T22:20:40+00:00",
-  "notas": "**Pagar la preventa completa en la página**\n\n- Al apartar una preventa en la página, el cliente elige entre \"Solo el anticipo\" o \"Pago total\", con Mercado Pago o por transferencia. Al pagarse el total, el pedido queda liquidado.\n- En el panel de pagos en línea, esos pagos aparecen como \"Pago completo\".",
-  "instalador": "versiones/Instalar-DinoCards-1.91.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.91.0.exe.sig"
+  "version": "1.91.1",
+  "fecha": "2026-12-10T23:08:25+00:00",
+  "notas": "**Pago total en la página de cada preventa**\n\n- La página de cada preventa tiene el botón \"Pago total\" junto a \"Apartar\". Lleva a Mi cuenta con el pago total ya marcado.\n- Apartar por WhatsApp sigue disponible como liga debajo de los botones.\n- Corregido: en modo oscuro, el botón secundario de la página de la preventa casi no se veía.",
+  "instalador": "versiones/Instalar-DinoCards-1.91.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.91.1.exe.sig"
 }

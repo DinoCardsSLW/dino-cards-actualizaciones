@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 1.91.1 · 2026-12-10
+
+**Pago total en la página de cada preventa**
+
+- La página de cada preventa tiene el botón "Pago total" junto a "Apartar". Lleva a Mi cuenta con el pago total ya marcado.
+- Apartar por WhatsApp sigue disponible como liga debajo de los botones.
+- Corregido: en modo oscuro, el botón secundario de la página de la preventa casi no se veía.
+
 ## 1.91.0 · 2026-12-10
 
 **Pagar la preventa completa en la página**
