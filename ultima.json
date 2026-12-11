@@ -1,7 +1,7 @@
 {
-  "version": "1.92.0",
-  "fecha": "2026-12-10T23:46:31+00:00",
-  "notas": "- Inicio: la primera tarjeta ahora es **Cobrado hoy**: ventas del día más abonos y anticipos de preventas y apartados, con el desglose. Una preventa ya pagada no se vuelve a contar al entregarla.\n- Página web, Mi cuenta: cuando una preventa llega, el cliente ve **¡Ya llegó!** con lo que le falta pagar o la fecha hasta la que se la guardan (14 días).\n- Las preventas canceladas se ven 30 días con el motivo explicado para el cliente.\n- La página del pedido muestra los pasos con fecha (recibido, pagado, preparando o listo para recoger, enviado, entregado) y el botón **Rastrear mi paquete**.",
-  "instalador": "versiones/Instalar-DinoCards-1.92.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.92.0.exe.sig"
+  "version": "1.92.1",
+  "fecha": "2026-12-11T03:55:02+00:00",
+  "notas": "- Venta: el cliente ahora se busca escribiendo parte del nombre, el teléfono o el código DC. Se elige con un clic o con las flechas y Enter; Esc deja el que estaba.",
+  "instalador": "versiones/Instalar-DinoCards-1.92.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.92.1.exe.sig"
 }

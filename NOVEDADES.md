@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.92.1 · 2026-12-10
+
+- Venta: el cliente ahora se busca escribiendo parte del nombre, el teléfono o el código DC. Se elige con un clic o con las flechas y Enter; Esc deja el que estaba.
+
 ## 1.92.0 · 2026-12-10
 
 - Inicio: la primera tarjeta ahora es **Cobrado hoy**: ventas del día más abonos y anticipos de preventas y apartados, con el desglose. Una preventa ya pagada no se vuelve a contar al entregarla.
