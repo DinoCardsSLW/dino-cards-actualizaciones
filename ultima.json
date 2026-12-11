@@ -1,7 +1,7 @@
 {
-  "version": "1.92.1",
-  "fecha": "2026-12-11T03:55:02+00:00",
-  "notas": "- Venta: el cliente ahora se busca escribiendo parte del nombre, el teléfono o el código DC. Se elige con un clic o con las flechas y Enter; Esc deja el que estaba.",
-  "instalador": "versiones/Instalar-DinoCards-1.92.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.92.1.exe.sig"
+  "version": "1.92.2",
+  "fecha": "2026-12-11T04:19:03+00:00",
+  "notas": "- Subastas: si editas el producto después de crear la subasta (foto, idioma, condición, rareza…), la página muestra los datos actuales. Precio, incremento y pujas no cambian.",
+  "instalador": "versiones/Instalar-DinoCards-1.92.2.exe",
+  "firma": "versiones/Instalar-DinoCards-1.92.2.exe.sig"
 }
