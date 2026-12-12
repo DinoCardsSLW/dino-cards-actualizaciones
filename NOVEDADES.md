@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.92.3 · 2026-12-12
+
+- Subastas: se arregló la foto que no aparecía cuando el producto tenía una foto nueva.
+
 ## 1.92.2 · 2026-12-10
 
 - Subastas: si editas el producto después de crear la subasta (foto, idioma, condición, rareza…), la página muestra los datos actuales. Precio, incremento y pujas no cambian.

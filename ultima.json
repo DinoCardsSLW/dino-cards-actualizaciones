@@ -1,7 +1,7 @@
 {
-  "version": "1.92.2",
-  "fecha": "2026-12-11T04:19:03+00:00",
-  "notas": "- Subastas: si editas el producto después de crear la subasta (foto, idioma, condición, rareza…), la página muestra los datos actuales. Precio, incremento y pujas no cambian.",
-  "instalador": "versiones/Instalar-DinoCards-1.92.2.exe",
-  "firma": "versiones/Instalar-DinoCards-1.92.2.exe.sig"
+  "version": "1.92.3",
+  "fecha": "2026-12-12T23:23:12+00:00",
+  "notas": "- Subastas: se arregló la foto que no aparecía cuando el producto tenía una foto nueva.",
+  "instalador": "versiones/Instalar-DinoCards-1.92.3.exe",
+  "firma": "versiones/Instalar-DinoCards-1.92.3.exe.sig"
 }
