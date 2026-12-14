@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.93.0 · 2026-12-14
+
+- Página web: banners especiales con movimiento. El primero es One Piece OP-18 *The Dominance of God*: el cabello se mece, el fondo se acerca, el sobre flota con un brillo y el título se queda fijo. Se elige en Ajustes → Página web → un anuncio → **Banner especial**.
+
 ## 1.92.3 · 2026-12-12
 
 - Subastas: se arregló la foto que no aparecía cuando el producto tenía una foto nueva.
