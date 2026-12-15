@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.94.3 · 2026-12-15
+
+- **Dino Cards · Administración** ahora abre en Inicio (avisos y números del día). **Dino Cards · Caja** sigue abriendo en Venta.
+
 ## 1.94.2 · 2026-12-15
 
 - Las ventanas ahora se distinguen: **Dino Cards · Administración** (todo) y **Dino Cards · Caja** (solo lo del mostrador).
