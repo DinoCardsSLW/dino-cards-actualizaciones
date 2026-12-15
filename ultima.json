@@ -1,7 +1,7 @@
 {
-  "version": "1.93.1",
-  "fecha": "2026-12-15T00:02:08+00:00",
-  "notas": "- Preventas y apartados: si se pagan completos al crearlos, quedan como **Liquidado** (antes quedaban como Apartado). El servidor corrige solo los que ya estaban así.",
-  "instalador": "versiones/Instalar-DinoCards-1.93.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.93.1.exe.sig"
+  "version": "1.93.2",
+  "fecha": "2026-12-15T01:40:41+00:00",
+  "notas": "- El cliente se busca escribiendo (nombre, teléfono o código DC) también en las ventanas de preventas, apartados, torneos, envíos, pedidos y compras.\n- Subastas: la lista del punto de venta muestra la foto actual del producto.",
+  "instalador": "versiones/Instalar-DinoCards-1.93.2.exe",
+  "firma": "versiones/Instalar-DinoCards-1.93.2.exe.sig"
 }

@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 1.93.2 · 2026-12-14
+
+- El cliente se busca escribiendo (nombre, teléfono o código DC) también en las ventanas de preventas, apartados, torneos, envíos, pedidos y compras.
+- Subastas: la lista del punto de venta muestra la foto actual del producto.
+
 ## 1.93.1 · 2026-12-14
 
 - Preventas y apartados: si se pagan completos al crearlos, quedan como **Liquidado** (antes quedaban como Apartado). El servidor corrige solo los que ya estaban así.
