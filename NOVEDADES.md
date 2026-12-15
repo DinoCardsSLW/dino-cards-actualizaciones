@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.94.2 · 2026-12-15
+
+- Las ventanas ahora se distinguen: **Dino Cards · Administración** (todo) y **Dino Cards · Caja** (solo lo del mostrador).
+
 ## 1.94.1 · 2026-12-15
 
 - Se arregló que el acceso **Dino Cards Caja** no aparecía al actualizar automáticamente. Ahora se crea en el menú Inicio y, si tienes Dino Cards en el escritorio, también ahí.

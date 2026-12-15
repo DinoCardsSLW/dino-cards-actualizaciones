@@ -1,7 +1,7 @@
 {
-  "version": "1.94.1",
-  "fecha": "2026-12-15T18:32:29+00:00",
-  "notas": "- Se arregló que el acceso **Dino Cards Caja** no aparecía al actualizar automáticamente. Ahora se crea en el menú Inicio y, si tienes Dino Cards en el escritorio, también ahí.",
-  "instalador": "versiones/Instalar-DinoCards-1.94.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.94.1.exe.sig"
+  "version": "1.94.2",
+  "fecha": "2026-12-15T18:54:41+00:00",
+  "notas": "- Las ventanas ahora se distinguen: **Dino Cards · Administración** (todo) y **Dino Cards · Caja** (solo lo del mostrador).",
+  "instalador": "versiones/Instalar-DinoCards-1.94.2.exe",
+  "firma": "versiones/Instalar-DinoCards-1.94.2.exe.sig"
 }
