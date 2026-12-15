@@ -1,7 +1,7 @@
 {
-  "version": "1.94.0",
-  "fecha": "2026-12-15T18:10:44+00:00",
-  "notas": "- Nuevo acceso **Dino Cards Caja** (menú Inicio y escritorio): abre solo lo del mostrador: Venta, Pedidos, lo que se recoge de la tienda en línea, Clientes, Torneos y el corte de caja. **Dino Cards** sigue abriendo todo.",
-  "instalador": "versiones/Instalar-DinoCards-1.94.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.94.0.exe.sig"
+  "version": "1.94.1",
+  "fecha": "2026-12-15T18:32:29+00:00",
+  "notas": "- Se arregló que el acceso **Dino Cards Caja** no aparecía al actualizar automáticamente. Ahora se crea en el menú Inicio y, si tienes Dino Cards en el escritorio, también ahí.",
+  "instalador": "versiones/Instalar-DinoCards-1.94.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.94.1.exe.sig"
 }

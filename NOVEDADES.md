@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.94.1 · 2026-12-15
+
+- Se arregló que el acceso **Dino Cards Caja** no aparecía al actualizar automáticamente. Ahora se crea en el menú Inicio y, si tienes Dino Cards en el escritorio, también ahí.
+
 ## 1.94.0 · 2026-12-15
 
 - Nuevo acceso **Dino Cards Caja** (menú Inicio y escritorio): abre solo lo del mostrador: Venta, Pedidos, lo que se recoge de la tienda en línea, Clientes, Torneos y el corte de caja. **Dino Cards** sigue abriendo todo.
