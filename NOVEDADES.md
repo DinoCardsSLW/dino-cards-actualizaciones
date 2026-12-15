@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.94.0 · 2026-12-15
+
+- Nuevo acceso **Dino Cards Caja** (menú Inicio y escritorio): abre solo lo del mostrador: Venta, Pedidos, lo que se recoge de la tienda en línea, Clientes, Torneos y el corte de caja. **Dino Cards** sigue abriendo todo.
+
 ## 1.93.2 · 2026-12-14
 
 - El cliente se busca escribiendo (nombre, teléfono o código DC) también en las ventanas de preventas, apartados, torneos, envíos, pedidos y compras.

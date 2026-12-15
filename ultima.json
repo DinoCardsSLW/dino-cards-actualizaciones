@@ -1,7 +1,7 @@
 {
-  "version": "1.93.2",
-  "fecha": "2026-12-15T01:40:41+00:00",
-  "notas": "- El cliente se busca escribiendo (nombre, teléfono o código DC) también en las ventanas de preventas, apartados, torneos, envíos, pedidos y compras.\n- Subastas: la lista del punto de venta muestra la foto actual del producto.",
-  "instalador": "versiones/Instalar-DinoCards-1.93.2.exe",
-  "firma": "versiones/Instalar-DinoCards-1.93.2.exe.sig"
+  "version": "1.94.0",
+  "fecha": "2026-12-15T18:10:44+00:00",
+  "notas": "- Nuevo acceso **Dino Cards Caja** (menú Inicio y escritorio): abre solo lo del mostrador: Venta, Pedidos, lo que se recoge de la tienda en línea, Clientes, Torneos y el corte de caja. **Dino Cards** sigue abriendo todo.",
+  "instalador": "versiones/Instalar-DinoCards-1.94.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.94.0.exe.sig"
 }
