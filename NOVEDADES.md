@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.93.1 · 2026-12-14
+
+- Preventas y apartados: si se pagan completos al crearlos, quedan como **Liquidado** (antes quedaban como Apartado). El servidor corrige solo los que ya estaban así.
+
 ## 1.93.0 · 2026-12-14
 
 - Página web: banners especiales con movimiento. El primero es One Piece OP-18 *The Dominance of God*: el cabello se mece, el fondo se acerca, el sobre flota con un brillo y el título se queda fijo. Se elige en Ajustes → Página web → un anuncio → **Banner especial**.

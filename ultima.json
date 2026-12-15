@@ -1,7 +1,7 @@
 {
-  "version": "1.93.0",
-  "fecha": "2026-12-14T20:32:28+00:00",
-  "notas": "- Página web: banners especiales con movimiento. El primero es One Piece OP-18 *The Dominance of God*: el cabello se mece, el fondo se acerca, el sobre flota con un brillo y el título se queda fijo. Se elige en Ajustes → Página web → un anuncio → **Banner especial**.",
-  "instalador": "versiones/Instalar-DinoCards-1.93.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.93.0.exe.sig"
+  "version": "1.93.1",
+  "fecha": "2026-12-15T00:02:08+00:00",
+  "notas": "- Preventas y apartados: si se pagan completos al crearlos, quedan como **Liquidado** (antes quedaban como Apartado). El servidor corrige solo los que ya estaban así.",
+  "instalador": "versiones/Instalar-DinoCards-1.93.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.93.1.exe.sig"
 }
