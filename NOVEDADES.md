@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.95.0 · 2026-12-15
+
+- Página web: nueva sección **Coleccionables** en el menú, con los productos del juego "Figuras y coleccionables" (figuras, peluches y artículos de colección).
+
 ## 1.94.4 · 2026-12-15
 
 - Subastas (punto de venta): botones para filtrar por juego, como en la página.
