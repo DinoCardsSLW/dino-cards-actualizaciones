@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.94.4 · 2026-12-15
+
+- Subastas (punto de venta): botones para filtrar por juego, como en la página.
+
 ## 1.94.3 · 2026-12-15
 
 - **Dino Cards · Administración** ahora abre en Inicio (avisos y números del día). **Dino Cards · Caja** sigue abriendo en Venta.

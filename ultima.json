@@ -1,7 +1,7 @@
 {
-  "version": "1.94.3",
-  "fecha": "2026-12-15T19:08:22+00:00",
-  "notas": "- **Dino Cards · Administración** ahora abre en Inicio (avisos y números del día). **Dino Cards · Caja** sigue abriendo en Venta.",
-  "instalador": "versiones/Instalar-DinoCards-1.94.3.exe",
-  "firma": "versiones/Instalar-DinoCards-1.94.3.exe.sig"
+  "version": "1.94.4",
+  "fecha": "2026-12-16T02:48:13+00:00",
+  "notas": "- Subastas (punto de venta): botones para filtrar por juego, como en la página.",
+  "instalador": "versiones/Instalar-DinoCards-1.94.4.exe",
+  "firma": "versiones/Instalar-DinoCards-1.94.4.exe.sig"
 }
