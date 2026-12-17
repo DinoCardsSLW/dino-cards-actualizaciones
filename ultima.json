@@ -1,7 +1,7 @@
 {
-  "version": "1.97.0",
-  "fecha": "2026-12-17T03:24:29+00:00",
-  "notas": "- Nuevo: Buzón (Pedidos → Buzón). Registra las cartas que un cliente deja en la tienda para que otro las recoja: quién deja, quién recoge, qué es y una foto. Se genera un código de 4 números que se manda por WhatsApp; al entregar se pide ese código.\n- Quien recoge y tiene cuenta en la página ve su paquete y su código en Mi cuenta.",
-  "instalador": "versiones/Instalar-DinoCards-1.97.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.97.0.exe.sig"
+  "version": "1.97.1",
+  "fecha": "2026-12-17T03:27:47+00:00",
+  "notas": "- Buzón: quien dejó un paquete lo ve en su Mi cuenta de la página (\"Por recoger\" o \"Ya lo recogió\").\n- Buzón: el menú muestra cuántos paquetes hay por recoger.",
+  "instalador": "versiones/Instalar-DinoCards-1.97.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.97.1.exe.sig"
 }

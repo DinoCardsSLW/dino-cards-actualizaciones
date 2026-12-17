@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 1.97.1 · 2026-12-16
+
+- Buzón: quien dejó un paquete lo ve en su Mi cuenta de la página ("Por recoger" o "Ya lo recogió").
+- Buzón: el menú muestra cuántos paquetes hay por recoger.
+
 ## 1.97.0 · 2026-12-16
 
 - Nuevo: Buzón (Pedidos → Buzón). Registra las cartas que un cliente deja en la tienda para que otro las recoja: quién deja, quién recoge, qué es y una foto. Se genera un código de 4 números que se manda por WhatsApp; al entregar se pide ese código.
