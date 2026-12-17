@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 1.96.0 · 2026-12-16
+
+- Tienda en línea: la página de cada carta suelta ahora explica su condición (NM, LP, MP…) con liga a la guía de condición.
+- En las cartas con precio variable se muestra el precio de mercado de TCGplayer (en dólares, con la fecha de consulta) y una liga para verla allá.
+- Botón para pedir fotos de la carta por WhatsApp.
+
 ## 1.95.0 · 2026-12-15
 
 - Página web: nueva sección **Coleccionables** en el menú, con los productos del juego "Figuras y coleccionables" (figuras, peluches y artículos de colección).

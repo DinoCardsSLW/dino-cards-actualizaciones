@@ -1,7 +1,7 @@
 {
-  "version": "1.95.0",
-  "fecha": "2026-12-16T03:02:18+00:00",
-  "notas": "- Página web: nueva sección **Coleccionables** en el menú, con los productos del juego \"Figuras y coleccionables\" (figuras, peluches y artículos de colección).",
-  "instalador": "versiones/Instalar-DinoCards-1.95.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.95.0.exe.sig"
+  "version": "1.96.0",
+  "fecha": "2026-12-17T02:14:26+00:00",
+  "notas": "- Tienda en línea: la página de cada carta suelta ahora explica su condición (NM, LP, MP…) con liga a la guía de condición.\n- En las cartas con precio variable se muestra el precio de mercado de TCGplayer (en dólares, con la fecha de consulta) y una liga para verla allá.\n- Botón para pedir fotos de la carta por WhatsApp.",
+  "instalador": "versiones/Instalar-DinoCards-1.96.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.96.0.exe.sig"
 }
