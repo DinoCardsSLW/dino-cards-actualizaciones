@@ -1,7 +1,7 @@
 {
-  "version": "1.96.0",
-  "fecha": "2026-12-17T02:14:26+00:00",
-  "notas": "- Tienda en línea: la página de cada carta suelta ahora explica su condición (NM, LP, MP…) con liga a la guía de condición.\n- En las cartas con precio variable se muestra el precio de mercado de TCGplayer (en dólares, con la fecha de consulta) y una liga para verla allá.\n- Botón para pedir fotos de la carta por WhatsApp.",
-  "instalador": "versiones/Instalar-DinoCards-1.96.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.96.0.exe.sig"
+  "version": "1.96.1",
+  "fecha": "2026-12-17T02:19:50+00:00",
+  "notas": "- Subastas → Por pagar: las subastas de quien solo ganó una ya no aparecen debajo del grupo de otro cliente; ahora van bajo su propio encabezado \"Una subasta por ganador\".",
+  "instalador": "versiones/Instalar-DinoCards-1.96.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.96.1.exe.sig"
 }

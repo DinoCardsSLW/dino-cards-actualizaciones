@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.96.1 · 2026-12-16
+
+- Subastas → Por pagar: las subastas de quien solo ganó una ya no aparecen debajo del grupo de otro cliente; ahora van bajo su propio encabezado "Una subasta por ganador".
+
 ## 1.96.0 · 2026-12-16
 
 - Tienda en línea: la página de cada carta suelta ahora explica su condición (NM, LP, MP…) con liga a la guía de condición.
