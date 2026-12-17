@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.97.2 · 2026-12-16
+
+- Celular: las pestañas de arriba de cada sección (por ejemplo Pedidos → Buzón) bajan a otro renglón cuando no caben, en vez de quedar escondidas.
+
 ## 1.97.1 · 2026-12-16
 
 - Buzón: quien dejó un paquete lo ve en su Mi cuenta de la página ("Por recoger" o "Ya lo recogió").
