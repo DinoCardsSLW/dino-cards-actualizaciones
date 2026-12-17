@@ -1,7 +1,7 @@
 {
-  "version": "1.99.0",
-  "fecha": "2026-12-17T04:38:18+00:00",
-  "notas": "- Buzón: cuando caja recibe un paquete, a quien lo recoge (si tiene cuenta en la página) le llega un correo con su código y un aviso al celular. Nueva opción en los avisos de Mi cuenta: \"Me dejan un paquete en el buzón\".",
-  "instalador": "versiones/Instalar-DinoCards-1.99.0.exe",
-  "firma": "versiones/Instalar-DinoCards-1.99.0.exe.sig"
+  "version": "1.99.1",
+  "fecha": "2026-12-17T05:02:49+00:00",
+  "notas": "- Buzón: para dejar y recoger hay que tener cuenta. En la página basta el WhatsApp de quien recoge (su nombre es opcional y se toma de su cuenta); si ese número no tiene cuenta, no deja registrar.\n- Buzón en caja: \"+ Dejar paquete\" pide elegir de la lista a quien deja y a quien recoge (los dos deben ser clientes).",
+  "instalador": "versiones/Instalar-DinoCards-1.99.1.exe",
+  "firma": "versiones/Instalar-DinoCards-1.99.1.exe.sig"
 }

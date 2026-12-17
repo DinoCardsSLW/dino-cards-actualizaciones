@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 1.99.1 · 2026-12-16
+
+- Buzón: para dejar y recoger hay que tener cuenta. En la página basta el WhatsApp de quien recoge (su nombre es opcional y se toma de su cuenta); si ese número no tiene cuenta, no deja registrar.
+- Buzón en caja: "+ Dejar paquete" pide elegir de la lista a quien deja y a quien recoge (los dos deben ser clientes).
+
 ## 1.99.0 · 2026-12-16
 
 - Buzón: cuando caja recibe un paquete, a quien lo recoge (si tiene cuenta en la página) le llega un correo con su código y un aviso al celular. Nueva opción en los avisos de Mi cuenta: "Me dejan un paquete en el buzón".
