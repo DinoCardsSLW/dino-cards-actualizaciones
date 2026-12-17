@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 1.99.3 · 2026-12-17
+
+- Tienda en línea: menú nuevo por juego. Pokémon, Yu-Gi-Oh!, One Piece y Riftbound abren su lista (Todo el juego, Sellado, Cartas sueltas, Preventas).
+- "Más" junta el resto: toda la tienda, Calendario de lanzamientos, Disney Lorcana, Magic, Vende tus cartas, Buzón (solo cuentas marcadas), Reseñas y Ayuda.
+- Preventas se puede filtrar por juego desde el menú.
+
 ## 1.99.2 · 2026-12-16
 
 - Tienda en línea: se quitó el precio de TCGplayer de la página de cada carta suelta. Se queda la explicación de la condición con su liga a la guía.

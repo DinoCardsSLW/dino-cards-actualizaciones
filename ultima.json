@@ -1,7 +1,7 @@
 {
-  "version": "1.99.2",
-  "fecha": "2026-12-17T05:14:08+00:00",
-  "notas": "- Tienda en línea: se quitó el precio de TCGplayer de la página de cada carta suelta. Se queda la explicación de la condición con su liga a la guía.",
-  "instalador": "versiones/Instalar-DinoCards-1.99.2.exe",
-  "firma": "versiones/Instalar-DinoCards-1.99.2.exe.sig"
+  "version": "1.99.3",
+  "fecha": "2026-12-17T19:22:51+00:00",
+  "notas": "- Tienda en línea: menú nuevo por juego. Pokémon, Yu-Gi-Oh!, One Piece y Riftbound abren su lista (Todo el juego, Sellado, Cartas sueltas, Preventas).\n- \"Más\" junta el resto: toda la tienda, Calendario de lanzamientos, Disney Lorcana, Magic, Vende tus cartas, Buzón (solo cuentas marcadas), Reseñas y Ayuda.\n- Preventas se puede filtrar por juego desde el menú.",
+  "instalador": "versiones/Instalar-DinoCards-1.99.3.exe",
+  "firma": "versiones/Instalar-DinoCards-1.99.3.exe.sig"
 }
