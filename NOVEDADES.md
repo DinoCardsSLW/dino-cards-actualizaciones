@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.98.1 · 2026-12-16
+
+- Buzón desde la página: el cliente toma la foto de las cartas al registrar el paquete (obligatoria). En caja se ve al recibir y, si no coincide, se puede tomar otra.
+
 ## 1.98.0 · 2026-12-16
 
 - Buzón desde la página (en prueba): los clientes marcados ("Puede registrar paquetes del Buzón desde la página", en Clientes → Editar, solo lo ve el dueño) registran en Mi cuenta qué van a dejar y para quién.
