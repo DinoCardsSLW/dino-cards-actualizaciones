@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 1.97.0 · 2026-12-16
+
+- Nuevo: Buzón (Pedidos → Buzón). Registra las cartas que un cliente deja en la tienda para que otro las recoja: quién deja, quién recoge, qué es y una foto. Se genera un código de 4 números que se manda por WhatsApp; al entregar se pide ese código.
+- Quien recoge y tiene cuenta en la página ve su paquete y su código en Mi cuenta.
+
 ## 1.96.1 · 2026-12-16
 
 - Subastas → Por pagar: las subastas de quien solo ganó una ya no aparecen debajo del grupo de otro cliente; ahora van bajo su propio encabezado "Una subasta por ganador".
