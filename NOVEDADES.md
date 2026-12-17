@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 1.98.0 · 2026-12-16
+
+- Buzón desde la página (en prueba): los clientes marcados ("Puede registrar paquetes del Buzón desde la página", en Clientes → Editar, solo lo ve el dueño) registran en Mi cuenta qué van a dejar y para quién.
+- Buzón → nueva pestaña "Por recibir": cuando el cliente trae las cartas, caja toca Recibir, toma la foto y se genera el código para quien recoge.
+
 ## 1.97.2 · 2026-12-16
 
 - Celular: las pestañas de arriba de cada sección (por ejemplo Pedidos → Buzón) bajan a otro renglón cuando no caben, en vez de quedar escondidas.

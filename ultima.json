@@ -1,7 +1,7 @@
 {
-  "version": "1.97.2",
-  "fecha": "2026-12-17T03:41:24+00:00",
-  "notas": "- Celular: las pestañas de arriba de cada sección (por ejemplo Pedidos → Buzón) bajan a otro renglón cuando no caben, en vez de quedar escondidas.",
-  "instalador": "versiones/Instalar-DinoCards-1.97.2.exe",
-  "firma": "versiones/Instalar-DinoCards-1.97.2.exe.sig"
+  "version": "1.98.0",
+  "fecha": "2026-12-17T03:47:51+00:00",
+  "notas": "- Buzón desde la página (en prueba): los clientes marcados (\"Puede registrar paquetes del Buzón desde la página\", en Clientes → Editar, solo lo ve el dueño) registran en Mi cuenta qué van a dejar y para quién.\n- Buzón → nueva pestaña \"Por recibir\": cuando el cliente trae las cartas, caja toca Recibir, toma la foto y se genera el código para quien recoge.",
+  "instalador": "versiones/Instalar-DinoCards-1.98.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.98.0.exe.sig"
 }
