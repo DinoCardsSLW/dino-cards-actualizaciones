@@ -1,7 +1,7 @@
 {
-  "version": "1.98.1",
-  "fecha": "2026-12-17T03:56:44+00:00",
-  "notas": "- Buzón desde la página: el cliente toma la foto de las cartas al registrar el paquete (obligatoria). En caja se ve al recibir y, si no coincide, se puede tomar otra.",
-  "instalador": "versiones/Instalar-DinoCards-1.98.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.98.1.exe.sig"
+  "version": "1.99.0",
+  "fecha": "2026-12-17T04:38:18+00:00",
+  "notas": "- Buzón: cuando caja recibe un paquete, a quien lo recoge (si tiene cuenta en la página) le llega un correo con su código y un aviso al celular. Nueva opción en los avisos de Mi cuenta: \"Me dejan un paquete en el buzón\".",
+  "instalador": "versiones/Instalar-DinoCards-1.99.0.exe",
+  "firma": "versiones/Instalar-DinoCards-1.99.0.exe.sig"
 }

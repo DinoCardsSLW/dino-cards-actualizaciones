@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.99.0 · 2026-12-16
+
+- Buzón: cuando caja recibe un paquete, a quien lo recoge (si tiene cuenta en la página) le llega un correo con su código y un aviso al celular. Nueva opción en los avisos de Mi cuenta: "Me dejan un paquete en el buzón".
+
 ## 1.98.1 · 2026-12-16
 
 - Buzón desde la página: el cliente toma la foto de las cartas al registrar el paquete (obligatoria). En caja se ve al recibir y, si no coincide, se puede tomar otra.
