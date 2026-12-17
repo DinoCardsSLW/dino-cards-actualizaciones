@@ -1,7 +1,7 @@
 {
-  "version": "1.99.1",
-  "fecha": "2026-12-17T05:02:49+00:00",
-  "notas": "- Buzón: para dejar y recoger hay que tener cuenta. En la página basta el WhatsApp de quien recoge (su nombre es opcional y se toma de su cuenta); si ese número no tiene cuenta, no deja registrar.\n- Buzón en caja: \"+ Dejar paquete\" pide elegir de la lista a quien deja y a quien recoge (los dos deben ser clientes).",
-  "instalador": "versiones/Instalar-DinoCards-1.99.1.exe",
-  "firma": "versiones/Instalar-DinoCards-1.99.1.exe.sig"
+  "version": "1.99.2",
+  "fecha": "2026-12-17T05:14:08+00:00",
+  "notas": "- Tienda en línea: se quitó el precio de TCGplayer de la página de cada carta suelta. Se queda la explicación de la condición con su liga a la guía.",
+  "instalador": "versiones/Instalar-DinoCards-1.99.2.exe",
+  "firma": "versiones/Instalar-DinoCards-1.99.2.exe.sig"
 }

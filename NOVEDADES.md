@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.99.2 · 2026-12-16
+
+- Tienda en línea: se quitó el precio de TCGplayer de la página de cada carta suelta. Se queda la explicación de la condición con su liga a la guía.
+
 ## 1.99.1 · 2026-12-16
 
 - Buzón: para dejar y recoger hay que tener cuenta. En la página basta el WhatsApp de quien recoge (su nombre es opcional y se toma de su cuenta); si ese número no tiene cuenta, no deja registrar.
