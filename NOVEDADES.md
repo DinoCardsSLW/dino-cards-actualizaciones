@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 1.99.4 · 2026-12-17
+
+- Inventario: en la ficha de una Booster Box, si el sobre suelto ya está elegido pero no se ha guardado, ahora sale "Guardar y abrir caja" (antes pedía ligar el sobre aunque ya se viera elegido).
+
 ## 1.99.3 · 2026-12-17
 
 - Tienda en línea: menú nuevo por juego. Pokémon, Yu-Gi-Oh!, One Piece y Riftbound abren su lista (Todo el juego, Sellado, Cartas sueltas, Preventas).
