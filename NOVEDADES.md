@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 2.0.0 · 2026-12-18
+
+- ¡Versión 2.0! Tienda en línea con menú nuevo: "Juegos de cartas" abre un panel con Pokémon, Yu-Gi-Oh!, One Piece, Riftbound, Disney Lorcana y Magic: The Gathering (Sellado, Cartas sueltas y Preventas de cada uno, y "Todos los juegos").
+- "Más" queda con Calendario de lanzamientos, Vende tus cartas, Buzón (solo cuentas marcadas), Reseñas y Ayuda. En computadora vuelven a verse los textos de "Mi cuenta" y "WhatsApp".
+
 ## 1.99.4 · 2026-12-17
 
 - Inventario: en la ficha de una Booster Box, si el sobre suelto ya está elegido pero no se ha guardado, ahora sale "Guardar y abrir caja" (antes pedía ligar el sobre aunque ya se viera elegido).
