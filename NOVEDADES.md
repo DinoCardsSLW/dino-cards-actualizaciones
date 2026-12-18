@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.0.1 · 2026-12-18
+
+- Tienda en línea: "Juegos de cartas" ahora tiene submenús. En computadora, cada juego abre a su lado Todo el juego, Sellado, Cartas sueltas y Preventas; en el celular se despliegan debajo.
+
 ## 2.0.0 · 2026-12-18
 
 - ¡Versión 2.0! Tienda en línea con menú nuevo: "Juegos de cartas" abre un panel con Pokémon, Yu-Gi-Oh!, One Piece, Riftbound, Disney Lorcana y Magic: The Gathering (Sellado, Cartas sueltas y Preventas de cada uno, y "Todos los juegos").
