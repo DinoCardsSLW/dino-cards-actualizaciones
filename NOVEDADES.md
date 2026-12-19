@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.2.0 · 2026-12-18
+
+- Buzón: lo que se deja ahora se captura artículo por artículo, con su cantidad ("+ Agregar otro artículo"), en la página, en caja y al recibir. Al entregar se ve la lista para revisar pieza por pieza.
+
 ## 2.1.1 · 2026-12-18
 
 - Remisiones: si llegan varias preventas a la vez, ahora se abre la ventana para avisar a los clientes de cada una, una tras otra (antes solo la de la primera).

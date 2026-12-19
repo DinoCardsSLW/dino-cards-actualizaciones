@@ -1,7 +1,7 @@
 {
-  "version": "2.1.1",
-  "fecha": "2026-12-19T02:41:48+00:00",
-  "notas": "- Remisiones: si llegan varias preventas a la vez, ahora se abre la ventana para avisar a los clientes de cada una, una tras otra (antes solo la de la primera).",
-  "instalador": "versiones/Instalar-DinoCards-2.1.1.exe",
-  "firma": "versiones/Instalar-DinoCards-2.1.1.exe.sig"
+  "version": "2.2.0",
+  "fecha": "2026-12-19T02:56:23+00:00",
+  "notas": "- Buzón: lo que se deja ahora se captura artículo por artículo, con su cantidad (\"+ Agregar otro artículo\"), en la página, en caja y al recibir. Al entregar se ve la lista para revisar pieza por pieza.",
+  "instalador": "versiones/Instalar-DinoCards-2.2.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.2.0.exe.sig"
 }
