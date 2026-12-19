@@ -1,7 +1,7 @@
 {
-  "version": "2.4.2",
-  "fecha": "2026-12-19T04:34:43+00:00",
-  "notas": "- **Buzón para todos desde 2027:** el 1 de enero de 2027 a las 00:00 el buzón se abre solo a todos los clientes con cuenta. Hasta entonces sigue solo para las cuentas marcadas.",
-  "instalador": "versiones/Instalar-DinoCards-2.4.2.exe",
-  "firma": "versiones/Instalar-DinoCards-2.4.2.exe.sig"
+  "version": "2.4.3",
+  "fecha": "2026-12-19T16:18:06+00:00",
+  "notas": "- **Máximo por cliente y preventas:** lo que un cliente apartó en preventa ahora cuenta para el límite, aunque todavía no lo recoja. Ya no puede comprar otra unidad del stock en la página, y en caja pide autorización. Si cancela su preventa, vuelve a poder comprar.",
+  "instalador": "versiones/Instalar-DinoCards-2.4.3.exe",
+  "firma": "versiones/Instalar-DinoCards-2.4.3.exe.sig"
 }

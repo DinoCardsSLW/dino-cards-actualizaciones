@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.4.3 · 2026-12-19
+
+- **Máximo por cliente y preventas:** lo que un cliente apartó en preventa ahora cuenta para el límite, aunque todavía no lo recoja. Ya no puede comprar otra unidad del stock en la página, y en caja pide autorización. Si cancela su preventa, vuelve a poder comprar.
+
 ## 2.4.2 · 2026-12-18
 
 - **Buzón para todos desde 2027:** el 1 de enero de 2027 a las 00:00 el buzón se abre solo a todos los clientes con cuenta. Hasta entonces sigue solo para las cuentas marcadas.
