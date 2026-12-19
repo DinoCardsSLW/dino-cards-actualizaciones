@@ -1,7 +1,7 @@
 {
-  "version": "2.4.5",
-  "fecha": "2026-12-19T17:45:40+00:00",
-  "notas": "- **Título más claro en la ventana del buzón** (cambio de Humberto, hecho en su propia rama): ahora dice \"Dejar Artículos en Buzón\".",
-  "instalador": "versiones/Instalar-DinoCards-2.4.5.exe",
-  "firma": "versiones/Instalar-DinoCards-2.4.5.exe.sig"
+  "version": "2.5.0",
+  "fecha": "2026-12-19T20:59:37+00:00",
+  "notas": "- Nueva casilla «No vender» en la ficha del cliente (solo dueño y encargados), con motivo y registro en la Bitácora.\n- Un cliente marcado no puede pedir en la página, apartar preventas ni pujar; ve un mensaje neutral para escribir por WhatsApp.\n- En caja, venderle o apartarle una preventa pide autorización.",
+  "instalador": "versiones/Instalar-DinoCards-2.5.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.5.0.exe.sig"
 }

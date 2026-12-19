@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 2.5.0 · 2026-12-19
+
+- Nueva casilla «No vender» en la ficha del cliente (solo dueño y encargados), con motivo y registro en la Bitácora.
+- Un cliente marcado no puede pedir en la página, apartar preventas ni pujar; ve un mensaje neutral para escribir por WhatsApp.
+- En caja, venderle o apartarle una preventa pide autorización.
+
 ## 2.4.5 · 2026-12-19
 
 - **Título más claro en la ventana del buzón** (cambio de Humberto, hecho en su propia rama): ahora dice "Dejar Artículos en Buzón".
