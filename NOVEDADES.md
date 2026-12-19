@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.4.4 · 2026-12-19
+
+- **Buzón en una ventana aparte** (primer cambio hecho por Humberto): en Mi cuenta, "Dejar algo en el buzón" abre el formulario en una ventana encima de la página, más cómoda en el celular. Al registrar, la ventana se cierra y aparece el mensaje de listo.
+
 ## 2.4.3 · 2026-12-19
 
 - **Máximo por cliente y preventas:** lo que un cliente apartó en preventa ahora cuenta para el límite, aunque todavía no lo recoja. Ya no puede comprar otra unidad del stock en la página, y en caja pide autorización. Si cancela su preventa, vuelve a poder comprar.

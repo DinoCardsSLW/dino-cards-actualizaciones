@@ -1,7 +1,7 @@
 {
-  "version": "2.4.3",
-  "fecha": "2026-12-19T16:18:06+00:00",
-  "notas": "- **Máximo por cliente y preventas:** lo que un cliente apartó en preventa ahora cuenta para el límite, aunque todavía no lo recoja. Ya no puede comprar otra unidad del stock en la página, y en caja pide autorización. Si cancela su preventa, vuelve a poder comprar.",
-  "instalador": "versiones/Instalar-DinoCards-2.4.3.exe",
-  "firma": "versiones/Instalar-DinoCards-2.4.3.exe.sig"
+  "version": "2.4.4",
+  "fecha": "2026-12-19T17:17:45+00:00",
+  "notas": "- **Buzón en una ventana aparte** (primer cambio hecho por Humberto): en Mi cuenta, \"Dejar algo en el buzón\" abre el formulario en una ventana encima de la página, más cómoda en el celular. Al registrar, la ventana se cierra y aparece el mensaje de listo.",
+  "instalador": "versiones/Instalar-DinoCards-2.4.4.exe",
+  "firma": "versiones/Instalar-DinoCards-2.4.4.exe.sig"
 }
