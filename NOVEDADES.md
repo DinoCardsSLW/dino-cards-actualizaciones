@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 2.3.1 · 2026-12-18
+
+- **Buzón, juego por renglón:** cada artículo tiene su propio selector de juego y las sugerencias salen solo de ese juego. Un renglón nuevo toma el juego del anterior.
+- **Lista de cartas más rápida:** cada juego queda disponible en cuanto termina de bajarse (ya no espera a los 6). Mientras se prepara, sale el aviso "Estamos preparando la lista de cartas". Si la descarga falla, se reintenta en 30 minutos.
+- Arreglos en caja: la casilla "Es una base o lote" y la marca de carta exacta ya se ven bien acomodadas.
+
 ## 2.3.0 · 2026-12-18
 
 - **Buzón con la carta exacta:** al escribir el artículo salen sugerencias de TCGplayer con foto (Pokémon, Yu-Gi-Oh!, One Piece, Riftbound, Disney Lorcana y Magic). Se puede buscar por nombre o por número y filtrar por juego. Si no está en la lista, se queda el texto libre.
