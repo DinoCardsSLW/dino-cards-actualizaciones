@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 2.3.0 · 2026-12-18
+
+- **Buzón con la carta exacta:** al escribir el artículo salen sugerencias de TCGplayer con foto (Pokémon, Yu-Gi-Oh!, One Piece, Riftbound, Disney Lorcana y Magic). Se puede buscar por nombre o por número y filtrar por juego. Si no está en la lista, se queda el texto libre.
+- Caja ve las fotos de las cartas al recibir y al entregar. En Mi cuenta, quien deja y quien recoge también las ven.
+- **Bases o lotes:** cada renglón tiene la casilla "Es una base o lote" con el número de cartas que trae.
+- Arreglo: en el teléfono, el formulario del buzón ya cabe en la pantalla.
+
 ## 2.2.0 · 2026-12-18
 
 - Buzón: lo que se deja ahora se captura artículo por artículo, con su cantidad ("+ Agregar otro artículo"), en la página, en caja y al recibir. Al entregar se ve la lista para revisar pieza por pieza.

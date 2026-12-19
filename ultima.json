@@ -1,7 +1,7 @@
 {
-  "version": "2.2.0",
-  "fecha": "2026-12-19T02:56:23+00:00",
-  "notas": "- Buzón: lo que se deja ahora se captura artículo por artículo, con su cantidad (\"+ Agregar otro artículo\"), en la página, en caja y al recibir. Al entregar se ve la lista para revisar pieza por pieza.",
-  "instalador": "versiones/Instalar-DinoCards-2.2.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.2.0.exe.sig"
+  "version": "2.3.0",
+  "fecha": "2026-12-19T03:17:06+00:00",
+  "notas": "- **Buzón con la carta exacta:** al escribir el artículo salen sugerencias de TCGplayer con foto (Pokémon, Yu-Gi-Oh!, One Piece, Riftbound, Disney Lorcana y Magic). Se puede buscar por nombre o por número y filtrar por juego. Si no está en la lista, se queda el texto libre.\n- Caja ve las fotos de las cartas al recibir y al entregar. En Mi cuenta, quien deja y quien recoge también las ven.\n- **Bases o lotes:** cada renglón tiene la casilla \"Es una base o lote\" con el número de cartas que trae.\n- Arreglo: en el teléfono, el formulario del buzón ya cabe en la pantalla.",
+  "instalador": "versiones/Instalar-DinoCards-2.3.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.3.0.exe.sig"
 }
