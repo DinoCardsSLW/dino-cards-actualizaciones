@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.4.2 · 2026-12-18
+
+- **Buzón para todos desde 2027:** el 1 de enero de 2027 a las 00:00 el buzón se abre solo a todos los clientes con cuenta. Hasta entonces sigue solo para las cuentas marcadas.
+
 ## 2.4.1 · 2026-12-18
 
 - **Alta rápida de cartas sueltas:** en "+ Carta suelta" busca la carta en TCGplayer por nombre o número y elígela. Se llenan solos el juego, el nombre, el set, el número, la rareza, la foto y el precio variable con su valor de mercado.

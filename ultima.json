@@ -1,7 +1,7 @@
 {
-  "version": "2.4.1",
-  "fecha": "2026-12-19T04:26:34+00:00",
-  "notas": "- **Alta rápida de cartas sueltas:** en \"+ Carta suelta\" busca la carta en TCGplayer por nombre o número y elígela. Se llenan solos el juego, el nombre, el set, el número, la rareza, la foto y el precio variable con su valor de mercado.\n- Arreglo: en las computadoras de la tienda, las sugerencias de cartas del buzón ahora sí funcionan (se piden al servidor).",
-  "instalador": "versiones/Instalar-DinoCards-2.4.1.exe",
-  "firma": "versiones/Instalar-DinoCards-2.4.1.exe.sig"
+  "version": "2.4.2",
+  "fecha": "2026-12-19T04:34:43+00:00",
+  "notas": "- **Buzón para todos desde 2027:** el 1 de enero de 2027 a las 00:00 el buzón se abre solo a todos los clientes con cuenta. Hasta entonces sigue solo para las cuentas marcadas.",
+  "instalador": "versiones/Instalar-DinoCards-2.4.2.exe",
+  "firma": "versiones/Instalar-DinoCards-2.4.2.exe.sig"
 }
