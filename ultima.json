@@ -1,7 +1,7 @@
 {
-  "version": "2.0.1",
-  "fecha": "2026-12-18T20:17:34+00:00",
-  "notas": "- Tienda en línea: \"Juegos de cartas\" ahora tiene submenús. En computadora, cada juego abre a su lado Todo el juego, Sellado, Cartas sueltas y Preventas; en el celular se despliegan debajo.",
-  "instalador": "versiones/Instalar-DinoCards-2.0.1.exe",
-  "firma": "versiones/Instalar-DinoCards-2.0.1.exe.sig"
+  "version": "2.1.0",
+  "fecha": "2026-12-19T02:33:47+00:00",
+  "notas": "- Nuevo: \"Máximo por cliente\" en la ficha de los productos sellados. Cuenta todo lo que el cliente ha comprado de ese producto (en tienda y en la página).\n- En la página: la ficha dice \"Máximo N por cliente\" y no deja pasar el límite (también sin cuenta, por su WhatsApp).\n- En caja: hay que elegir al cliente; si se pasa del límite, un administrador o coordinador lo autoriza con su contraseña.",
+  "instalador": "versiones/Instalar-DinoCards-2.1.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.1.0.exe.sig"
 }

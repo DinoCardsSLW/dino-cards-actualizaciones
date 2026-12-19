@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 2.1.0 · 2026-12-18
+
+- Nuevo: "Máximo por cliente" en la ficha de los productos sellados. Cuenta todo lo que el cliente ha comprado de ese producto (en tienda y en la página).
+- En la página: la ficha dice "Máximo N por cliente" y no deja pasar el límite (también sin cuenta, por su WhatsApp).
+- En caja: hay que elegir al cliente; si se pasa del límite, un administrador o coordinador lo autoriza con su contraseña.
+
 ## 2.0.1 · 2026-12-18
 
 - Tienda en línea: "Juegos de cartas" ahora tiene submenús. En computadora, cada juego abre a su lado Todo el juego, Sellado, Cartas sueltas y Preventas; en el celular se despliegan debajo.
