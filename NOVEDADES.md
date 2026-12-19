@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.1.1 · 2026-12-18
+
+- Remisiones: si llegan varias preventas a la vez, ahora se abre la ventana para avisar a los clientes de cada una, una tras otra (antes solo la de la primera).
+
 ## 2.1.0 · 2026-12-18
 
 - Nuevo: "Máximo por cliente" en la ficha de los productos sellados. Cuenta todo lo que el cliente ha comprado de ese producto (en tienda y en la página).
