@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 2.4.0 · 2026-12-18
+
+- **Código para recoger:** los pedidos pagados en línea que se recogen en tienda traen un código de 4 números. Le llega al cliente en el correo de pago, lo ve en la página de su pedido y en Mi cuenta, y caja lo pide al entregar. Si no lo trae, se entrega con autorización (el dueño y el encargado lo hacen directo) y queda anotado.
+- **Aviso al celular:** cuando se confirma el pago de un pedido para recoger, al cliente le llega "Tu pedido está listo para recoger".
+- **Ventana de entregar** (buzón y pedidos) más clara: foto chica que se agranda al tocarla, lista para revisar con fotos y cantidades, y un cuadro para el código.
+
 ## 2.3.1 · 2026-12-18
 
 - **Buzón, juego por renglón:** cada artículo tiene su propio selector de juego y las sugerencias salen solo de ese juego. Un renglón nuevo toma el juego del anterior.
