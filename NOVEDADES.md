@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 2.4.1 · 2026-12-18
+
+- **Alta rápida de cartas sueltas:** en "+ Carta suelta" busca la carta en TCGplayer por nombre o número y elígela. Se llenan solos el juego, el nombre, el set, el número, la rareza, la foto y el precio variable con su valor de mercado.
+- Arreglo: en las computadoras de la tienda, las sugerencias de cartas del buzón ahora sí funcionan (se piden al servidor).
+
 ## 2.4.0 · 2026-12-18
 
 - **Código para recoger:** los pedidos pagados en línea que se recogen en tienda traen un código de 4 números. Le llega al cliente en el correo de pago, lo ve en la página de su pedido y en Mi cuenta, y caja lo pide al entregar. Si no lo trae, se entrega con autorización (el dueño y el encargado lo hacen directo) y queda anotado.
