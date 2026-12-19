@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 2.5.1 · 2026-12-19
+
+- Código para recoger en preventas: cada preventa sin entregar (también las de antes) tiene un código de 4 números.
+- El cliente lo ve en Mi cuenta y viene en el aviso de "¡Ya llegó tu preventa!".
+- En caja se pide al entregar. Sin código: reenviarlo por WhatsApp, o entregar con autorización (el dueño y los encargados pasan directo). Por paquetería no se pide.
+
 ## 2.5.0 · 2026-12-19
 
 - Nueva casilla «No vender» en la ficha del cliente (solo dueño y encargados), con motivo y registro en la Bitácora.

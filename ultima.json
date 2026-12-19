@@ -1,7 +1,7 @@
 {
-  "version": "2.5.0",
-  "fecha": "2026-12-19T20:59:37+00:00",
-  "notas": "- Nueva casilla «No vender» en la ficha del cliente (solo dueño y encargados), con motivo y registro en la Bitácora.\n- Un cliente marcado no puede pedir en la página, apartar preventas ni pujar; ve un mensaje neutral para escribir por WhatsApp.\n- En caja, venderle o apartarle una preventa pide autorización.",
-  "instalador": "versiones/Instalar-DinoCards-2.5.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.5.0.exe.sig"
+  "version": "2.5.1",
+  "fecha": "2026-12-19T21:43:29+00:00",
+  "notas": "- Código para recoger en preventas: cada preventa sin entregar (también las de antes) tiene un código de 4 números.\n- El cliente lo ve en Mi cuenta y viene en el aviso de \"¡Ya llegó tu preventa!\".\n- En caja se pide al entregar. Sin código: reenviarlo por WhatsApp, o entregar con autorización (el dueño y los encargados pasan directo). Por paquetería no se pide.",
+  "instalador": "versiones/Instalar-DinoCards-2.5.1.exe",
+  "firma": "versiones/Instalar-DinoCards-2.5.1.exe.sig"
 }
