@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.4.5 · 2026-12-19
+
+- **Título más claro en la ventana del buzón** (cambio de Humberto, hecho en su propia rama): ahora dice "Dejar Artículos en Buzón".
+
 ## 2.4.4 · 2026-12-19
 
 - **Buzón en una ventana aparte** (primer cambio hecho por Humberto): en Mi cuenta, "Dejar algo en el buzón" abre el formulario en una ventana encima de la página, más cómoda en el celular. Al registrar, la ventana se cierra y aparece el mensaje de listo.

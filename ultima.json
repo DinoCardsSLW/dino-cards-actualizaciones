@@ -1,7 +1,7 @@
 {
-  "version": "2.4.4",
-  "fecha": "2026-12-19T17:17:45+00:00",
-  "notas": "- **Buzón en una ventana aparte** (primer cambio hecho por Humberto): en Mi cuenta, \"Dejar algo en el buzón\" abre el formulario en una ventana encima de la página, más cómoda en el celular. Al registrar, la ventana se cierra y aparece el mensaje de listo.",
-  "instalador": "versiones/Instalar-DinoCards-2.4.4.exe",
-  "firma": "versiones/Instalar-DinoCards-2.4.4.exe.sig"
+  "version": "2.4.5",
+  "fecha": "2026-12-19T17:45:40+00:00",
+  "notas": "- **Título más claro en la ventana del buzón** (cambio de Humberto, hecho en su propia rama): ahora dice \"Dejar Artículos en Buzón\".",
+  "instalador": "versiones/Instalar-DinoCards-2.4.5.exe",
+  "firma": "versiones/Instalar-DinoCards-2.4.5.exe.sig"
 }
