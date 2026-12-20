@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.5.2 · 2026-12-19
+
+- En los pedidos de la página que se recogen en tienda, el botón ahora dice «Recoger pedido» (antes «Ya lo recogió»). Sigue pidiendo el código para recoger.
+
 ## 2.5.1 · 2026-12-19
 
 - Código para recoger en preventas: cada preventa sin entregar (también las de antes) tiene un código de 4 números.
