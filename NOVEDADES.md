@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.5.3 · 2026-12-21
+
+- En Preventas, los pedidos que ya dieron anticipo ahora dicen «Pendiente de liquidación». Los que no han pagado nada siguen diciendo «Pendiente de pago». (Cambio hecho por Humberto.)
+
 ## 2.5.2 · 2026-12-19
 
 - En los pedidos de la página que se recogen en tienda, el botón ahora dice «Recoger pedido» (antes «Ya lo recogió»). Sigue pidiendo el código para recoger.
