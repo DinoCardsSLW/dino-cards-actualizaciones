@@ -1,7 +1,7 @@
 {
-  "version": "2.5.3",
-  "fecha": "2026-12-21T20:02:45+00:00",
-  "notas": "- En Preventas, los pedidos que ya dieron anticipo ahora dicen «Pendiente de liquidación». Los que no han pagado nada siguen diciendo «Pendiente de pago». (Cambio hecho por Humberto.)",
-  "instalador": "versiones/Instalar-DinoCards-2.5.3.exe",
-  "firma": "versiones/Instalar-DinoCards-2.5.3.exe.sig"
+  "version": "2.5.4",
+  "fecha": "2026-12-22T19:00:53+00:00",
+  "notas": "- Términos y condiciones: nuevo punto «Límite por persona». El máximo de piezas cuenta por persona aunque use distintas cuentas o datos, y si un pedido, apartado o preventa lo pasa, se puede cancelar con devolución completa.",
+  "instalador": "versiones/Instalar-DinoCards-2.5.4.exe",
+  "firma": "versiones/Instalar-DinoCards-2.5.4.exe.sig"
 }

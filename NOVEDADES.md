@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.5.4 · 2026-12-22
+
+- Términos y condiciones: nuevo punto «Límite por persona». El máximo de piezas cuenta por persona aunque use distintas cuentas o datos, y si un pedido, apartado o preventa lo pasa, se puede cancelar con devolución completa.
+
 ## 2.5.3 · 2026-12-21
 
 - En Preventas, los pedidos que ya dieron anticipo ahora dicen «Pendiente de liquidación». Los que no han pagado nada siguen diciendo «Pendiente de pago». (Cambio hecho por Humberto.)
