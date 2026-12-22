@@ -1,7 +1,7 @@
 {
-  "version": "2.5.4",
-  "fecha": "2026-12-22T19:00:53+00:00",
-  "notas": "- Términos y condiciones: nuevo punto «Límite por persona». El máximo de piezas cuenta por persona aunque use distintas cuentas o datos, y si un pedido, apartado o preventa lo pasa, se puede cancelar con devolución completa.",
-  "instalador": "versiones/Instalar-DinoCards-2.5.4.exe",
-  "firma": "versiones/Instalar-DinoCards-2.5.4.exe.sig"
+  "version": "2.5.5",
+  "fecha": "2026-12-22T20:34:55+00:00",
+  "notas": "- Mercado Pago: cuando un cobro llega partido en varios pagos (por ejemplo, saldo y tarjeta), ahora se suman todos, con sus comisiones. Aplica a pedidos de la página, preventas, subastas, torneos y links de pago.\n- Si solo ha llegado una parte, el sistema espera la otra hasta 10 minutos antes de marcar el pedido «Por revisar». Si llega después, el pedido se completa solo.\n- «Cancelar y devolver el dinero» y las devoluciones parciales consideran todos los pagos del pedido.\n- El detalle del pedido muestra cada pago y el total.",
+  "instalador": "versiones/Instalar-DinoCards-2.5.5.exe",
+  "firma": "versiones/Instalar-DinoCards-2.5.5.exe.sig"
 }

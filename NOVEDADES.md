@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 2.5.5 · 2026-12-22
+
+- Mercado Pago: cuando un cobro llega partido en varios pagos (por ejemplo, saldo y tarjeta), ahora se suman todos, con sus comisiones. Aplica a pedidos de la página, preventas, subastas, torneos y links de pago.
+- Si solo ha llegado una parte, el sistema espera la otra hasta 10 minutos antes de marcar el pedido «Por revisar». Si llega después, el pedido se completa solo.
+- «Cancelar y devolver el dinero» y las devoluciones parciales consideran todos los pagos del pedido.
+- El detalle del pedido muestra cada pago y el total.
+
 ## 2.5.4 · 2026-12-22
 
 - Términos y condiciones: nuevo punto «Límite por persona». El máximo de piezas cuenta por persona aunque use distintas cuentas o datos, y si un pedido, apartado o preventa lo pasa, se puede cancelar con devolución completa.
