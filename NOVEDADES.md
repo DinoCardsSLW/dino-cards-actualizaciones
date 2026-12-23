@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 2.9.0 · 2026-12-22
+
+- Envíos: ahora ves tu **saldo en Skydropx** y para cuántas guías alcanza más o menos. Si recargas, presiona «Actualizar».
+- Al poner la guía también sale tu saldo y, después de cotizar, las paqueterías que cuestan más de lo que tienes dicen cuánto te falta.
+
 ## 2.8.0 · 2026-12-22
 
 - Venta: en la ventana de envío (camión o F6) ya puedes **Cotizar envío**. Trae los precios de las paqueterías con tu margen; toca uno y se llena solo. El paquete se calcula con lo que lleva la venta, o lo eliges tú. La paquetería elegida queda en las notas del envío. Solo cotiza: la guía se compra en Envíos.
