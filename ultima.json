@@ -1,7 +1,7 @@
 {
-  "version": "2.10.0",
-  "fecha": "2026-12-23T05:53:08+00:00",
-  "notas": "- **Productos exclusivos por nivel de cliente:** en la ficha del producto sellado puedes elegir \"Quién lo puede comprar\": todos, Plata y Oro, o solo Oro. Con \"Abre para todos el\" se libera solo en la fecha que pongas.\n- **Preventas exclusivas:** lo mismo en preventas y preventas por expansión.\n- **En la página:** el producto se ve con la etiqueta \"Exclusivo\" y solo lo puede comprar quien tiene el nivel.\n- **En caja:** pide elegir al cliente. Si no le alcanza el nivel, el vendedor necesita autorización.\n- Funciona con los niveles activos (Clientes → Niveles de clientes).",
-  "instalador": "versiones/Instalar-DinoCards-2.10.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.10.0.exe.sig"
+  "version": "2.11.0",
+  "fecha": "2026-12-23T16:52:20+00:00",
+  "notas": "- **Abonar o liquidar preventas desde Venta:** toca el calendario con $ de la barra del carrito (o `F10`), busca al cliente y presiona Cobrar. También sirve para apartados y pedidos a la medida. Al elegir un cliente que debe algo, Venta te lo avisa.\n- **Entregar al liquidar:** si la preventa ya llegó, el comprobante trae el botón Entregar.\n- **Transferencias:** un pedido o una preventa ya no se cancela mientras su comprobante espera revisión. Si presionas \"No llegó\", al cliente le quedan al menos 6 horas para mandar otro.\n- El comprobante de una preventa liquidada que ya llegó dice que ya pueden pasar por ella.",
+  "instalador": "versiones/Instalar-DinoCards-2.11.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.11.0.exe.sig"
 }

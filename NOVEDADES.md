@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 2.11.0 · 2026-12-23
+
+- **Abonar o liquidar preventas desde Venta:** toca el calendario con $ de la barra del carrito (o `F10`), busca al cliente y presiona Cobrar. También sirve para apartados y pedidos a la medida. Al elegir un cliente que debe algo, Venta te lo avisa.
+- **Entregar al liquidar:** si la preventa ya llegó, el comprobante trae el botón Entregar.
+- **Transferencias:** un pedido o una preventa ya no se cancela mientras su comprobante espera revisión. Si presionas "No llegó", al cliente le quedan al menos 6 horas para mandar otro.
+- El comprobante de una preventa liquidada que ya llegó dice que ya pueden pasar por ella.
+
 ## 2.10.0 · 2026-12-22
 
 - **Productos exclusivos por nivel de cliente:** en la ficha del producto sellado puedes elegir "Quién lo puede comprar": todos, Plata y Oro, o solo Oro. Con "Abre para todos el" se libera solo en la fecha que pongas.
