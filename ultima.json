@@ -1,7 +1,7 @@
 {
-  "version": "2.9.0",
-  "fecha": "2026-12-23T05:09:47+00:00",
-  "notas": "- Envíos: ahora ves tu **saldo en Skydropx** y para cuántas guías alcanza más o menos. Si recargas, presiona «Actualizar».\n- Al poner la guía también sale tu saldo y, después de cotizar, las paqueterías que cuestan más de lo que tienes dicen cuánto te falta.",
-  "instalador": "versiones/Instalar-DinoCards-2.9.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.9.0.exe.sig"
+  "version": "2.10.0",
+  "fecha": "2026-12-23T05:53:08+00:00",
+  "notas": "- **Productos exclusivos por nivel de cliente:** en la ficha del producto sellado puedes elegir \"Quién lo puede comprar\": todos, Plata y Oro, o solo Oro. Con \"Abre para todos el\" se libera solo en la fecha que pongas.\n- **Preventas exclusivas:** lo mismo en preventas y preventas por expansión.\n- **En la página:** el producto se ve con la etiqueta \"Exclusivo\" y solo lo puede comprar quien tiene el nivel.\n- **En caja:** pide elegir al cliente. Si no le alcanza el nivel, el vendedor necesita autorización.\n- Funciona con los niveles activos (Clientes → Niveles de clientes).",
+  "instalador": "versiones/Instalar-DinoCards-2.10.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.10.0.exe.sig"
 }

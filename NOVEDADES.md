@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 2.10.0 · 2026-12-22
+
+- **Productos exclusivos por nivel de cliente:** en la ficha del producto sellado puedes elegir "Quién lo puede comprar": todos, Plata y Oro, o solo Oro. Con "Abre para todos el" se libera solo en la fecha que pongas.
+- **Preventas exclusivas:** lo mismo en preventas y preventas por expansión.
+- **En la página:** el producto se ve con la etiqueta "Exclusivo" y solo lo puede comprar quien tiene el nivel.
+- **En caja:** pide elegir al cliente. Si no le alcanza el nivel, el vendedor necesita autorización.
+- Funciona con los niveles activos (Clientes → Niveles de clientes).
+
 ## 2.9.0 · 2026-12-22
 
 - Envíos: ahora ves tu **saldo en Skydropx** y para cuántas guías alcanza más o menos. Si recargas, presiona «Actualizar».
