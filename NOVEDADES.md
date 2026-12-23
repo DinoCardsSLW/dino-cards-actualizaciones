@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 2.7.0 · 2026-12-22
+
+- Conteo rotativo: el producto sellado y los accesorios ahora se cuentan escaneándolos. Cada escaneo suma 1 y, después del primero, puedes escribir el total. Las cartas sueltas se cuentan a mano como siempre.
+- Si un producto no tiene código de barras, se le agrega ahí mismo con «Agregar código», o escaneando la pieza y eligiendo cuál es.
+- «No hay» cuenta 0; «No lee» y «No trae código» dejan contar a mano. Al aplicar, la app dice cuáles se contaron sin escanear.
+- En todos los conteos: si se escanea con el cursor en la cantidad, el código ya no se guarda como si fueran piezas.
+
 ## 2.6.0 · 2026-12-22
 
 - Página: para comprar ahora se necesita cuenta, igual que en las preventas en línea. El carrito se queda guardado mientras el cliente entra.

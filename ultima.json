@@ -1,7 +1,7 @@
 {
-  "version": "2.6.0",
-  "fecha": "2026-12-23T00:47:21+00:00",
-  "notas": "- Página: para comprar ahora se necesita cuenta, igual que en las preventas en línea. El carrito se queda guardado mientras el cliente entra.\n- Los clientes nuevos ya pueden crear su cuenta en la página: comprueban su correo con un código y ponen su nombre y WhatsApp. Aparecen en Clientes con su código DC.\n- Si su WhatsApp ya es de otro cliente, la página no junta las cuentas: agrega su correo nuevo en su ficha de Clientes y ya podrá entrar.\n- Las preventas que se apartan en la página ya no ofrecen apartar por WhatsApp.\n- «No vender» también revisa el WhatsApp del pedido, aunque el cliente use otra cuenta.\n- Preguntas frecuentes, Términos y manual actualizados.",
-  "instalador": "versiones/Instalar-DinoCards-2.6.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.6.0.exe.sig"
+  "version": "2.7.0",
+  "fecha": "2026-12-23T01:51:13+00:00",
+  "notas": "- Conteo rotativo: el producto sellado y los accesorios ahora se cuentan escaneándolos. Cada escaneo suma 1 y, después del primero, puedes escribir el total. Las cartas sueltas se cuentan a mano como siempre.\n- Si un producto no tiene código de barras, se le agrega ahí mismo con «Agregar código», o escaneando la pieza y eligiendo cuál es.\n- «No hay» cuenta 0; «No lee» y «No trae código» dejan contar a mano. Al aplicar, la app dice cuáles se contaron sin escanear.\n- En todos los conteos: si se escanea con el cursor en la cantidad, el código ya no se guarda como si fueran piezas.",
+  "instalador": "versiones/Instalar-DinoCards-2.7.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.7.0.exe.sig"
 }
