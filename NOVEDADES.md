@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 2.7.1 · 2026-12-22
+
+- Remisiones y Envíos: ya puedes elegir UPS como paquetería. «Rastrear» abre su página con la guía puesta, y en Envíos la liga va en el WhatsApp del cliente.
+- Las guías de UPS (empiezan con 1Z) que se guardaron como «Otra» también abren la página de UPS.
+
 ## 2.7.0 · 2026-12-22
 
 - Conteo rotativo: el producto sellado y los accesorios ahora se cuentan escaneándolos. Cada escaneo suma 1 y, después del primero, puedes escribir el total. Las cartas sueltas se cuentan a mano como siempre.

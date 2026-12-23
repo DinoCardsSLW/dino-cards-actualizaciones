@@ -1,7 +1,7 @@
 {
-  "version": "2.7.0",
-  "fecha": "2026-12-23T01:51:13+00:00",
-  "notas": "- Conteo rotativo: el producto sellado y los accesorios ahora se cuentan escaneándolos. Cada escaneo suma 1 y, después del primero, puedes escribir el total. Las cartas sueltas se cuentan a mano como siempre.\n- Si un producto no tiene código de barras, se le agrega ahí mismo con «Agregar código», o escaneando la pieza y eligiendo cuál es.\n- «No hay» cuenta 0; «No lee» y «No trae código» dejan contar a mano. Al aplicar, la app dice cuáles se contaron sin escanear.\n- En todos los conteos: si se escanea con el cursor en la cantidad, el código ya no se guarda como si fueran piezas.",
-  "instalador": "versiones/Instalar-DinoCards-2.7.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.7.0.exe.sig"
+  "version": "2.7.1",
+  "fecha": "2026-12-23T01:56:21+00:00",
+  "notas": "- Remisiones y Envíos: ya puedes elegir UPS como paquetería. «Rastrear» abre su página con la guía puesta, y en Envíos la liga va en el WhatsApp del cliente.\n- Las guías de UPS (empiezan con 1Z) que se guardaron como «Otra» también abren la página de UPS.",
+  "instalador": "versiones/Instalar-DinoCards-2.7.1.exe",
+  "firma": "versiones/Instalar-DinoCards-2.7.1.exe.sig"
 }
