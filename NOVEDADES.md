@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 2.8.0 · 2026-12-22
+
+- Venta: en la ventana de envío (camión o F6) ya puedes **Cotizar envío**. Trae los precios de las paqueterías con tu margen; toca uno y se llena solo. El paquete se calcula con lo que lleva la venta, o lo eliges tú. La paquetería elegida queda en las notas del envío. Solo cotiza: la guía se compra en Envíos.
+- El margen es el mismo de la página: Ajustes → Página web → Tienda en línea.
+- Conteo físico: el sellado y los accesorios ahora se cuentan escaneándolos en todos los conteos, no solo en el rotativo. Si un producto no tiene código, se le agrega ahí mismo. Las cartas sueltas siguen a mano.
+
 ## 2.7.1 · 2026-12-22
 
 - Remisiones y Envíos: ya puedes elegir UPS como paquetería. «Rastrear» abre su página con la guía puesta, y en Envíos la liga va en el WhatsApp del cliente.

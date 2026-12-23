@@ -1,7 +1,7 @@
 {
-  "version": "2.7.1",
-  "fecha": "2026-12-23T01:56:21+00:00",
-  "notas": "- Remisiones y Envíos: ya puedes elegir UPS como paquetería. «Rastrear» abre su página con la guía puesta, y en Envíos la liga va en el WhatsApp del cliente.\n- Las guías de UPS (empiezan con 1Z) que se guardaron como «Otra» también abren la página de UPS.",
-  "instalador": "versiones/Instalar-DinoCards-2.7.1.exe",
-  "firma": "versiones/Instalar-DinoCards-2.7.1.exe.sig"
+  "version": "2.8.0",
+  "fecha": "2026-12-23T02:17:47+00:00",
+  "notas": "- Venta: en la ventana de envío (camión o F6) ya puedes **Cotizar envío**. Trae los precios de las paqueterías con tu margen; toca uno y se llena solo. El paquete se calcula con lo que lleva la venta, o lo eliges tú. La paquetería elegida queda en las notas del envío. Solo cotiza: la guía se compra en Envíos.\n- El margen es el mismo de la página: Ajustes → Página web → Tienda en línea.\n- Conteo físico: el sellado y los accesorios ahora se cuentan escaneándolos en todos los conteos, no solo en el rotativo. Si un producto no tiene código, se le agrega ahí mismo. Las cartas sueltas siguen a mano.",
+  "instalador": "versiones/Instalar-DinoCards-2.8.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.8.0.exe.sig"
 }
