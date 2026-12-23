@@ -1,7 +1,7 @@
 {
-  "version": "2.5.5",
-  "fecha": "2026-12-22T20:34:55+00:00",
-  "notas": "- Mercado Pago: cuando un cobro llega partido en varios pagos (por ejemplo, saldo y tarjeta), ahora se suman todos, con sus comisiones. Aplica a pedidos de la página, preventas, subastas, torneos y links de pago.\n- Si solo ha llegado una parte, el sistema espera la otra hasta 10 minutos antes de marcar el pedido «Por revisar». Si llega después, el pedido se completa solo.\n- «Cancelar y devolver el dinero» y las devoluciones parciales consideran todos los pagos del pedido.\n- El detalle del pedido muestra cada pago y el total.",
-  "instalador": "versiones/Instalar-DinoCards-2.5.5.exe",
-  "firma": "versiones/Instalar-DinoCards-2.5.5.exe.sig"
+  "version": "2.6.0",
+  "fecha": "2026-12-23T00:47:21+00:00",
+  "notas": "- Página: para comprar ahora se necesita cuenta, igual que en las preventas en línea. El carrito se queda guardado mientras el cliente entra.\n- Los clientes nuevos ya pueden crear su cuenta en la página: comprueban su correo con un código y ponen su nombre y WhatsApp. Aparecen en Clientes con su código DC.\n- Si su WhatsApp ya es de otro cliente, la página no junta las cuentas: agrega su correo nuevo en su ficha de Clientes y ya podrá entrar.\n- Las preventas que se apartan en la página ya no ofrecen apartar por WhatsApp.\n- «No vender» también revisa el WhatsApp del pedido, aunque el cliente use otra cuenta.\n- Preguntas frecuentes, Términos y manual actualizados.",
+  "instalador": "versiones/Instalar-DinoCards-2.6.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.6.0.exe.sig"
 }

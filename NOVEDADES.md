@@ -1,5 +1,14 @@
 # Novedades de Dino Cards
 
+## 2.6.0 · 2026-12-22
+
+- Página: para comprar ahora se necesita cuenta, igual que en las preventas en línea. El carrito se queda guardado mientras el cliente entra.
+- Los clientes nuevos ya pueden crear su cuenta en la página: comprueban su correo con un código y ponen su nombre y WhatsApp. Aparecen en Clientes con su código DC.
+- Si su WhatsApp ya es de otro cliente, la página no junta las cuentas: agrega su correo nuevo en su ficha de Clientes y ya podrá entrar.
+- Las preventas que se apartan en la página ya no ofrecen apartar por WhatsApp.
+- «No vender» también revisa el WhatsApp del pedido, aunque el cliente use otra cuenta.
+- Preguntas frecuentes, Términos y manual actualizados.
+
 ## 2.5.5 · 2026-12-22
 
 - Mercado Pago: cuando un cobro llega partido en varios pagos (por ejemplo, saldo y tarjeta), ahora se suman todos, con sus comisiones. Aplica a pedidos de la página, preventas, subastas, torneos y links de pago.
