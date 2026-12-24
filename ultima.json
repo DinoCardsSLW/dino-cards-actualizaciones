@@ -1,7 +1,7 @@
 {
-  "version": "2.14.0",
-  "fecha": "2026-12-24T03:24:32+00:00",
-  "notas": "- **Niveles solo con compras:** en Clientes → Niveles de clientes puedes escribir cuánto debe gastar alguien en un TCG para ser Plata u Oro sin jugar torneos. Viene apagado, no cuenta accesorios y puede ser distinto en cada TCG.\n- **Duración de la temporada:** ahí mismo eliges de cuántos meses es, de 1 a 12.\n- **Mi cuenta en la página:** el cliente ve también su avance solo con compras.",
-  "instalador": "versiones/Instalar-DinoCards-2.14.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.14.0.exe.sig"
+  "version": "2.14.1",
+  "fecha": "2026-12-24T03:47:18+00:00",
+  "notas": "- **Niveles de clientes con nuevo diseño:** Plata y Oro en su propia tarjeta, con requisitos y beneficios juntos; la temporada y la lista de clientes van aparte. También se acomoda en el celular.\n- **Corrección:** buscar a un cliente o cambiar de TCG ya no borra lo que estabas escribiendo en la configuración, y avisa si hay cambios sin guardar.",
+  "instalador": "versiones/Instalar-DinoCards-2.14.1.exe",
+  "firma": "versiones/Instalar-DinoCards-2.14.1.exe.sig"
 }

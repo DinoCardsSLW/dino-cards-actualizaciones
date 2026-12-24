@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 2.14.1 · 2026-12-23
+
+- **Niveles de clientes con nuevo diseño:** Plata y Oro en su propia tarjeta, con requisitos y beneficios juntos; la temporada y la lista de clientes van aparte. También se acomoda en el celular.
+- **Corrección:** buscar a un cliente o cambiar de TCG ya no borra lo que estabas escribiendo en la configuración, y avisa si hay cambios sin guardar.
+
 ## 2.14.0 · 2026-12-23
 
 - **Niveles solo con compras:** en Clientes → Niveles de clientes puedes escribir cuánto debe gastar alguien en un TCG para ser Plata u Oro sin jugar torneos. Viene apagado, no cuenta accesorios y puede ser distinto en cada TCG.
