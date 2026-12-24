@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 2.14.0 · 2026-12-23
+
+- **Niveles solo con compras:** en Clientes → Niveles de clientes puedes escribir cuánto debe gastar alguien en un TCG para ser Plata u Oro sin jugar torneos. Viene apagado, no cuenta accesorios y puede ser distinto en cada TCG.
+- **Duración de la temporada:** ahí mismo eliges de cuántos meses es, de 1 a 12.
+- **Mi cuenta en la página:** el cliente ve también su avance solo con compras.
+
 ## 2.13.0 · 2026-12-23
 
 - **Niveles por TCG:** cada cliente tiene su nivel (Bronce, Plata u Oro) en cada juego, y sus beneficios aplican solo en ese juego. Los accesorios suman en todos sus TCG. Siguen apagados hasta que los actives en Clientes → Niveles de clientes.

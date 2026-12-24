@@ -1,7 +1,7 @@
 {
-  "version": "2.13.0",
-  "fecha": "2026-12-24T03:01:05+00:00",
-  "notas": "- **Niveles por TCG:** cada cliente tiene su nivel (Bronce, Plata u Oro) en cada juego, y sus beneficios aplican solo en ese juego. Los accesorios suman en todos sus TCG. Siguen apagados hasta que los actives en Clientes → Niveles de clientes.\n- **Requisitos por TCG y niveles a mano:** puedes pedir menos en los juegos con pocos torneos y darle Plata u Oro a un cliente por esa temporada.\n- **Cada venta lleva cliente:** si cobras sin elegirlo, pregunta \"¿Quién compra?\"; búscalo o dalo de alta ahí mismo. Cobrar sin cliente necesita autorización.\n- **Cada inscripción a torneo lleva cliente:** con \"+ Cliente nuevo\" ahí mismo. Inscribir sin registro necesita autorización.\n- Lo del cliente obligatorio se apaga en Ajustes → Autorizaciones.\n- **Mi cuenta en la página:** el cliente ve su nivel y su avance en cada TCG.",
-  "instalador": "versiones/Instalar-DinoCards-2.13.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.13.0.exe.sig"
+  "version": "2.14.0",
+  "fecha": "2026-12-24T03:24:32+00:00",
+  "notas": "- **Niveles solo con compras:** en Clientes → Niveles de clientes puedes escribir cuánto debe gastar alguien en un TCG para ser Plata u Oro sin jugar torneos. Viene apagado, no cuenta accesorios y puede ser distinto en cada TCG.\n- **Duración de la temporada:** ahí mismo eliges de cuántos meses es, de 1 a 12.\n- **Mi cuenta en la página:** el cliente ve también su avance solo con compras.",
+  "instalador": "versiones/Instalar-DinoCards-2.14.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.14.0.exe.sig"
 }
