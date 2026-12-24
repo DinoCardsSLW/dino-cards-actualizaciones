@@ -1,7 +1,7 @@
 {
-  "version": "2.14.1",
-  "fecha": "2026-12-24T03:47:18+00:00",
-  "notas": "- **Niveles de clientes con nuevo diseño:** Plata y Oro en su propia tarjeta, con requisitos y beneficios juntos; la temporada y la lista de clientes van aparte. También se acomoda en el celular.\n- **Corrección:** buscar a un cliente o cambiar de TCG ya no borra lo que estabas escribiendo en la configuración, y avisa si hay cambios sin guardar.",
-  "instalador": "versiones/Instalar-DinoCards-2.14.1.exe",
-  "firma": "versiones/Instalar-DinoCards-2.14.1.exe.sig"
+  "version": "2.14.2",
+  "fecha": "2026-12-24T20:05:13+00:00",
+  "notas": "- **Correo de contacto nuevo:** la página de la tienda, el Aviso de privacidad y los Términos ahora muestran **dinocardsweb@gmail.com**. Si ya habías guardado los datos legales, cambia también el correo en Ajustes → Página web → Aviso de privacidad y términos.",
+  "instalador": "versiones/Instalar-DinoCards-2.14.2.exe",
+  "firma": "versiones/Instalar-DinoCards-2.14.2.exe.sig"
 }

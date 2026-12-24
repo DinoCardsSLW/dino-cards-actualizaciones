@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.14.2 · 2026-12-24
+
+- **Correo de contacto nuevo:** la página de la tienda, el Aviso de privacidad y los Términos ahora muestran **dinocardsweb@gmail.com**. Si ya habías guardado los datos legales, cambia también el correo en Ajustes → Página web → Aviso de privacidad y términos.
+
 ## 2.14.1 · 2026-12-23
 
 - **Niveles de clientes con nuevo diseño:** Plata y Oro en su propia tarjeta, con requisitos y beneficios juntos; la temporada y la lista de clientes van aparte. También se acomoda en el celular.
