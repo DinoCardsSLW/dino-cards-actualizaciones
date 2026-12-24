@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 2.12.0 · 2026-12-23
+
+- **Torneos, un artículo distinto para cada jugador:** al inscribir o cobrar, en "Qué recibe este jugador" puedes cambiar lo que incluye la inscripción, agregar otro artículo o quitarlo. Lo que ya diste a otros sale como botones.
+- **Cambiarlo después de pagar:** en la fila del jugador toca Cambiar o "+ Agregar artículo". Lo anterior regresa al inventario, se descuenta lo nuevo y su ticket se corrige. El pago no cambia.
+- Si no hay existencia del artículo, avisa antes de cobrar.
+- El costo y la ganancia del torneo se calculan con lo que recibió cada quien.
+
 ## 2.11.0 · 2026-12-23
 
 - **Abonar o liquidar preventas desde Venta:** toca el calendario con $ de la barra del carrito (o `F10`), busca al cliente y presiona Cobrar. También sirve para apartados y pedidos a la medida. Al elegir un cliente que debe algo, Venta te lo avisa.
