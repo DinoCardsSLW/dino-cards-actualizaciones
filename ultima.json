@@ -1,7 +1,7 @@
 {
-  "version": "2.12.0",
-  "fecha": "2026-12-24T01:29:08+00:00",
-  "notas": "- **Torneos, un artículo distinto para cada jugador:** al inscribir o cobrar, en \"Qué recibe este jugador\" puedes cambiar lo que incluye la inscripción, agregar otro artículo o quitarlo. Lo que ya diste a otros sale como botones.\n- **Cambiarlo después de pagar:** en la fila del jugador toca Cambiar o \"+ Agregar artículo\". Lo anterior regresa al inventario, se descuenta lo nuevo y su ticket se corrige. El pago no cambia.\n- Si no hay existencia del artículo, avisa antes de cobrar.\n- El costo y la ganancia del torneo se calculan con lo que recibió cada quien.",
-  "instalador": "versiones/Instalar-DinoCards-2.12.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.12.0.exe.sig"
+  "version": "2.13.0",
+  "fecha": "2026-12-24T03:01:05+00:00",
+  "notas": "- **Niveles por TCG:** cada cliente tiene su nivel (Bronce, Plata u Oro) en cada juego, y sus beneficios aplican solo en ese juego. Los accesorios suman en todos sus TCG. Siguen apagados hasta que los actives en Clientes → Niveles de clientes.\n- **Requisitos por TCG y niveles a mano:** puedes pedir menos en los juegos con pocos torneos y darle Plata u Oro a un cliente por esa temporada.\n- **Cada venta lleva cliente:** si cobras sin elegirlo, pregunta \"¿Quién compra?\"; búscalo o dalo de alta ahí mismo. Cobrar sin cliente necesita autorización.\n- **Cada inscripción a torneo lleva cliente:** con \"+ Cliente nuevo\" ahí mismo. Inscribir sin registro necesita autorización.\n- Lo del cliente obligatorio se apaga en Ajustes → Autorizaciones.\n- **Mi cuenta en la página:** el cliente ve su nivel y su avance en cada TCG.",
+  "instalador": "versiones/Instalar-DinoCards-2.13.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.13.0.exe.sig"
 }

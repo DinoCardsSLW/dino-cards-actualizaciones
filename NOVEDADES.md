@@ -1,5 +1,14 @@
 # Novedades de Dino Cards
 
+## 2.13.0 · 2026-12-23
+
+- **Niveles por TCG:** cada cliente tiene su nivel (Bronce, Plata u Oro) en cada juego, y sus beneficios aplican solo en ese juego. Los accesorios suman en todos sus TCG. Siguen apagados hasta que los actives en Clientes → Niveles de clientes.
+- **Requisitos por TCG y niveles a mano:** puedes pedir menos en los juegos con pocos torneos y darle Plata u Oro a un cliente por esa temporada.
+- **Cada venta lleva cliente:** si cobras sin elegirlo, pregunta "¿Quién compra?"; búscalo o dalo de alta ahí mismo. Cobrar sin cliente necesita autorización.
+- **Cada inscripción a torneo lleva cliente:** con "+ Cliente nuevo" ahí mismo. Inscribir sin registro necesita autorización.
+- Lo del cliente obligatorio se apaga en Ajustes → Autorizaciones.
+- **Mi cuenta en la página:** el cliente ve su nivel y su avance en cada TCG.
+
 ## 2.12.0 · 2026-12-23
 
 - **Torneos, un artículo distinto para cada jugador:** al inscribir o cobrar, en "Qué recibe este jugador" puedes cambiar lo que incluye la inscripción, agregar otro artículo o quitarlo. Lo que ya diste a otros sale como botones.
