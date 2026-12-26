@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 2.16.0 · 2026-12-25
+
+- **Portada nueva en la página:** el Inicio muestra un abanico con cinco cartas sueltas que tienes en existencia, con su precio. Al tocar una pasa al frente, y al tocar la de enfrente se abre para comprarla.
+- **Carta del día:** cambia sola cada día y va al centro.
+- **Claro y oscuro:** la portada cambia de color con el modo de la página.
+
 ## 2.15.0 · 2026-12-25
 
 - **Carta insignia y deck en los torneos:** captura con qué jugó cada quien al inscribirlo, en Resultados y premios o con el botón **Decks y cartas**. Salen en la página junto a los resultados; al tocar la carta se ve en grande.
