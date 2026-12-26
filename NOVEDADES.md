@@ -1,5 +1,16 @@
 # Novedades de Dino Cards
 
+## 2.17.1 · 2026-12-26
+
+Todas las pantallas quedaron acomodadas; no cambia ninguna función.
+
+- Ajustes → Respaldos e importar: la lista de equipos con acceso ya cabe completa.
+- Todos los campos se ven iguales y con su título arriba (Gastos, Qué pedir, Descuentos, Precios, Página web, Bitácora).
+- Cupones, productos y cartas: los campos quedan parejos en sus renglones.
+- Preventas: buscador más ancho y fechas en un solo renglón.
+- Semana de torneos: ventana más ancha y hora completa.
+- Tableta y celular: Venta cabe en la tableta y las tablas anchas se deslizan dentro de su cuadro.
+
 ## 2.17.0 · 2026-12-26
 
 - **Actualizar el servidor desde el punto de venta:** en Ajustes → Respaldos e importar → Servidor se ve qué versión tiene y, si hay una nueva, el administrador la instala con un botón, sin entrar a DigitalOcean. La primera vez hay que correr `dinocards-actualizar` en la consola del Droplet.
