@@ -1,7 +1,7 @@
 {
-  "version": "2.16.0",
-  "fecha": "2026-12-26T05:59:58+00:00",
-  "notas": "- **Portada nueva en la página:** el Inicio muestra un abanico con cinco cartas sueltas que tienes en existencia, con su precio. Al tocar una pasa al frente, y al tocar la de enfrente se abre para comprarla.\n- **Carta del día:** cambia sola cada día y va al centro.\n- **Claro y oscuro:** la portada cambia de color con el modo de la página.",
-  "instalador": "versiones/Instalar-DinoCards-2.16.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.16.0.exe.sig"
+  "version": "2.17.0",
+  "fecha": "2026-12-26T06:09:06+00:00",
+  "notas": "- **Actualizar el servidor desde el punto de venta:** en Ajustes → Respaldos e importar → Servidor se ve qué versión tiene y, si hay una nueva, el administrador la instala con un botón, sin entrar a DigitalOcean. La primera vez hay que correr `dinocards-actualizar` en la consola del Droplet.",
+  "instalador": "versiones/Instalar-DinoCards-2.17.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.17.0.exe.sig"
 }

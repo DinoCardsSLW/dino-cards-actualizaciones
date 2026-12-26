@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.17.0 · 2026-12-26
+
+- **Actualizar el servidor desde el punto de venta:** en Ajustes → Respaldos e importar → Servidor se ve qué versión tiene y, si hay una nueva, el administrador la instala con un botón, sin entrar a DigitalOcean. La primera vez hay que correr `dinocards-actualizar` en la consola del Droplet.
+
 ## 2.16.0 · 2026-12-25
 
 - **Portada nueva en la página:** el Inicio muestra un abanico con cinco cartas sueltas que tienes en existencia, con su precio. Al tocar una pasa al frente, y al tocar la de enfrente se abre para comprarla.

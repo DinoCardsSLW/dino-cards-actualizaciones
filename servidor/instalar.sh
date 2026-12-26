@@ -98,33 +98,43 @@ echo "Dominio www.$DOM conectado otra vez."
 EOF
 # actualización automática: cada 15 min revisa si hay versión nueva; la instala solo si viene
 # firmada por Dino Cards y cuando no hay ventas en curso (5 min sin guardar) o de 2 a 5 de la mañana.
+# Con "ahora" (botón "Actualizar servidor" del punto de venta, 2.17.0) no espera y va anotando cómo va.
 cat > /usr/local/bin/dinocards-auto-actualizar <<'EOF'
 #!/bin/bash
 set -uo pipefail
 BASE="https://raw.githubusercontent.com/DinoCardsSLW/dino-cards-actualizaciones/main/servidor"
 BIN=/usr/local/bin/dinocards-servidor
+ESTADO=/run/dinocards-actualizar.estado
+AHORA=0; [ "${1:-}" = ahora ] && AHORA=1
+est() { [ $AHORA = 1 ] || return 0; printf '%s|%s|%s\n' "$1" "$(date +%s)" "$2" > "$ESTADO.n" && chmod 644 "$ESTADO.n" && mv -f "$ESTADO.n" "$ESTADO"; }
+[ $AHORA = 1 ] && rm -f /var/lib/dinocards/actualizar-pedido
+exec 8>/run/dinocards-actualizar.lock
+if [ $AHORA = 1 ]; then est trabajando "Buscando la versión nueva…"; flock -w 400 8 || { est error "Ya hay otra actualización en curso; intenta en unos minutos."; exit 0; }; else flock -n 8 || exit 0; fi
 TMP=$(mktemp -d); trap 'rm -rf "$TMP"' EXIT
-/usr/local/bin/dinocards-dominio || true
-curl -fsS --max-time 30 "$BASE/dinocards-servidor.sha256?t=$(date +%s)" -o "$TMP/sha" || exit 0
+/usr/local/bin/dinocards-dominio 8>&- || true
+curl -fsS --max-time 30 "$BASE/dinocards-servidor.sha256?t=$(date +%s)" -o "$TMP/sha" || { est error "No hubo conexión con GitHub; intenta en un momento."; exit 0; }
 NUEVO=$(cut -d' ' -f1 "$TMP/sha")
 ACTUAL=$(sha256sum "$BIN" | cut -d' ' -f1)
-[ -n "$NUEVO" ] && [ "$NUEVO" != "$ACTUAL" ] || exit 0
+[ -n "$NUEVO" ] && [ "$NUEVO" != "$ACTUAL" ] || { est al_dia "El servidor ya tiene la última versión."; exit 0; }
 H=$((10#$(date +%H)))
 IN=$(curl -fsS --max-time 5 http://127.0.0.1:47652/api/salud | grep -o '"inactivo":[0-9]*' | cut -d: -f2)
-if [ "${IN:-9999}" -lt 300 ] && ! [ "$H" -ge 2 -a "$H" -lt 5 ]; then echo "Hay una versión nueva; hay movimiento en la tienda, se instala más tarde."; exit 0; fi
-curl -fsS --max-time 300 "$BASE/dinocards-servidor?t=$(date +%s)" -o "$TMP/bin" || exit 0
-curl -fsS --max-time 30 "$BASE/dinocards-servidor.sig?t=$(date +%s)" -o "$TMP/sig" || exit 0
-echo "$NUEVO  $TMP/bin" | sha256sum -c --quiet - || { echo "Descarga incompleta; se intenta más tarde."; exit 0; }
-if ! "$BIN" --verificar "$TMP/bin" "$TMP/sig" >/dev/null; then echo "FIRMA INVÁLIDA: la versión descargada no se instala."; exit 1; fi
+if [ $AHORA = 0 ] && [ "${IN:-9999}" -lt 300 ] && ! [ "$H" -ge 2 -a "$H" -lt 5 ]; then echo "Hay una versión nueva; hay movimiento en la tienda, se instala más tarde."; exit 0; fi
+est trabajando "Descargando la versión nueva…"
+curl -fsS --max-time 300 "$BASE/dinocards-servidor?t=$(date +%s)" -o "$TMP/bin" || { est error "Se cortó la descarga; intenta otra vez."; exit 0; }
+curl -fsS --max-time 30 "$BASE/dinocards-servidor.sig?t=$(date +%s)" -o "$TMP/sig" || { est error "Se cortó la descarga; intenta otra vez."; exit 0; }
+echo "$NUEVO  $TMP/bin" | sha256sum -c --quiet - || { echo "Descarga incompleta; se intenta más tarde."; est error "GitHub todavía está repartiendo la versión nueva; intenta en 5 minutos."; exit 0; }
+if ! "$BIN" --verificar "$TMP/bin" "$TMP/sig" >/dev/null; then echo "FIRMA INVÁLIDA: la versión descargada no se instala."; est error "La versión descargada no trae la firma de Dino Cards, así que no se instaló."; exit 1; fi
 chmod 755 "$TMP/bin"
 VER=$("$TMP/bin" --version)
 cp -p "$BIN" "$BIN.anterior"
 install -m 755 "$TMP/bin" "$BIN"
+est reiniciando "Reiniciando el servidor con la versión $VER…"
 systemctl restart dinocards
-for i in 1 2 3 4 5 6 7 8 9 10; do sleep 2; curl -fsS --max-time 3 http://127.0.0.1:47652/api/salud >/dev/null 2>&1 && { echo "Servidor actualizado a la versión $VER."; exit 0; }; done
+for i in 1 2 3 4 5 6 7 8 9 10; do sleep 2; curl -fsS --max-time 3 http://127.0.0.1:47652/api/salud >/dev/null 2>&1 && { echo "Servidor actualizado a la versión $VER."; est listo "Servidor actualizado a la versión $VER."; exit 0; }; done
 echo "La versión $VER no arrancó; se regresa a la anterior."
 install -m 755 "$BIN.anterior" "$BIN"
 systemctl restart dinocards
+est error "La versión $VER no arrancó, así que el servidor regresó a la anterior. Avísale a quien te da soporte."
 exit 1
 EOF
 cat > /etc/systemd/system/dinocards-actualizar.service <<'EOF'
@@ -148,6 +158,27 @@ RandomizedDelaySec=60
 [Install]
 WantedBy=timers.target
 EOF
+# botón "Actualizar servidor" (2.17.0): el punto de venta deja un aviso vacío y esto lo atiende al momento
+cat > /etc/systemd/system/dinocards-pedido.service <<'EOF'
+[Unit]
+Description=Dino Cards · actualizar el servidor cuando se pide desde el punto de venta
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/dinocards-auto-actualizar ahora
+EOF
+cat > /etc/systemd/system/dinocards-pedido.path <<'EOF'
+[Unit]
+Description=Dino Cards · esperar el botón Actualizar servidor
+
+[Path]
+PathExists=/var/lib/dinocards/actualizar-pedido
+
+[Install]
+WantedBy=multi-user.target
+EOF
+rm -f /var/lib/dinocards/actualizar-pedido
 # el dominio se revisa en cuanto cambia la configuración de Caddy, y además cada minuto (1.47.1)
 cat > /etc/systemd/system/dinocards-dominio.service <<'EOF'
 [Unit]
@@ -187,6 +218,7 @@ fi
 systemctl daemon-reload
 systemctl enable dinocards >/dev/null 2>&1
 systemctl enable --now dinocards-actualizar.timer >/dev/null 2>&1
+systemctl enable --now dinocards-pedido.path >/dev/null 2>&1
 systemctl enable --now dinocards-dominio.path dinocards-dominio.timer >/dev/null 2>&1
 systemctl restart dinocards
 
