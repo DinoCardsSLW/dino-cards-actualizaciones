@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 2.15.0 · 2026-12-25
+
+- **Carta insignia y deck en los torneos:** captura con qué jugó cada quien al inscribirlo, en Resultados y premios o con el botón **Decks y cartas**. Salen en la página junto a los resultados; al tocar la carta se ve en grande.
+- **Su último deck:** si el cliente ya jugó ese TCG, su deck se repite con un clic, en caja y en la página.
+- **Desde la página:** quien se inscribe en línea puede poner su deck y su carta.
+- **Decks más jugados:** sección nueva en la página de Torneos, por juego, con los últimos 90 días.
+- **Imagen del Top 3:** botón en los torneos terminados que arma una imagen lista para redes.
+
 ## 2.14.2 · 2026-12-24
 
 - **Correo de contacto nuevo:** la página de la tienda, el Aviso de privacidad y los Términos ahora muestran **dinocardsweb@gmail.com**. Si ya habías guardado los datos legales, cambia también el correo en Ajustes → Página web → Aviso de privacidad y términos.
