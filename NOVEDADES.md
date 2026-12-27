@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 2.19.1 · 2026-12-27
+
+Buzón más ordenado en Mi cuenta.
+
+- Arriba quedan solo los encargos activos: por traer a la tienda y por recoger.
+- Los entregados y los regresados se guardan en "Ver anteriores" durante 15 días. En el punto de venta siguen en Pedidos → Buzón → Entregados.
+
 ## 2.19.0 · 2026-12-27
 
 Cada jugador ya puede ver sus estadísticas de torneos en la página.

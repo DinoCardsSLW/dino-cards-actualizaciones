@@ -1,7 +1,7 @@
 {
-  "version": "2.19.0",
-  "fecha": "2026-12-27T20:48:37+00:00",
-  "notas": "Cada jugador ya puede ver sus estadísticas de torneos en la página.\n\n- Mi cuenta → Ver mis estadísticas: torneos jugados y ganados, veces en el Top 3, mejor lugar, cómo va en la liga, decks más jugados, logros e historial, por juego. Cuentan también los torneos anteriores.\n- Nuevo campo Récord (3-1-0: partidas ganadas, perdidas y empatadas) en Resultados y premios y en Decks y cartas. Es opcional y solo lo ve cada jugador.\n- Para que un torneo le cuente a alguien, inscríbelo como cliente registrado y captura los lugares.",
-  "instalador": "versiones/Instalar-DinoCards-2.19.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.19.0.exe.sig"
+  "version": "2.19.1",
+  "fecha": "2026-12-27T21:05:50+00:00",
+  "notas": "Buzón más ordenado en Mi cuenta.\n\n- Arriba quedan solo los encargos activos: por traer a la tienda y por recoger.\n- Los entregados y los regresados se guardan en \"Ver anteriores\" durante 15 días. En el punto de venta siguen en Pedidos → Buzón → Entregados.",
+  "instalador": "versiones/Instalar-DinoCards-2.19.1.exe",
+  "firma": "versiones/Instalar-DinoCards-2.19.1.exe.sig"
 }
