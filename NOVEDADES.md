@@ -1,5 +1,15 @@
 # Novedades de Dino Cards
 
+## 2.18.0 · 2026-12-26
+
+La imagen del Top 3 de los torneos ahora puede llevar las fotos de los jugadores.
+
+- En un torneo terminado, Imagen del Top 3 → Agregar foto. Se ven mejor recortadas, sin fondo (PNG).
+- Sale un panel por lugar con el arte de su carta, su copa, el nombre y el deck, y arriba el logo del juego del torneo.
+- Las caras se acomodan solas; si hace falta, arrastra al jugador en la imagen o usa Tamaño.
+- Las fotos solo se usan para armar la imagen, no se guardan.
+- La imagen ya no dice cuántos jugadores participaron.
+
 ## 2.17.1 · 2026-12-26
 
 Todas las pantallas quedaron acomodadas; no cambia ninguna función.

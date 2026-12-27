@@ -1,7 +1,7 @@
 {
-  "version": "2.17.1",
-  "fecha": "2026-12-26T07:24:32+00:00",
-  "notas": "Todas las pantallas quedaron acomodadas; no cambia ninguna función.\n\n- Ajustes → Respaldos e importar: la lista de equipos con acceso ya cabe completa.\n- Todos los campos se ven iguales y con su título arriba (Gastos, Qué pedir, Descuentos, Precios, Página web, Bitácora).\n- Cupones, productos y cartas: los campos quedan parejos en sus renglones.\n- Preventas: buscador más ancho y fechas en un solo renglón.\n- Semana de torneos: ventana más ancha y hora completa.\n- Tableta y celular: Venta cabe en la tableta y las tablas anchas se deslizan dentro de su cuadro.",
-  "instalador": "versiones/Instalar-DinoCards-2.17.1.exe",
-  "firma": "versiones/Instalar-DinoCards-2.17.1.exe.sig"
+  "version": "2.18.0",
+  "fecha": "2026-12-27T04:22:49+00:00",
+  "notas": "La imagen del Top 3 de los torneos ahora puede llevar las fotos de los jugadores.\n\n- En un torneo terminado, Imagen del Top 3 → Agregar foto. Se ven mejor recortadas, sin fondo (PNG).\n- Sale un panel por lugar con el arte de su carta, su copa, el nombre y el deck, y arriba el logo del juego del torneo.\n- Las caras se acomodan solas; si hace falta, arrastra al jugador en la imagen o usa Tamaño.\n- Las fotos solo se usan para armar la imagen, no se guardan.\n- La imagen ya no dice cuántos jugadores participaron.",
+  "instalador": "versiones/Instalar-DinoCards-2.18.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.18.0.exe.sig"
 }
