@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 2.19.0 · 2026-12-27
+
+Cada jugador ya puede ver sus estadísticas de torneos en la página.
+
+- Mi cuenta → Ver mis estadísticas: torneos jugados y ganados, veces en el Top 3, mejor lugar, cómo va en la liga, decks más jugados, logros e historial, por juego. Cuentan también los torneos anteriores.
+- Nuevo campo Récord (3-1-0: partidas ganadas, perdidas y empatadas) en Resultados y premios y en Decks y cartas. Es opcional y solo lo ve cada jugador.
+- Para que un torneo le cuente a alguien, inscríbelo como cliente registrado y captura los lugares.
+
 ## 2.18.0 · 2026-12-26
 
 La imagen del Top 3 de los torneos ahora puede llevar las fotos de los jugadores.

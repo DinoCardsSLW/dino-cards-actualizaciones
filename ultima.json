@@ -1,7 +1,7 @@
 {
-  "version": "2.18.0",
-  "fecha": "2026-12-27T04:22:49+00:00",
-  "notas": "La imagen del Top 3 de los torneos ahora puede llevar las fotos de los jugadores.\n\n- En un torneo terminado, Imagen del Top 3 → Agregar foto. Se ven mejor recortadas, sin fondo (PNG).\n- Sale un panel por lugar con el arte de su carta, su copa, el nombre y el deck, y arriba el logo del juego del torneo.\n- Las caras se acomodan solas; si hace falta, arrastra al jugador en la imagen o usa Tamaño.\n- Las fotos solo se usan para armar la imagen, no se guardan.\n- La imagen ya no dice cuántos jugadores participaron.",
-  "instalador": "versiones/Instalar-DinoCards-2.18.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.18.0.exe.sig"
+  "version": "2.19.0",
+  "fecha": "2026-12-27T20:48:37+00:00",
+  "notas": "Cada jugador ya puede ver sus estadísticas de torneos en la página.\n\n- Mi cuenta → Ver mis estadísticas: torneos jugados y ganados, veces en el Top 3, mejor lugar, cómo va en la liga, decks más jugados, logros e historial, por juego. Cuentan también los torneos anteriores.\n- Nuevo campo Récord (3-1-0: partidas ganadas, perdidas y empatadas) en Resultados y premios y en Decks y cartas. Es opcional y solo lo ve cada jugador.\n- Para que un torneo le cuente a alguien, inscríbelo como cliente registrado y captura los lugares.",
+  "instalador": "versiones/Instalar-DinoCards-2.19.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.19.0.exe.sig"
 }
