@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 2.23.0 · 2026-12-27
+
+Los jugadores ya pueden compartir sus estadísticas de torneos como imagen.
+
+- En Mi cuenta → Ver mis estadísticas, el botón "Compartir como imagen" arma una imagen para historias con su deck, sus torneos, sus logros y su lugar en la liga.
+- Cada TCG tiene su color y su logo. Abajo va www.dinocards.com.mx y @dinocardsslw.
+- Para hacer imágenes de muestra: en la ficha de un cliente, el administrador puede marcar "Mostrar datos de ejemplo en sus estadísticas de torneos". No crea torneos ni cuenta en la liga.
+
 ## 2.22.0 · 2026-12-27
 
 Vender sin internet (programa de Windows).

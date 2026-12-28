@@ -1,7 +1,7 @@
 {
-  "version": "2.22.0",
-  "fecha": "2026-12-28T04:46:32+00:00",
-  "notas": "Vender sin internet (programa de Windows).\n\n- Si se va el internet aparece un letrero y puedes seguir vendiendo en efectivo, terminal o transferencia, y abrir turno.\n- Las ventas se guardan en esa computadora y se suben solas al volver el internet, con su fecha, vendedor y Dino Puntos.\n- Se puede cerrar y volver a abrir el programa sin internet. Entra quien ya haya entrado antes en esa computadora.\n- Si otra caja o la página vendió antes la misma pieza, la app avisa qué producto revisar.\n- Mercado Pago, crédito, vales, cupones, clientes nuevos y lo demás esperan a que vuelva el internet.",
-  "instalador": "versiones/Instalar-DinoCards-2.22.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.22.0.exe.sig"
+  "version": "2.23.0",
+  "fecha": "2026-12-28T05:40:59+00:00",
+  "notas": "Los jugadores ya pueden compartir sus estadísticas de torneos como imagen.\n\n- En Mi cuenta → Ver mis estadísticas, el botón \"Compartir como imagen\" arma una imagen para historias con su deck, sus torneos, sus logros y su lugar en la liga.\n- Cada TCG tiene su color y su logo. Abajo va www.dinocards.com.mx y @dinocardsslw.\n- Para hacer imágenes de muestra: en la ficha de un cliente, el administrador puede marcar \"Mostrar datos de ejemplo en sus estadísticas de torneos\". No crea torneos ni cuenta en la liga.",
+  "instalador": "versiones/Instalar-DinoCards-2.23.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.23.0.exe.sig"
 }
