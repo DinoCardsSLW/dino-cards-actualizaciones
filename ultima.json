@@ -1,7 +1,7 @@
 {
-  "version": "2.19.1",
-  "fecha": "2026-12-27T21:05:50+00:00",
-  "notas": "Buzón más ordenado en Mi cuenta.\n\n- Arriba quedan solo los encargos activos: por traer a la tienda y por recoger.\n- Los entregados y los regresados se guardan en \"Ver anteriores\" durante 15 días. En el punto de venta siguen en Pedidos → Buzón → Entregados.",
-  "instalador": "versiones/Instalar-DinoCards-2.19.1.exe",
-  "firma": "versiones/Instalar-DinoCards-2.19.1.exe.sig"
+  "version": "2.20.0",
+  "fecha": "2026-12-28T01:39:25+00:00",
+  "notas": "Tasador para comprar cartas a clientes.\n\n- En Inventario → Compras a clientes, busca cualquier carta de TCGplayer aunque no la tengas en inventario: trae su precio y calcula cuánto pagar.\n- El porcentaje se configura por juego en Ajustes → Precios y compras (de inicio 80%, solo Near Mint).\n- Copia la cotización para WhatsApp o guárdala 7 días en esa computadora.\n- Al registrar la compra, las cartas nuevas se dan de alta solas, con foto y precio.\n- Corregido: las cartas foil que también existen en versión normal tomaban el precio de la normal al actualizar precios. Algunas pueden cambiar de precio.\n- Corregido: después de registrar una compra, la pantalla no tomaba bien los cambios de la siguiente.",
+  "instalador": "versiones/Instalar-DinoCards-2.20.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.20.0.exe.sig"
 }

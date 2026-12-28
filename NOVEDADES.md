@@ -1,5 +1,16 @@
 # Novedades de Dino Cards
 
+## 2.20.0 · 2026-12-27
+
+Tasador para comprar cartas a clientes.
+
+- En Inventario → Compras a clientes, busca cualquier carta de TCGplayer aunque no la tengas en inventario: trae su precio y calcula cuánto pagar.
+- El porcentaje se configura por juego en Ajustes → Precios y compras (de inicio 80%, solo Near Mint).
+- Copia la cotización para WhatsApp o guárdala 7 días en esa computadora.
+- Al registrar la compra, las cartas nuevas se dan de alta solas, con foto y precio.
+- Corregido: las cartas foil que también existen en versión normal tomaban el precio de la normal al actualizar precios. Algunas pueden cambiar de precio.
+- Corregido: después de registrar una compra, la pantalla no tomaba bien los cambios de la siguiente.
+
 ## 2.19.1 · 2026-12-27
 
 Buzón más ordenado en Mi cuenta.
