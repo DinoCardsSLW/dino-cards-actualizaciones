@@ -1,7 +1,7 @@
 {
-  "version": "2.21.0",
-  "fecha": "2026-12-28T03:19:44+00:00",
-  "notas": "Permisos revisados por el servidor.\n\n- El servidor revisa la contraseña de cada persona y compara lo que guarda con los permisos de su nivel.\n- Empieza en modo Observando: no detiene nada, solo anota lo que habría detenido. Se ve y se enciende en Ajustes → Usuarios y permisos → Protección en el servidor (solo administrador).\n- Antes de encenderla, actualiza todas las computadoras: ahí mismo dice cuáles faltan.\n- El servidor pone en la bitácora quién hizo cada movimiento.\n- Después de actualizar, se pide la contraseña una vez.",
-  "instalador": "versiones/Instalar-DinoCards-2.21.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.21.0.exe.sig"
+  "version": "2.22.0",
+  "fecha": "2026-12-28T04:46:32+00:00",
+  "notas": "Vender sin internet (programa de Windows).\n\n- Si se va el internet aparece un letrero y puedes seguir vendiendo en efectivo, terminal o transferencia, y abrir turno.\n- Las ventas se guardan en esa computadora y se suben solas al volver el internet, con su fecha, vendedor y Dino Puntos.\n- Se puede cerrar y volver a abrir el programa sin internet. Entra quien ya haya entrado antes en esa computadora.\n- Si otra caja o la página vendió antes la misma pieza, la app avisa qué producto revisar.\n- Mercado Pago, crédito, vales, cupones, clientes nuevos y lo demás esperan a que vuelva el internet.",
+  "instalador": "versiones/Instalar-DinoCards-2.22.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.22.0.exe.sig"
 }

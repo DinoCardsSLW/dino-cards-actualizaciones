@@ -1,5 +1,15 @@
 # Novedades de Dino Cards
 
+## 2.22.0 · 2026-12-27
+
+Vender sin internet (programa de Windows).
+
+- Si se va el internet aparece un letrero y puedes seguir vendiendo en efectivo, terminal o transferencia, y abrir turno.
+- Las ventas se guardan en esa computadora y se suben solas al volver el internet, con su fecha, vendedor y Dino Puntos.
+- Se puede cerrar y volver a abrir el programa sin internet. Entra quien ya haya entrado antes en esa computadora.
+- Si otra caja o la página vendió antes la misma pieza, la app avisa qué producto revisar.
+- Mercado Pago, crédito, vales, cupones, clientes nuevos y lo demás esperan a que vuelva el internet.
+
 ## 2.21.0 · 2026-12-27
 
 Permisos revisados por el servidor.
