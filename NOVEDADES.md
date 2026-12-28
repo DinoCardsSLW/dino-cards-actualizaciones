@@ -1,5 +1,14 @@
 # Novedades de Dino Cards
 
+## 2.25.0 · 2026-12-28
+
+La carta del jugador en sus estadísticas de torneos.
+
+- En Mi cuenta → Ver mis estadísticas, la carta del deck más jugado sale en grande junto al nombre y el rango. Funciona con todos los TCG.
+- Si un jugador solo escribió su deck, se usa la carta que otro jugador haya puesto para ese mismo deck.
+- En la imagen para compartir, la carta ahora va derecha.
+- Los datos de ejemplo ya traen foto en todos sus decks.
+
 ## 2.24.0 · 2026-12-28
 
 Más logros para los jugadores de torneos.
