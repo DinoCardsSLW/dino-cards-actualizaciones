@@ -1,7 +1,7 @@
 {
-  "version": "2.20.0",
-  "fecha": "2026-12-28T01:39:25+00:00",
-  "notas": "Tasador para comprar cartas a clientes.\n\n- En Inventario → Compras a clientes, busca cualquier carta de TCGplayer aunque no la tengas en inventario: trae su precio y calcula cuánto pagar.\n- El porcentaje se configura por juego en Ajustes → Precios y compras (de inicio 80%, solo Near Mint).\n- Copia la cotización para WhatsApp o guárdala 7 días en esa computadora.\n- Al registrar la compra, las cartas nuevas se dan de alta solas, con foto y precio.\n- Corregido: las cartas foil que también existen en versión normal tomaban el precio de la normal al actualizar precios. Algunas pueden cambiar de precio.\n- Corregido: después de registrar una compra, la pantalla no tomaba bien los cambios de la siguiente.",
-  "instalador": "versiones/Instalar-DinoCards-2.20.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.20.0.exe.sig"
+  "version": "2.21.0",
+  "fecha": "2026-12-28T03:19:44+00:00",
+  "notas": "Permisos revisados por el servidor.\n\n- El servidor revisa la contraseña de cada persona y compara lo que guarda con los permisos de su nivel.\n- Empieza en modo Observando: no detiene nada, solo anota lo que habría detenido. Se ve y se enciende en Ajustes → Usuarios y permisos → Protección en el servidor (solo administrador).\n- Antes de encenderla, actualiza todas las computadoras: ahí mismo dice cuáles faltan.\n- El servidor pone en la bitácora quién hizo cada movimiento.\n- Después de actualizar, se pide la contraseña una vez.",
+  "instalador": "versiones/Instalar-DinoCards-2.21.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.21.0.exe.sig"
 }

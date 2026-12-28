@@ -1,5 +1,15 @@
 # Novedades de Dino Cards
 
+## 2.21.0 · 2026-12-27
+
+Permisos revisados por el servidor.
+
+- El servidor revisa la contraseña de cada persona y compara lo que guarda con los permisos de su nivel.
+- Empieza en modo Observando: no detiene nada, solo anota lo que habría detenido. Se ve y se enciende en Ajustes → Usuarios y permisos → Protección en el servidor (solo administrador).
+- Antes de encenderla, actualiza todas las computadoras: ahí mismo dice cuáles faltan.
+- El servidor pone en la bitácora quién hizo cada movimiento.
+- Después de actualizar, se pide la contraseña una vez.
+
 ## 2.20.0 · 2026-12-27
 
 Tasador para comprar cartas a clientes.
