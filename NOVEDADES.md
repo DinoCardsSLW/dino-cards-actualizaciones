@@ -1,5 +1,14 @@
 # Novedades de Dino Cards
 
+## 2.24.0 · 2026-12-28
+
+Más logros para los jugadores de torneos.
+
+- En Mi cuenta → Ver mis estadísticas, los logros generales pasan de 12 a 36.
+- Cada TCG tiene otros 12 logros con sus propios nombres: Pokémon, Yu-Gi-Oh!, One Piece, Riftbound, Lorcana y Magic. Salen al elegir ese juego.
+- Cada jugador tiene un rango por TCG, por ejemplo "Líder de gimnasio". Sale en su resumen y en la imagen para compartir.
+- Cuentan los torneos anteriores. Para los logros de partidas ganadas hay que capturar el récord, y para los de decks, el deck.
+
 ## 2.23.0 · 2026-12-27
 
 Los jugadores ya pueden compartir sus estadísticas de torneos como imagen.
