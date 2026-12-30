@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 2.31.0 · 2026-12-30
+
+Nuevo diseño del timer: Mar de piratas, y un diseño para cada juego.
+
+- El barco zarpa del puerto, cruza una tormenta y llega a la isla del tesoro. Al acabarse el tiempo, un cañonazo estrella la pantalla.
+- En Torneos → ⏱️ Rondas → 🎨 Diseño del timer, en Por juego, eliges el diseño que usa siempre cada juego. One Piece empieza con Mar de piratas.
+- Si hay dos torneos a la vez, cada uno sale con su diseño.
+
 ## 2.30.0 · 2026-12-30
 
 El timer de rondas ahora tiene dos diseños para elegir.

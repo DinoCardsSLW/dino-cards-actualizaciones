@@ -1,7 +1,7 @@
 {
-  "version": "2.30.0",
-  "fecha": "2026-12-30T07:37:25+00:00",
-  "notas": "El timer de rondas ahora tiene dos diseños para elegir.\n\n- En Torneos → ⏱️ Rondas → 🎨 Diseño del timer eliges entre Meteorito y Eras de los dinosaurios. Cambia en la TV y en los celulares al momento, sin mover el tiempo.\n- Con las eras, la ronda pasa por el Triásico, el Jurásico y el Cretácico, con un sonido corto al cambiar de era.\n- En los dos diseños, al acabarse el tiempo el meteorito estrella la pantalla y suena la alarma.",
-  "instalador": "versiones/Instalar-DinoCards-2.30.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.30.0.exe.sig"
+  "version": "2.31.0",
+  "fecha": "2026-12-30T17:45:31+00:00",
+  "notas": "Nuevo diseño del timer: Mar de piratas, y un diseño para cada juego.\n\n- El barco zarpa del puerto, cruza una tormenta y llega a la isla del tesoro. Al acabarse el tiempo, un cañonazo estrella la pantalla.\n- En Torneos → ⏱️ Rondas → 🎨 Diseño del timer, en Por juego, eliges el diseño que usa siempre cada juego. One Piece empieza con Mar de piratas.\n- Si hay dos torneos a la vez, cada uno sale con su diseño.",
+  "instalador": "versiones/Instalar-DinoCards-2.31.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.31.0.exe.sig"
 }
