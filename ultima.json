@@ -1,7 +1,7 @@
 {
-  "version": "2.26.0",
-  "fecha": "2026-12-30T00:07:36+00:00",
-  "notas": "Quién comparte sus estadísticas de torneos.\n\n- En Torneos → 📸 Compartidas sale cada mes quién tocó Compartir o Descargar en la imagen de sus estadísticas.\n- La página no sabe si la publicaron: revisa en Instagram quién etiquetó a la tienda y presiona \"Sí la publicó\". También puedes agregar a alguien a mano.\n- Con los marcados se puede sortear un ganador, con una oportunidad por persona. Lo hace quien administra torneos.\n- Antes de anunciar un sorteo hay que tener el permiso de la Secretaría de Gobernación.",
-  "instalador": "versiones/Instalar-DinoCards-2.26.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.26.0.exe.sig"
+  "version": "2.27.0",
+  "fecha": "2026-12-30T00:53:06+00:00",
+  "notas": "Tus torneos, por TCG, en las estadísticas del jugador.\n\n- En Mi cuenta → Ver mis estadísticas, \"Tus torneos\" reemplaza al historial: muestra cada TCG con sus torneos jugados, ganados, Top 3 y % de victorias.\n- Al tocar un TCG salen sus torneos, y al tocar un torneo, su resultado con la carta, el Top 3 y los decks de ese día.\n- La estrella \"Donde mejor te va\" marca el TCG con mejor % de victorias, con al menos 3 torneos con récord.\n- De los demás jugadores solo se ve el nombre y la inicial del apellido, como en los resultados públicos.",
+  "instalador": "versiones/Instalar-DinoCards-2.27.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.27.0.exe.sig"
 }

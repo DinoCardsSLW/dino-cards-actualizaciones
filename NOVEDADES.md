@@ -1,5 +1,14 @@
 # Novedades de Dino Cards
 
+## 2.27.0 · 2026-12-29
+
+Tus torneos, por TCG, en las estadísticas del jugador.
+
+- En Mi cuenta → Ver mis estadísticas, "Tus torneos" reemplaza al historial: muestra cada TCG con sus torneos jugados, ganados, Top 3 y % de victorias.
+- Al tocar un TCG salen sus torneos, y al tocar un torneo, su resultado con la carta, el Top 3 y los decks de ese día.
+- La estrella "Donde mejor te va" marca el TCG con mejor % de victorias, con al menos 3 torneos con récord.
+- De los demás jugadores solo se ve el nombre y la inicial del apellido, como en los resultados públicos.
+
 ## 2.26.0 · 2026-12-29
 
 Quién comparte sus estadísticas de torneos.
