@@ -1,5 +1,14 @@
 # Novedades de Dino Cards
 
+## 2.29.0 · 2026-12-30
+
+La pantalla de rondas, con la marca y con anuncios.
+
+- El timer tiene nuevo diseño: un meteorito avanza hacia el dino y llega cuando se acaba el tiempo.
+- Cuando no hay rondas, la pantalla rota sola el logo, los próximos torneos, la liga y los banners de la página.
+- En Torneos → ⏱️ Rondas → 📢 Avisos en la pantalla puedes escribir avisos que solo salen ahí, uno por renglón.
+- La liga sale cuando hay una temporada en curso.
+
 ## 2.28.0 · 2026-12-29
 
 Timer para las rondas de los torneos.
