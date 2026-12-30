@@ -1,5 +1,14 @@
 # Novedades de Dino Cards
 
+## 2.26.0 · 2026-12-29
+
+Quién comparte sus estadísticas de torneos.
+
+- En Torneos → 📸 Compartidas sale cada mes quién tocó Compartir o Descargar en la imagen de sus estadísticas.
+- La página no sabe si la publicaron: revisa en Instagram quién etiquetó a la tienda y presiona "Sí la publicó". También puedes agregar a alguien a mano.
+- Con los marcados se puede sortear un ganador, con una oportunidad por persona. Lo hace quien administra torneos.
+- Antes de anunciar un sorteo hay que tener el permiso de la Secretaría de Gobernación.
+
 ## 2.25.0 · 2026-12-28
 
 La carta del jugador en sus estadísticas de torneos.

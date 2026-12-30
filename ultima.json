@@ -1,7 +1,7 @@
 {
-  "version": "2.25.0",
-  "fecha": "2026-12-28T06:43:08+00:00",
-  "notas": "La carta del jugador en sus estadísticas de torneos.\n\n- En Mi cuenta → Ver mis estadísticas, la carta del deck más jugado sale en grande junto al nombre y el rango. Funciona con todos los TCG.\n- Si un jugador solo escribió su deck, se usa la carta que otro jugador haya puesto para ese mismo deck.\n- En la imagen para compartir, la carta ahora va derecha.\n- Los datos de ejemplo ya traen foto en todos sus decks.",
-  "instalador": "versiones/Instalar-DinoCards-2.25.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.25.0.exe.sig"
+  "version": "2.26.0",
+  "fecha": "2026-12-30T00:07:36+00:00",
+  "notas": "Quién comparte sus estadísticas de torneos.\n\n- En Torneos → 📸 Compartidas sale cada mes quién tocó Compartir o Descargar en la imagen de sus estadísticas.\n- La página no sabe si la publicaron: revisa en Instagram quién etiquetó a la tienda y presiona \"Sí la publicó\". También puedes agregar a alguien a mano.\n- Con los marcados se puede sortear un ganador, con una oportunidad por persona. Lo hace quien administra torneos.\n- Antes de anunciar un sorteo hay que tener el permiso de la Secretaría de Gobernación.",
+  "instalador": "versiones/Instalar-DinoCards-2.26.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.26.0.exe.sig"
 }
