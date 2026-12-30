@@ -1,7 +1,7 @@
 {
-  "version": "2.27.0",
-  "fecha": "2026-12-30T00:53:06+00:00",
-  "notas": "Tus torneos, por TCG, en las estadísticas del jugador.\n\n- En Mi cuenta → Ver mis estadísticas, \"Tus torneos\" reemplaza al historial: muestra cada TCG con sus torneos jugados, ganados, Top 3 y % de victorias.\n- Al tocar un TCG salen sus torneos, y al tocar un torneo, su resultado con la carta, el Top 3 y los decks de ese día.\n- La estrella \"Donde mejor te va\" marca el TCG con mejor % de victorias, con al menos 3 torneos con récord.\n- De los demás jugadores solo se ve el nombre y la inicial del apellido, como en los resultados públicos.",
-  "instalador": "versiones/Instalar-DinoCards-2.27.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.27.0.exe.sig"
+  "version": "2.28.0",
+  "fecha": "2026-12-30T03:52:55+00:00",
+  "notas": "Timer para las rondas de los torneos.\n\n- En Torneos → ⏱️ Rondas (o ⏱️ Timer dentro del torneo) pones los minutos e inicias la ronda. Puedes llevar varios torneos a la vez, pausar, sumar o quitar minutos y pasar a la siguiente ronda.\n- \"Abrir ventana del timer\" abre una ventana para arrastrarla a la pantalla de los jugadores. Con doble clic la llena completa.\n- Al terminar suena una alarma y sale \"¡Tiempo!\" en rojo.\n- Los jugadores lo pueden seguir en su celular con el QR o desde Torneos en la página.\n- Hay que actualizar primero el servidor.",
+  "instalador": "versiones/Instalar-DinoCards-2.28.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.28.0.exe.sig"
 }

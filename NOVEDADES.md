@@ -1,5 +1,15 @@
 # Novedades de Dino Cards
 
+## 2.28.0 · 2026-12-29
+
+Timer para las rondas de los torneos.
+
+- En Torneos → ⏱️ Rondas (o ⏱️ Timer dentro del torneo) pones los minutos e inicias la ronda. Puedes llevar varios torneos a la vez, pausar, sumar o quitar minutos y pasar a la siguiente ronda.
+- "Abrir ventana del timer" abre una ventana para arrastrarla a la pantalla de los jugadores. Con doble clic la llena completa.
+- Al terminar suena una alarma y sale "¡Tiempo!" en rojo.
+- Los jugadores lo pueden seguir en su celular con el QR o desde Torneos en la página.
+- Hay que actualizar primero el servidor.
+
 ## 2.27.0 · 2026-12-29
 
 Tus torneos, por TCG, en las estadísticas del jugador.
