@@ -1,7 +1,7 @@
 {
-  "version": "2.29.0",
-  "fecha": "2026-12-30T06:58:50+00:00",
-  "notas": "La pantalla de rondas, con la marca y con anuncios.\n\n- El timer tiene nuevo diseño: un meteorito avanza hacia el dino y llega cuando se acaba el tiempo.\n- Cuando no hay rondas, la pantalla rota sola el logo, los próximos torneos, la liga y los banners de la página.\n- En Torneos → ⏱️ Rondas → 📢 Avisos en la pantalla puedes escribir avisos que solo salen ahí, uno por renglón.\n- La liga sale cuando hay una temporada en curso.",
-  "instalador": "versiones/Instalar-DinoCards-2.29.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.29.0.exe.sig"
+  "version": "2.30.0",
+  "fecha": "2026-12-30T07:37:25+00:00",
+  "notas": "El timer de rondas ahora tiene dos diseños para elegir.\n\n- En Torneos → ⏱️ Rondas → 🎨 Diseño del timer eliges entre Meteorito y Eras de los dinosaurios. Cambia en la TV y en los celulares al momento, sin mover el tiempo.\n- Con las eras, la ronda pasa por el Triásico, el Jurásico y el Cretácico, con un sonido corto al cambiar de era.\n- En los dos diseños, al acabarse el tiempo el meteorito estrella la pantalla y suena la alarma.",
+  "instalador": "versiones/Instalar-DinoCards-2.30.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.30.0.exe.sig"
 }

@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 2.30.0 · 2026-12-30
+
+El timer de rondas ahora tiene dos diseños para elegir.
+
+- En Torneos → ⏱️ Rondas → 🎨 Diseño del timer eliges entre Meteorito y Eras de los dinosaurios. Cambia en la TV y en los celulares al momento, sin mover el tiempo.
+- Con las eras, la ronda pasa por el Triásico, el Jurásico y el Cretácico, con un sonido corto al cambiar de era.
+- En los dos diseños, al acabarse el tiempo el meteorito estrella la pantalla y suena la alarma.
+
 ## 2.29.0 · 2026-12-30
 
 La pantalla de rondas, con la marca y con anuncios.
