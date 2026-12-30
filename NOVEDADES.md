@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 2.32.0 · 2026-12-30
+
+El timer ya tiene un fondo animado para cada TCG.
+
+- Pokémon sale con Aventura en el bosque, Yu-Gi-Oh! con La gran pirámide, Riftbound con Portal entre mundos y Magic con Torre del hechicero. One Piece sigue con Mar de piratas.
+- Cada juego usa el suyo sin configurar nada. Se cambia en Torneos → ⏱️ Rondas → 🎨 Diseño del timer → Por juego.
+
 ## 2.31.0 · 2026-12-30
 
 Nuevo diseño del timer: Mar de piratas, y un diseño para cada juego.

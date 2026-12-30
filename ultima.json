@@ -1,7 +1,7 @@
 {
-  "version": "2.31.0",
-  "fecha": "2026-12-30T17:45:31+00:00",
-  "notas": "Nuevo diseño del timer: Mar de piratas, y un diseño para cada juego.\n\n- El barco zarpa del puerto, cruza una tormenta y llega a la isla del tesoro. Al acabarse el tiempo, un cañonazo estrella la pantalla.\n- En Torneos → ⏱️ Rondas → 🎨 Diseño del timer, en Por juego, eliges el diseño que usa siempre cada juego. One Piece empieza con Mar de piratas.\n- Si hay dos torneos a la vez, cada uno sale con su diseño.",
-  "instalador": "versiones/Instalar-DinoCards-2.31.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.31.0.exe.sig"
+  "version": "2.32.0",
+  "fecha": "2026-12-30T20:38:57+00:00",
+  "notas": "El timer ya tiene un fondo animado para cada TCG.\n\n- Pokémon sale con Aventura en el bosque, Yu-Gi-Oh! con La gran pirámide, Riftbound con Portal entre mundos y Magic con Torre del hechicero. One Piece sigue con Mar de piratas.\n- Cada juego usa el suyo sin configurar nada. Se cambia en Torneos → ⏱️ Rondas → 🎨 Diseño del timer → Por juego.",
+  "instalador": "versiones/Instalar-DinoCards-2.32.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.32.0.exe.sig"
 }
