@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 2.36.0 · 2026-12-30
+
+- Pareos en los torneos: abre el torneo y presiona ⚔️ Pareos. Eliges cuántas rondas serán y si hay Top 4 o Top 8, y el sistema arma las mesas con los que van iguales, sin repetir rival mientras se pueda. También puedes cambiar las parejas a mano.
+- Las mesas se muestran en la TV y en el celular de cada jugador antes de iniciar la ronda.
+- El resultado lo confirman los dos jugadores. Si no coinciden, sale en rojo y la tienda decide. También se puede poner doble derrota.
+- Tabla de posiciones con desempates, opción de retirar a un jugador y lugares ya puestos en Resultados y premios.
+- Es opcional: los torneos sin pareos siguen con el reporte sencillo.
+
 ## 2.35.2 · 2026-12-30
 
 Se quitó el botón Activar alarma del reloj en el celular y en la app.
