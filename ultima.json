@@ -1,7 +1,7 @@
 {
-  "version": "2.36.0",
-  "fecha": "2026-12-31T03:42:46+00:00",
-  "notas": "- Pareos en los torneos: abre el torneo y presiona ⚔️ Pareos. Eliges cuántas rondas serán y si hay Top 4 o Top 8, y el sistema arma las mesas con los que van iguales, sin repetir rival mientras se pueda. También puedes cambiar las parejas a mano.\n- Las mesas se muestran en la TV y en el celular de cada jugador antes de iniciar la ronda.\n- El resultado lo confirman los dos jugadores. Si no coinciden, sale en rojo y la tienda decide. También se puede poner doble derrota.\n- Tabla de posiciones con desempates, opción de retirar a un jugador y lugares ya puestos en Resultados y premios.\n- Es opcional: los torneos sin pareos siguen con el reporte sencillo.",
-  "instalador": "versiones/Instalar-DinoCards-2.36.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.36.0.exe.sig"
+  "version": "2.36.1",
+  "fecha": "2026-12-31T04:11:01+00:00",
+  "notas": "- Los jugadores ven su mesa y su rival, y reportan o confirman el resultado de su ronda, desde Mi cuenta en la página. Sale hasta arriba, solo mientras están jugando.\n- Pareos avisa si falta actualizar el servidor, para que los resultados que reportan los jugadores sí lleguen a las mesas.",
+  "instalador": "versiones/Instalar-DinoCards-2.36.1.exe",
+  "firma": "versiones/Instalar-DinoCards-2.36.1.exe.sig"
 }
