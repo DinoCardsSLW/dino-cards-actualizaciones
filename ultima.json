@@ -1,7 +1,7 @@
 {
-  "version": "2.37.2",
-  "fecha": "2026-12-31T20:58:56+00:00",
-  "notas": "- **Mi cuenta → Tus niveles:** ahora cada cliente ve lo que pide cada TCG para Plata y Oro, aunque todavía no lo juegue. Antes, a quien empezaba de cero le salían los requisitos generales.\n- El texto ya aclara en qué nivel se puede llegar solo con compras.",
-  "instalador": "versiones/Instalar-DinoCards-2.37.2.exe",
-  "firma": "versiones/Instalar-DinoCards-2.37.2.exe.sig"
+  "version": "2.38.0",
+  "fecha": "2026-12-31T22:04:05+00:00",
+  "notas": "- **Torneos → Evento especial:** casilla nueva al crear o editar un torneo. Si la marcas, los clientes Oro no pueden usar ahí su inscripción gratis del mes; su descuento por nivel sí aplica. En Mi cuenta se les explica.",
+  "instalador": "versiones/Instalar-DinoCards-2.38.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.38.0.exe.sig"
 }

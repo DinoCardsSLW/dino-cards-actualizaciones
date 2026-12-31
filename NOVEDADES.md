@@ -1,5 +1,9 @@
 # Novedades de Dino Cards
 
+## 2.38.0 · 2026-12-31
+
+- **Torneos → Evento especial:** casilla nueva al crear o editar un torneo. Si la marcas, los clientes Oro no pueden usar ahí su inscripción gratis del mes; su descuento por nivel sí aplica. En Mi cuenta se les explica.
+
 ## 2.37.2 · 2026-12-31
 
 - **Mi cuenta → Tus niveles:** ahora cada cliente ve lo que pide cada TCG para Plata y Oro, aunque todavía no lo juegue. Antes, a quien empezaba de cero le salían los requisitos generales.
