@@ -1,5 +1,13 @@
 # Novedades de Dino Cards
 
+## 2.37.1 · 2026-12-31
+
+Actualiza primero el servidor.
+
+- En los torneos de Yu-Gi-Oh! ya no hay empate: el jugador elige Gané, Perdí o Doble derrota. La doble derrota la confirman los dos y cuenta como perdida para ambos.
+- Mensaje más claro al confirmar una ronda: "Confirma el resultado: ganó…", con los botones Confirmar y Corregir. También cambió el aviso al celular.
+- En Mi cuenta, Tus torneos ya se ve bien acomodado en el celular.
+
 ## 2.37.0 · 2026-12-30
 
 Actualiza primero el servidor: de ahí salen los avisos, la tabla y el cuadro.

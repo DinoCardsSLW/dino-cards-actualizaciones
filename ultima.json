@@ -1,7 +1,7 @@
 {
-  "version": "2.37.0",
-  "fecha": "2026-12-31T05:51:51+00:00",
-  "notas": "Actualiza primero el servidor: de ahí salen los avisos, la tabla y el cuadro.\n\n- Avisos al celular en los torneos con pareos: a cada jugador le llega su mesa y su rival, y otro aviso cuando su rival reporta el resultado.\n- Tabla en vivo: al terminar cada ronda, la TV enseña cómo va la tabla. Cada jugador ve en su celular en qué lugar va.\n- Cuadro del Top 4 u 8 en la TV, hasta el campeón.\n- Tus rivales: en sus estadísticas, cada jugador ve cómo va contra cada rival. También sale al empezar la ronda y en la imagen para compartir.\n- Seis logros nuevos: Revancha, Cinco al hilo, Matagigantes, De abajo hacia arriba, Viejos conocidos y Su pesadilla.\n- Liga: puedes dar puntos por ronda ganada, en Temporadas y puntos. Viene en 0.\n- Imagen de la tabla final, lista para redes.\n- 📣 Avisar: manda \"Hoy hay torneo\" a quienes juegan ese TCG. También puede salir solo, 3 horas antes: en Semana de torneos la casilla viene marcada.",
-  "instalador": "versiones/Instalar-DinoCards-2.37.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.37.0.exe.sig"
+  "version": "2.37.1",
+  "fecha": "2026-12-31T19:30:22+00:00",
+  "notas": "Actualiza primero el servidor.\n\n- En los torneos de Yu-Gi-Oh! ya no hay empate: el jugador elige Gané, Perdí o Doble derrota. La doble derrota la confirman los dos y cuenta como perdida para ambos.\n- Mensaje más claro al confirmar una ronda: \"Confirma el resultado: ganó…\", con los botones Confirmar y Corregir. También cambió el aviso al celular.\n- En Mi cuenta, Tus torneos ya se ve bien acomodado en el celular.",
+  "instalador": "versiones/Instalar-DinoCards-2.37.1.exe",
+  "firma": "versiones/Instalar-DinoCards-2.37.1.exe.sig"
 }
