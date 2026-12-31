@@ -1,7 +1,7 @@
 {
-  "version": "2.34.0",
-  "fecha": "2026-12-31T00:35:54+00:00",
-  "notas": "Los anuncios para la TV ya tienen su propia ventana, aparte del timer.\n\n- En Torneos → 📺 Anuncios presiona Abrir ventana de anuncios. Sigue rotando aunque haya rondas en curso.\n- Salen el logo, tus avisos, los próximos torneos, la liga y los banners del Inicio de la página.\n- Los avisos en la pantalla ahora se escriben ahí. Los que ya tenías se conservan.\n- Si quieres que la ventana del timer solo muestre el logo cuando no hay rondas, quita la casilla que está ahí mismo.",
-  "instalador": "versiones/Instalar-DinoCards-2.34.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.34.0.exe.sig"
+  "version": "2.35.0",
+  "fecha": "2026-12-31T01:48:45+00:00",
+  "notas": "Las subastas activas ya salen en la pantalla de anuncios y el timer quedó sin textos de más.\n\n- Salen las 9 subastas que cierran primero, con foto, precio, pujas y el tiempo que les queda. El precio se actualiza solo y el QR cambia para pujar desde el celular.\n- En los fondos del timer se quitó la línea de abajo del reloj (millas, kilómetros, bloques y demás). Solo quedan Está por empezar, En pausa y Terminó la ronda.",
+  "instalador": "versiones/Instalar-DinoCards-2.35.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.35.0.exe.sig"
 }

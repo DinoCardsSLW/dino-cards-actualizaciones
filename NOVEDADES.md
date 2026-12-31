@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 2.35.0 · 2026-12-30
+
+Las subastas activas ya salen en la pantalla de anuncios y el timer quedó sin textos de más.
+
+- Salen las 9 subastas que cierran primero, con foto, precio, pujas y el tiempo que les queda. El precio se actualiza solo y el QR cambia para pujar desde el celular.
+- En los fondos del timer se quitó la línea de abajo del reloj (millas, kilómetros, bloques y demás). Solo quedan Está por empezar, En pausa y Terminó la ronda.
+
 ## 2.34.0 · 2026-12-30
 
 Los anuncios para la TV ya tienen su propia ventana, aparte del timer.
