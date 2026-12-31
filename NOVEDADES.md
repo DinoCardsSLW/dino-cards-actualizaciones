@@ -1,5 +1,14 @@
 # Novedades de Dino Cards
 
+## 2.34.0 · 2026-12-30
+
+Los anuncios para la TV ya tienen su propia ventana, aparte del timer.
+
+- En Torneos → 📺 Anuncios presiona Abrir ventana de anuncios. Sigue rotando aunque haya rondas en curso.
+- Salen el logo, tus avisos, los próximos torneos, la liga y los banners del Inicio de la página.
+- Los avisos en la pantalla ahora se escriben ahí. Los que ya tenías se conservan.
+- Si quieres que la ventana del timer solo muestre el logo cuando no hay rondas, quita la casilla que está ahí mismo.
+
 ## 2.33.0 · 2026-12-30
 
 Los jugadores ya pueden reportar si ganaron, empataron o perdieron su ronda.

@@ -1,7 +1,7 @@
 {
-  "version": "2.33.0",
-  "fecha": "2026-12-31T00:14:58+00:00",
-  "notas": "Los jugadores ya pueden reportar si ganaron, empataron o perdieron su ronda.\n\n- Lo marcan en su celular, en la misma página del timer. Deben entrar a su cuenta y estar inscritos con ella.\n- En Torneos → ⏱️ Rondas ves cuántos han reportado. Con Ver resultados completas a los que faltan y corriges; lo que pongas tú ya no lo cambia el jugador.\n- El récord de cada jugador se llena solo. El lugar y los premios los sigues poniendo tú.\n- Funciona con el timer: la ronda se abre al presionar Iniciar.",
-  "instalador": "versiones/Instalar-DinoCards-2.33.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.33.0.exe.sig"
+  "version": "2.34.0",
+  "fecha": "2026-12-31T00:35:54+00:00",
+  "notas": "Los anuncios para la TV ya tienen su propia ventana, aparte del timer.\n\n- En Torneos → 📺 Anuncios presiona Abrir ventana de anuncios. Sigue rotando aunque haya rondas en curso.\n- Salen el logo, tus avisos, los próximos torneos, la liga y los banners del Inicio de la página.\n- Los avisos en la pantalla ahora se escriben ahí. Los que ya tenías se conservan.\n- Si quieres que la ventana del timer solo muestre el logo cuando no hay rondas, quita la casilla que está ahí mismo.",
+  "instalador": "versiones/Instalar-DinoCards-2.34.0.exe",
+  "firma": "versiones/Instalar-DinoCards-2.34.0.exe.sig"
 }
