@@ -1,5 +1,14 @@
 # Novedades de Dino Cards
 
+## 2.33.0 · 2026-12-30
+
+Los jugadores ya pueden reportar si ganaron, empataron o perdieron su ronda.
+
+- Lo marcan en su celular, en la misma página del timer. Deben entrar a su cuenta y estar inscritos con ella.
+- En Torneos → ⏱️ Rondas ves cuántos han reportado. Con Ver resultados completas a los que faltan y corriges; lo que pongas tú ya no lo cambia el jugador.
+- El récord de cada jugador se llena solo. El lugar y los premios los sigues poniendo tú.
+- Funciona con el timer: la ronda se abre al presionar Iniciar.
+
 ## 2.32.0 · 2026-12-30
 
 El timer ya tiene un fondo animado para cada TCG.
