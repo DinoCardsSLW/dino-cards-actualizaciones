@@ -1,5 +1,18 @@
 # Novedades de Dino Cards
 
+## 2.37.0 · 2026-12-30
+
+Actualiza primero el servidor: de ahí salen los avisos, la tabla y el cuadro.
+
+- Avisos al celular en los torneos con pareos: a cada jugador le llega su mesa y su rival, y otro aviso cuando su rival reporta el resultado.
+- Tabla en vivo: al terminar cada ronda, la TV enseña cómo va la tabla. Cada jugador ve en su celular en qué lugar va.
+- Cuadro del Top 4 u 8 en la TV, hasta el campeón.
+- Tus rivales: en sus estadísticas, cada jugador ve cómo va contra cada rival. También sale al empezar la ronda y en la imagen para compartir.
+- Seis logros nuevos: Revancha, Cinco al hilo, Matagigantes, De abajo hacia arriba, Viejos conocidos y Su pesadilla.
+- Liga: puedes dar puntos por ronda ganada, en Temporadas y puntos. Viene en 0.
+- Imagen de la tabla final, lista para redes.
+- 📣 Avisar: manda "Hoy hay torneo" a quienes juegan ese TCG. También puede salir solo, 3 horas antes: en Semana de torneos la casilla viene marcada.
+
 ## 2.36.1 · 2026-12-30
 
 - Los jugadores ven su mesa y su rival, y reportan o confirman el resultado de su ronda, desde Mi cuenta en la página. Sale hasta arriba, solo mientras están jugando.
