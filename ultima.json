@@ -1,7 +1,7 @@
 {
-  "version": "2.35.0",
-  "fecha": "2026-12-31T01:48:45+00:00",
-  "notas": "Las subastas activas ya salen en la pantalla de anuncios y el timer quedó sin textos de más.\n\n- Salen las 9 subastas que cierran primero, con foto, precio, pujas y el tiempo que les queda. El precio se actualiza solo y el QR cambia para pujar desde el celular.\n- En los fondos del timer se quitó la línea de abajo del reloj (millas, kilómetros, bloques y demás). Solo quedan Está por empezar, En pausa y Terminó la ronda.",
-  "instalador": "versiones/Instalar-DinoCards-2.35.0.exe",
-  "firma": "versiones/Instalar-DinoCards-2.35.0.exe.sig"
+  "version": "2.35.1",
+  "fecha": "2026-12-31T02:14:38+00:00",
+  "notas": "La rareza de la carta ya sale en las subastas de la pantalla de anuncios y en las del Inicio de la página.\n\n- Se toma de la subasta o de su producto. Si una carta no la muestra, ponle la rareza al producto en Inventario.",
+  "instalador": "versiones/Instalar-DinoCards-2.35.1.exe",
+  "firma": "versiones/Instalar-DinoCards-2.35.1.exe.sig"
 }

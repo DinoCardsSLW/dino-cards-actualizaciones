@@ -1,5 +1,11 @@
 # Novedades de Dino Cards
 
+## 2.35.1 · 2026-12-30
+
+La rareza de la carta ya sale en las subastas de la pantalla de anuncios y en las del Inicio de la página.
+
+- Se toma de la subasta o de su producto. Si una carta no la muestra, ponle la rareza al producto en Inventario.
+
 ## 2.35.0 · 2026-12-30
 
 Las subastas activas ya salen en la pantalla de anuncios y el timer quedó sin textos de más.
