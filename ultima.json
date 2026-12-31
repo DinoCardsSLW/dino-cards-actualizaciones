@@ -1,7 +1,7 @@
 {
-  "version": "2.37.1",
-  "fecha": "2026-12-31T19:30:22+00:00",
-  "notas": "Actualiza primero el servidor.\n\n- En los torneos de Yu-Gi-Oh! ya no hay empate: el jugador elige Gané, Perdí o Doble derrota. La doble derrota la confirman los dos y cuenta como perdida para ambos.\n- Mensaje más claro al confirmar una ronda: \"Confirma el resultado: ganó…\", con los botones Confirmar y Corregir. También cambió el aviso al celular.\n- En Mi cuenta, Tus torneos ya se ve bien acomodado en el celular.",
-  "instalador": "versiones/Instalar-DinoCards-2.37.1.exe",
-  "firma": "versiones/Instalar-DinoCards-2.37.1.exe.sig"
+  "version": "2.37.2",
+  "fecha": "2026-12-31T20:58:56+00:00",
+  "notas": "- **Mi cuenta → Tus niveles:** ahora cada cliente ve lo que pide cada TCG para Plata y Oro, aunque todavía no lo juegue. Antes, a quien empezaba de cero le salían los requisitos generales.\n- El texto ya aclara en qué nivel se puede llegar solo con compras.",
+  "instalador": "versiones/Instalar-DinoCards-2.37.2.exe",
+  "firma": "versiones/Instalar-DinoCards-2.37.2.exe.sig"
 }

@@ -1,5 +1,10 @@
 # Novedades de Dino Cards
 
+## 2.37.2 · 2026-12-31
+
+- **Mi cuenta → Tus niveles:** ahora cada cliente ve lo que pide cada TCG para Plata y Oro, aunque todavía no lo juegue. Antes, a quien empezaba de cero le salían los requisitos generales.
+- El texto ya aclara en qué nivel se puede llegar solo con compras.
+
 ## 2.37.1 · 2026-12-31
 
 Actualiza primero el servidor.
