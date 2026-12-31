@@ -1,7 +1,7 @@
 {
-  "version": "2.35.1",
-  "fecha": "2026-12-31T02:14:38+00:00",
-  "notas": "La rareza de la carta ya sale en las subastas de la pantalla de anuncios y en las del Inicio de la página.\n\n- Se toma de la subasta o de su producto. Si una carta no la muestra, ponle la rareza al producto en Inventario.",
-  "instalador": "versiones/Instalar-DinoCards-2.35.1.exe",
-  "firma": "versiones/Instalar-DinoCards-2.35.1.exe.sig"
+  "version": "2.35.2",
+  "fecha": "2026-12-31T03:12:03+00:00",
+  "notas": "Se quitó el botón Activar alarma del reloj en el celular y en la app.\n\n- Los jugadores ven el tiempo y reportan su resultado, sin sonido.\n- La alarma sigue sonando en la ventana del timer de la TV.",
+  "instalador": "versiones/Instalar-DinoCards-2.35.2.exe",
+  "firma": "versiones/Instalar-DinoCards-2.35.2.exe.sig"
 }

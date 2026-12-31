@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 2.35.2 · 2026-12-30
+
+Se quitó el botón Activar alarma del reloj en el celular y en la app.
+
+- Los jugadores ven el tiempo y reportan su resultado, sin sonido.
+- La alarma sigue sonando en la ventana del timer de la TV.
+
 ## 2.35.1 · 2026-12-30
 
 La rareza de la carta ya sale en las subastas de la pantalla de anuncios y en las del Inicio de la página.
