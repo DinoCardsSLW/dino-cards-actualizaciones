@@ -1,5 +1,12 @@
 # Novedades de Dino Cards
 
+## 2.39.0 · 2027-01-02
+
+- **Panel flotante (🎛️):** ventanita que se queda encima de todo, aunque minimices el punto de venta. Ábrela con el botón 🎛️ de abajo del menú o en Torneos → Panel. Maneja el timer de las rondas, publica los pareos y se puede encoger a una barrita.
+- **Pantalla de anuncios:** desde el panel eliges si sale todo rotando, solo torneos, solo subastas, solo banners o solo el logo.
+- **Mensajes en las pantallas:** «¡Jugadores a sus mesas!» y otros con un clic, o el que escribas. Salen 20 segundos en el timer y en los anuncios.
+- Actualiza primero el servidor y después los equipos.
+
 ## 2.38.0 · 2026-12-31
 
 - **Torneos → Evento especial:** casilla nueva al crear o editar un torneo. Si la marcas, los clientes Oro no pueden usar ahí su inscripción gratis del mes; su descuento por nivel sí aplica. En Mi cuenta se les explica.
